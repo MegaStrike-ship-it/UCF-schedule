@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T12:56:16.376532-05:00",
+  "generatedAt": "2026-11-28T18:25:52.437782-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -89,31 +89,31 @@
   "weather": {
     "place": "UCF Orlando",
     "current": {
-      "temp": 61,
-      "feelsLike": 62,
+      "temp": 59,
+      "feelsLike": 59,
       "label": "Overcast",
       "icon": "cloud",
-      "isDay": true
+      "isDay": false
     },
     "days": [
       {
         "date": "2026-11-28",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 64,
+        "high": 63,
         "low": 56,
-        "precip": 8,
+        "precip": 7,
         "uv": 3,
         "sunrise": "06:57",
         "sunset": "17:27"
       },
       {
         "date": "2026-11-29",
-        "label": "Overcast",
-        "icon": "cloud",
+        "label": "Rain",
+        "icon": "rain",
         "high": 72,
         "low": 55,
-        "precip": 24,
+        "precip": 19,
         "uv": 4,
         "sunrise": "06:58",
         "sunset": "17:27"
@@ -122,9 +122,9 @@
         "date": "2026-11-30",
         "label": "Showers",
         "icon": "rain",
-        "high": 71,
-        "low": 63,
-        "precip": 67,
+        "high": 72,
+        "low": 62,
+        "precip": 62,
         "uv": 1,
         "sunrise": "06:59",
         "sunset": "17:27"
@@ -133,9 +133,9 @@
         "date": "2026-12-01",
         "label": "Drizzle",
         "icon": "drizzle",
-        "high": 73,
+        "high": 68,
         "low": 62,
-        "precip": 52,
+        "precip": 34,
         "uv": 2,
         "sunrise": "07:00",
         "sunset": "17:27"
@@ -144,8 +144,8 @@
         "date": "2026-12-02",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 80,
-        "low": 66,
+        "high": 79,
+        "low": 64,
         "precip": 8,
         "uv": 5,
         "sunrise": "07:00",
@@ -155,9 +155,9 @@
         "date": "2026-12-03",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 84,
-        "low": 66,
-        "precip": 7,
+        "high": 82,
+        "low": 68,
+        "precip": 6,
         "uv": 4,
         "sunrise": "07:01",
         "sunset": "17:27"
@@ -166,18 +166,18 @@
         "date": "2026-12-04",
         "label": "Light drizzle",
         "icon": "drizzle",
-        "high": 83,
+        "high": 85,
         "low": 69,
-        "precip": 27,
+        "precip": 35,
         "uv": 4,
         "sunrise": "07:02",
         "sunset": "17:27"
       }
     ],
     "air": {
-      "aqi": 54,
+      "aqi": 52,
       "label": "Moderate",
-      "pm25": 7.9
+      "pm25": 17.5
     }
   },
   "severe": [],
@@ -287,8 +287,8 @@
       "opponent": "Colorado Buffaloes",
       "home": false,
       "venue": "Folsom Field",
-      "state": "pre",
-      "detail": "11/28 - 2:00 PM EST"
+      "state": "post",
+      "detail": "Final"
     }
   ],
   "events": [
@@ -596,7 +596,7 @@
       "start": "19:45",
       "end": "21:30",
       "blurb": "Knightfire is a worship-night style event that provides an opportunity for people to come together as a community to seek after God and experience genuine Chris",
-      "rsvps": 0,
+      "rsvps": 1,
       "image": "https://se-images.campuslabs.com/clink/images/da451bb2-d1d1-464a-8197-562878a4b3376521185b-29bd-4510-aee4-f5e06d97401d.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/13002420"
     },
@@ -781,6 +781,20 @@
       "rsvps": 0,
       "image": "https://se-images.campuslabs.com/clink/images/3dd59661-b6d1-422e-9c24-badf4fe4b5548572a737-bdda-40d7-b426-a1edd8d55e48.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/12591761"
+    },
+    {
+      "id": "12508028",
+      "name": "LeaderShape \"Empower\" Workshop",
+      "org": "LEAD2",
+      "theme": "ThoughtfulLearning",
+      "location": "Student Union, Room 222",
+      "date": "2026-12-03",
+      "start": "13:00",
+      "end": "14:00",
+      "blurb": "The LeaderShape workshop \"Empower\" is an in -person workshop that helps student leaders understand how to focus on member engagement strategies. The learning ob",
+      "rsvps": 0,
+      "image": "https://se-images.campuslabs.com/clink/images/6876781c-0cca-4118-a958-dee97347c7a7844c2bbc-222f-4a89-bdea-9c26e2fc29b2.png?preset=small-sq",
+      "url": "https://ucf.campuslabs.com/engage/event/12508028"
     },
     {
       "id": "12929021",
@@ -4206,8 +4220,8 @@
       "title": "EGS 1006C Laboratory",
       "url": null,
       "weather": {
-        "temp": 69,
-        "precip": 52,
+        "temp": 72,
+        "precip": 62,
         "label": "Overcast",
         "icon": "cloud"
       },
@@ -4229,7 +4243,7 @@
       "url": null,
       "weather": {
         "temp": 70,
-        "precip": 20,
+        "precip": 22,
         "label": "Heavy drizzle",
         "icon": "drizzle"
       },
@@ -4251,7 +4265,7 @@
       "url": null,
       "weather": {
         "temp": 63,
-        "precip": 28,
+        "precip": 29,
         "label": "Overcast",
         "icon": "cloud"
       },
@@ -4272,8 +4286,8 @@
       "title": "ENC 1101 Lecture",
       "url": null,
       "weather": {
-        "temp": 68,
-        "precip": 41,
+        "temp": 67,
+        "precip": 34,
         "label": "Overcast",
         "icon": "cloud"
       },
@@ -4294,8 +4308,8 @@
       "title": "MAC 2312 Lecture",
       "url": null,
       "weather": {
-        "temp": 72,
-        "precip": 41,
+        "temp": 68,
+        "precip": 34,
         "label": "Overcast",
         "icon": "cloud"
       },
@@ -4316,8 +4330,8 @@
       "title": "PHY 2048 Lecture",
       "url": null,
       "weather": {
-        "temp": 72,
-        "precip": 52,
+        "temp": 68,
+        "precip": 33,
         "label": "Light drizzle",
         "icon": "drizzle"
       },
@@ -4338,8 +4352,8 @@
       "title": "IDH 1920H Lecture",
       "url": null,
       "weather": {
-        "temp": 71,
-        "precip": 52,
+        "temp": 67,
+        "precip": 33,
         "label": "Overcast",
         "icon": "cloud"
       },
@@ -4360,8 +4374,8 @@
       "title": "IDH 1920H Lecture",
       "url": null,
       "weather": {
-        "temp": 69,
-        "precip": 52,
+        "temp": 66,
+        "precip": 33,
         "label": "Overcast",
         "icon": "cloud"
       },
@@ -4383,9 +4397,9 @@
       "url": null,
       "weather": {
         "temp": 79,
-        "precip": 1,
-        "label": "Overcast",
-        "icon": "cloud"
+        "precip": 2,
+        "label": "Mostly clear",
+        "icon": "sun"
       },
       "courseTitle": "STEM Seminar"
     },
@@ -4404,10 +4418,10 @@
       "title": "ENC 1101 Lecture",
       "url": null,
       "weather": {
-        "temp": 76,
-        "precip": 1,
-        "label": "Partly cloudy",
-        "icon": "cloud"
+        "temp": 78,
+        "precip": 2,
+        "label": "Mostly clear",
+        "icon": "sun"
       },
       "courseTitle": "Writing & Composition"
     },
@@ -4427,9 +4441,9 @@
       "url": null,
       "weather": {
         "temp": 82,
-        "precip": 1,
-        "label": "Mostly clear",
-        "icon": "sun"
+        "precip": 2,
+        "label": "Overcast",
+        "icon": "cloud"
       },
       "courseTitle": "Calculus 2"
     },
@@ -4448,10 +4462,10 @@
       "title": "PHY 2048 Lecture",
       "url": null,
       "weather": {
-        "temp": 83,
-        "precip": 7,
-        "label": "Mostly clear",
-        "icon": "sun"
+        "temp": 81,
+        "precip": 6,
+        "label": "Overcast",
+        "icon": "cloud"
       },
       "courseTitle": "Physics: Mechanics"
     }
