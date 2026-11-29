@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T18:25:52.437782-05:00",
+  "generatedAt": "2026-11-29T13:30:28.472797-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -89,43 +89,32 @@
   "weather": {
     "place": "UCF Orlando",
     "current": {
-      "temp": 59,
-      "feelsLike": 59,
+      "temp": 73,
+      "feelsLike": 73,
       "label": "Overcast",
       "icon": "cloud",
-      "isDay": false
+      "isDay": true
     },
     "days": [
-      {
-        "date": "2026-11-28",
-        "label": "Overcast",
-        "icon": "cloud",
-        "high": 63,
-        "low": 56,
-        "precip": 7,
-        "uv": 3,
-        "sunrise": "06:57",
-        "sunset": "17:27"
-      },
       {
         "date": "2026-11-29",
         "label": "Rain",
         "icon": "rain",
-        "high": 72,
-        "low": 55,
-        "precip": 19,
+        "high": 73,
+        "low": 58,
+        "precip": 60,
         "uv": 4,
         "sunrise": "06:58",
         "sunset": "17:27"
       },
       {
         "date": "2026-11-30",
-        "label": "Showers",
+        "label": "Heavy rain",
         "icon": "rain",
-        "high": 72,
-        "low": 62,
-        "precip": 62,
-        "uv": 1,
+        "high": 75,
+        "low": 61,
+        "precip": 63,
+        "uv": 4,
         "sunrise": "06:59",
         "sunset": "17:27"
       },
@@ -133,10 +122,10 @@
         "date": "2026-12-01",
         "label": "Drizzle",
         "icon": "drizzle",
-        "high": 68,
-        "low": 62,
-        "precip": 34,
-        "uv": 2,
+        "high": 73,
+        "low": 60,
+        "precip": 29,
+        "uv": 3,
         "sunrise": "07:00",
         "sunset": "17:27"
       },
@@ -144,40 +133,51 @@
         "date": "2026-12-02",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 79,
-        "low": 64,
-        "precip": 8,
+        "high": 82,
+        "low": 63,
+        "precip": 9,
         "uv": 5,
         "sunrise": "07:00",
         "sunset": "17:27"
       },
       {
         "date": "2026-12-03",
-        "label": "Overcast",
-        "icon": "cloud",
+        "label": "Light drizzle",
+        "icon": "drizzle",
         "high": 82,
-        "low": 68,
-        "precip": 6,
+        "low": 67,
+        "precip": 10,
         "uv": 4,
         "sunrise": "07:01",
         "sunset": "17:27"
       },
       {
         "date": "2026-12-04",
-        "label": "Light drizzle",
-        "icon": "drizzle",
-        "high": 85,
-        "low": 69,
-        "precip": 35,
+        "label": "Overcast",
+        "icon": "cloud",
+        "high": 83,
+        "low": 70,
+        "precip": 37,
         "uv": 4,
         "sunrise": "07:02",
+        "sunset": "17:27"
+      },
+      {
+        "date": "2026-12-05",
+        "label": "Thunderstorms",
+        "icon": "storm",
+        "high": 84,
+        "low": 72,
+        "precip": 37,
+        "uv": 4,
+        "sunrise": "07:03",
         "sunset": "17:27"
       }
     ],
     "air": {
-      "aqi": 52,
+      "aqi": 60,
       "label": "Moderate",
-      "pm25": 17.5
+      "pm25": 8.9
     }
   },
   "severe": [],
@@ -293,48 +293,6 @@
   ],
   "events": [
     {
-      "id": "12614738",
-      "name": "Sunday Worship with Wesley at UCF",
-      "org": "Wesley at UCF",
-      "theme": "Spirituality",
-      "location": "Faith UMC",
-      "date": "2026-11-29",
-      "start": "10:00",
-      "end": "11:30",
-      "blurb": "Join us for Faith UMC's Weekly church service every sunday at 10:00 am! Our director Erwin Lopez serves as the pastor, and all are welcome. If you are looking f",
-      "rsvps": 0,
-      "image": "https://se-images.campuslabs.com/clink/images/05ce9c70-ef83-4a92-8492-d16465dbddd6f719d2b3-18d8-4499-922b-f4f29e66b693.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/12614738"
-    },
-    {
-      "id": "12614739",
-      "name": "Sunday Worship with Wesley at UCF",
-      "org": "Wesley at UCF",
-      "theme": "Spirituality",
-      "location": "Faith UMC",
-      "date": "2026-11-29",
-      "start": "10:00",
-      "end": "11:30",
-      "blurb": "Join us for Faith UMC's Weekly church service every sunday at 10:00 am! Our director Erwin Lopez serves as the pastor, and all are welcome. If you are looking f",
-      "rsvps": 0,
-      "image": "https://se-images.campuslabs.com/clink/images/05ce9c70-ef83-4a92-8492-d16465dbddd6f719d2b3-18d8-4499-922b-f4f29e66b693.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/12614739"
-    },
-    {
-      "id": "13002419",
-      "name": "Sunday Mass",
-      "org": "Catholic Campus Ministry",
-      "theme": "Spirituality",
-      "location": "The Live Oak Ballroom on Campus ",
-      "date": "2026-11-29",
-      "start": "12:00",
-      "end": "13:15",
-      "blurb": "Mass is the center of our Catholic Faith. It's where we come together as a Church to worship God through Christ's offering of Himself to the Father and for us i",
-      "rsvps": 0,
-      "image": "https://se-images.campuslabs.com/clink/images/07c263b9-8d92-4628-8089-7e1f854af95c2b1abdcb-b9f4-4e8f-befc-dbb52e59446e.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/13002419"
-    },
-    {
       "id": "12981481",
       "name": "Adopt-A-Road",
       "org": "Pediatric Association of Caring Knights",
@@ -358,7 +316,7 @@
       "start": "08:00",
       "end": "10:00",
       "blurb": "Volunteers will help pick up trash from the side of the road to help keep Oviedo clean!",
-      "rsvps": 4,
+      "rsvps": 5,
       "image": "https://se-images.campuslabs.com/clink/images/6666ab7d-3adf-433e-bc11-ca11f9f2853406e4b3f5-d229-4ab2-bfed-63289ffe6f67.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/12995879"
     },
@@ -372,7 +330,7 @@
       "start": "09:00",
       "end": "10:30",
       "blurb": "Join the Natural Resources team in an invasive plant removal shift! We will meet at the Smoothie King across from the College of Sciences building before headin",
-      "rsvps": 11,
+      "rsvps": 12,
       "image": "https://se-images.campuslabs.com/clink/images/4c13ab45-d03b-4c7d-bcb7-b7bd4b6b205fd6d707f6-f32d-4fb4-8efc-8d36807fc860.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/12946893"
     },
@@ -946,7 +904,7 @@
       "start": "10:00",
       "end": "12:00",
       "blurb": "Volunteers will pick up trash along the hiking path at Jay Blanchard Park to keep it a nice location for local recreational activities!",
-      "rsvps": 5,
+      "rsvps": 6,
       "image": "https://se-images.campuslabs.com/clink/images/9f675f65-b056-4a1a-8b23-c47a77607e01823b4681-8ccd-4cbd-85a0-3f07ef26a4b7.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/12990697"
     },
@@ -4197,12 +4155,6 @@
       "changes": {},
       "title": "PHY 2048L Laboratory",
       "url": null,
-      "weather": {
-        "temp": 60,
-        "precip": 1,
-        "label": "Overcast",
-        "icon": "cloud"
-      },
       "courseTitle": "Physics Lab"
     },
     {
@@ -4220,8 +4172,8 @@
       "title": "EGS 1006C Laboratory",
       "url": null,
       "weather": {
-        "temp": 72,
-        "precip": 62,
+        "temp": 70,
+        "precip": 14,
         "label": "Overcast",
         "icon": "cloud"
       },
@@ -4242,10 +4194,10 @@
       "title": "ISC 2054 Seminar",
       "url": null,
       "weather": {
-        "temp": 70,
-        "precip": 22,
-        "label": "Heavy drizzle",
-        "icon": "drizzle"
+        "temp": 75,
+        "precip": 10,
+        "label": "Overcast",
+        "icon": "cloud"
       },
       "courseTitle": "STEM Seminar"
     },
@@ -4265,7 +4217,7 @@
       "url": null,
       "weather": {
         "temp": 63,
-        "precip": 29,
+        "precip": 7,
         "label": "Overcast",
         "icon": "cloud"
       },
@@ -4287,7 +4239,7 @@
       "url": null,
       "weather": {
         "temp": 67,
-        "precip": 34,
+        "precip": 24,
         "label": "Overcast",
         "icon": "cloud"
       },
@@ -4308,8 +4260,8 @@
       "title": "MAC 2312 Lecture",
       "url": null,
       "weather": {
-        "temp": 68,
-        "precip": 34,
+        "temp": 71,
+        "precip": 24,
         "label": "Overcast",
         "icon": "cloud"
       },
@@ -4330,10 +4282,10 @@
       "title": "PHY 2048 Lecture",
       "url": null,
       "weather": {
-        "temp": 68,
-        "precip": 33,
-        "label": "Light drizzle",
-        "icon": "drizzle"
+        "temp": 72,
+        "precip": 29,
+        "label": "Overcast",
+        "icon": "cloud"
       },
       "courseTitle": "Physics: Mechanics"
     },
@@ -4352,10 +4304,10 @@
       "title": "IDH 1920H Lecture",
       "url": null,
       "weather": {
-        "temp": 67,
-        "precip": 33,
-        "label": "Overcast",
-        "icon": "cloud"
+        "temp": 71,
+        "precip": 29,
+        "label": "Light drizzle",
+        "icon": "drizzle"
       },
       "courseTitle": "Honors Symposium"
     },
@@ -4374,8 +4326,8 @@
       "title": "IDH 1920H Lecture",
       "url": null,
       "weather": {
-        "temp": 66,
-        "precip": 33,
+        "temp": 68,
+        "precip": 29,
         "label": "Overcast",
         "icon": "cloud"
       },
@@ -4396,7 +4348,7 @@
       "title": "ISC 2054 Seminar",
       "url": null,
       "weather": {
-        "temp": 79,
+        "temp": 82,
         "precip": 2,
         "label": "Mostly clear",
         "icon": "sun"
@@ -4418,10 +4370,10 @@
       "title": "ENC 1101 Lecture",
       "url": null,
       "weather": {
-        "temp": 78,
-        "precip": 2,
-        "label": "Mostly clear",
-        "icon": "sun"
+        "temp": 77,
+        "precip": 4,
+        "label": "Overcast",
+        "icon": "cloud"
       },
       "courseTitle": "Writing & Composition"
     },
@@ -4440,8 +4392,8 @@
       "title": "MAC 2312 Lecture",
       "url": null,
       "weather": {
-        "temp": 82,
-        "precip": 2,
+        "temp": 81,
+        "precip": 4,
         "label": "Overcast",
         "icon": "cloud"
       },
@@ -4462,8 +4414,8 @@
       "title": "PHY 2048 Lecture",
       "url": null,
       "weather": {
-        "temp": 81,
-        "precip": 6,
+        "temp": 80,
+        "precip": 10,
         "label": "Overcast",
         "icon": "cloud"
       },
@@ -4489,15 +4441,6 @@
       "points": null,
       "overdue": true,
       "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1521509&month=10&year=2026#assignment_9701120"
-    },
-    {
-      "course": "EGS 1006C",
-      "courseTitle": "Intro to Engineering",
-      "title": "Attendance Quiz - Week 10 (10.30.26)",
-      "dueAt": "2026-10-30T09:30:00-04:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1519775&month=10&year=2026#assignment_9758020"
     },
     {
       "course": "IDH 1920H",
@@ -4831,6 +4774,15 @@
       "points": null,
       "overdue": false,
       "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=12&year=2026#assignment_9672811"
+    },
+    {
+      "course": "ENC 1101",
+      "courseTitle": "Writing & Composition",
+      "title": "ePortfolio Check-In #3",
+      "dueAt": "2026-12-02T00:00:00-05:00",
+      "points": null,
+      "overdue": false,
+      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1521509&month=12&year=2026#assignment_9701121"
     }
   ],
   "recentChanges": []
