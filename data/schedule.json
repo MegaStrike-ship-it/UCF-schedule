@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T20:05:35.182121-05:00",
+  "generatedAt": "2026-11-30T18:06:09.357789-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -86,7 +86,100 @@
       "url": null
     }
   ],
-  "weather": null,
+  "weather": {
+    "place": "UCF Orlando",
+    "current": {
+      "temp": 72,
+      "feelsLike": 80,
+      "label": "Overcast",
+      "icon": "cloud",
+      "isDay": false
+    },
+    "days": [
+      {
+        "date": "2026-11-30",
+        "label": "Rain",
+        "icon": "rain",
+        "high": 76,
+        "low": 67,
+        "precip": 80,
+        "uv": 2,
+        "sunrise": "06:59",
+        "sunset": "17:27"
+      },
+      {
+        "date": "2026-12-01",
+        "label": "Rain",
+        "icon": "rain",
+        "high": 74,
+        "low": 65,
+        "precip": 55,
+        "uv": 2,
+        "sunrise": "07:00",
+        "sunset": "17:27"
+      },
+      {
+        "date": "2026-12-02",
+        "label": "Light rain",
+        "icon": "rain",
+        "high": 80,
+        "low": 63,
+        "precip": 9,
+        "uv": 5,
+        "sunrise": "07:00",
+        "sunset": "17:27"
+      },
+      {
+        "date": "2026-12-03",
+        "label": "Drizzle",
+        "icon": "drizzle",
+        "high": 81,
+        "low": 64,
+        "precip": 11,
+        "uv": 4,
+        "sunrise": "07:01",
+        "sunset": "17:27"
+      },
+      {
+        "date": "2026-12-04",
+        "label": "Thunderstorms",
+        "icon": "storm",
+        "high": 84,
+        "low": 70,
+        "precip": 32,
+        "uv": 4,
+        "sunrise": "07:02",
+        "sunset": "17:27"
+      },
+      {
+        "date": "2026-12-05",
+        "label": "Light drizzle",
+        "icon": "drizzle",
+        "high": 86,
+        "low": 71,
+        "precip": 24,
+        "uv": 4,
+        "sunrise": "07:03",
+        "sunset": "17:27"
+      },
+      {
+        "date": "2026-12-06",
+        "label": "Light drizzle",
+        "icon": "drizzle",
+        "high": 83,
+        "low": 70,
+        "precip": 13,
+        "uv": 4,
+        "sunrise": "07:03",
+        "sunset": "17:27"
+      }
+    ],
+    "air": {
+      "aqi": 42,
+      "label": "Good",
+      "pm25": 7.4
+    }
+  },
   "severe": [],
   "football": [
     {
@@ -200,90 +293,6 @@
   ],
   "events": [
     {
-      "id": "12981481",
-      "name": "Adopt-A-Road",
-      "org": "Pediatric Association of Caring Knights",
-      "theme": "CommunityService",
-      "location": "Geneva Dr. ",
-      "date": "2026-11-30",
-      "start": "08:00",
-      "end": "10:00",
-      "blurb": "Volunteers will be picking up litter from the side of the road to keep our local neighborhood clean!",
-      "rsvps": 1,
-      "image": "https://se-images.campuslabs.com/clink/images/bb6ca7b6-db91-45d1-aa53-54068452cc107e3e357d-4360-4ba2-99c0-045bede45298.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/12981481"
-    },
-    {
-      "id": "12995879",
-      "name": "Adopt-A-Road",
-      "org": "Volunteer UCF",
-      "theme": "CommunityService",
-      "location": "500 Geneva Drive ",
-      "date": "2026-11-30",
-      "start": "08:00",
-      "end": "10:00",
-      "blurb": "Volunteers will help pick up trash from the side of the road to help keep Oviedo clean!",
-      "rsvps": 5,
-      "image": "https://se-images.campuslabs.com/clink/images/6666ab7d-3adf-433e-bc11-ca11f9f2853406e4b3f5-d229-4ab2-bfed-63289ffe6f67.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/12995879"
-    },
-    {
-      "id": "12946893",
-      "name": "Cypress Dome Invasive Removal",
-      "org": "UCF Arboretum",
-      "theme": "CommunityService",
-      "location": "Smoothie King - Student Union Patio",
-      "date": "2026-11-30",
-      "start": "09:00",
-      "end": "10:30",
-      "blurb": "Join the Natural Resources team in an invasive plant removal shift! We will meet at the Smoothie King across from the College of Sciences building before headin",
-      "rsvps": 13,
-      "image": "https://se-images.campuslabs.com/clink/images/4c13ab45-d03b-4c7d-bcb7-b7bd4b6b205fd6d707f6-f32d-4fb4-8efc-8d36807fc860.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/12946893"
-    },
-    {
-      "id": "12591758",
-      "name": "Student Lounge",
-      "org": "Wesley at UCF",
-      "theme": "Social",
-      "location": "The Wesley Foundation ",
-      "date": "2026-11-30",
-      "start": "10:00",
-      "end": "15:00",
-      "blurb": "Wesley's student lounge is open Mon-Thur 10:00am-3:00pm; wednesdays 11:00am-3:00pm. A perfect chill place to gather with friends, talk, study, play a game or ju",
-      "rsvps": 0,
-      "image": "https://se-images.campuslabs.com/clink/images/3dd59661-b6d1-422e-9c24-badf4fe4b5548572a737-bdda-40d7-b426-a1edd8d55e48.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/12591758"
-    },
-    {
-      "id": "12985337",
-      "name": "WVA Study Group",
-      "org": "Women Veterans Association ",
-      "theme": "ThoughtfulLearning",
-      "location": "UCF Military and Veteran Student Success (MVSS) ",
-      "date": "2026-11-30",
-      "start": "11:00",
-      "end": "14:00",
-      "blurb": "Join us at the MVSS for donuts and studying!",
-      "rsvps": 0,
-      "image": "https://se-images.campuslabs.com/clink/images/40d7ead7-68a1-406f-8762-08efdbd94ec471e04bfb-dbc9-4729-ae10-c9d9e78505b5.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/12985337"
-    },
-    {
-      "id": "12962740",
-      "name": "Christmas Decoration Social",
-      "org": "League of Women Voters of UCF",
-      "theme": "Social",
-      "location": "Trevor Colbourn Hall Room 0351",
-      "date": "2026-11-30",
-      "start": "17:00",
-      "end": "18:00",
-      "blurb": "Join us in making Christmas decorations for the LWV of Orange County Christmas events in December! We will also be discussing upcoming volunteer, event, and soc",
-      "rsvps": 1,
-      "image": "https://se-images.campuslabs.com/clink/images/7841b2ed-7a64-4ee3-9462-fff21ffd1fb0d0880d9d-5240-4fff-8ebf-8e0af356126d.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/12962740"
-    },
-    {
       "id": "12990147",
       "name": "PRESENTATION KNIGHT",
       "org": "GenCLEO@UCF",
@@ -293,7 +302,7 @@
       "start": "17:30",
       "end": "20:00",
       "blurb": "Join us a fun night of creative presentations, whether it&rsquo;s funny, serious, educational, or completely random, the spotlight is YOURS! Plus a special disc",
-      "rsvps": 0,
+      "rsvps": 2,
       "image": "https://se-images.campuslabs.com/clink/images/10b20e57-57e9-4991-aa94-6fcb23130049560347e9-d835-4db8-9b15-4b6bd8834e84.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/12990147"
     },
@@ -307,7 +316,7 @@
       "start": "18:00",
       "end": "19:00",
       "blurb": "This holiday event brings residents together around a Polar Express theme, with hot cocoa, popcorn, and three craft stations: edible snowman making, ornament cr",
-      "rsvps": 0,
+      "rsvps": 1,
       "image": "https://se-images.campuslabs.com/clink/images/651f1acb-47eb-46b2-baf1-8e30762ccc7814b0da1f-b234-4973-8401-7e9f9865ae31.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/12929700"
     },
@@ -324,20 +333,6 @@
       "rsvps": 2,
       "image": null,
       "url": "https://ucf.campuslabs.com/engage/event/12677950"
-    },
-    {
-      "id": "12901837",
-      "name": "Winter Wonderland ",
-      "org": "Student Government Executive Branch",
-      "theme": "Social",
-      "location": "Knights Plaza, Outside of Basketball Arena",
-      "date": "2026-11-30",
-      "start": "19:00",
-      "end": "22:00",
-      "blurb": "\u2744\ufe0f Winter Wonderland: Winter in New York \ud83d\uddfd Experience the magic of winter in New York right here at UCF! Join us for a night filled with exciting attractions, a",
-      "rsvps": 9,
-      "image": "https://se-images.campuslabs.com/clink/images/aa0bab01-9a1b-46dc-91b1-103a3933790e0bedf6c8-daad-4ed9-aff2-02f3f98c1a4e.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/12901837"
     },
     {
       "id": "12578740",
@@ -382,20 +377,6 @@
       "url": "https://ucf.campuslabs.com/engage/event/12591759"
     },
     {
-      "id": "12983664",
-      "name": "Relaxation Fair ",
-      "org": "Downtown Student Life",
-      "theme": "Social",
-      "location": "DPAC 169",
-      "date": "2026-12-01",
-      "start": "12:00",
-      "end": "14:00",
-      "blurb": "Take a break from the stress of finals and join Winter Reset, a cozy wellness event designed to help students relax, recharge, and finish the semester strong. E",
-      "rsvps": 0,
-      "image": null,
-      "url": "https://ucf.campuslabs.com/engage/event/12983664"
-    },
-    {
       "id": "12569809",
       "name": "Lunch and Learn with Wesley at UCF",
       "org": "Wesley at UCF",
@@ -424,6 +405,34 @@
       "url": "https://ucf.campuslabs.com/engage/event/12569810"
     },
     {
+      "id": "13004243",
+      "name": "Scholarship Committee Meeting ",
+      "org": "Student Government Legislative Branch (Senate)",
+      "theme": "CommunityService",
+      "location": "Student Government Office",
+      "date": "2026-12-01",
+      "start": "13:00",
+      "end": "14:00",
+      "blurb": "Chair: Guiseppe Riccobono Vice Chair: Abigail Matthews",
+      "rsvps": 0,
+      "image": "https://se-images.campuslabs.com/clink/images/9708b513-85a1-475e-ad0b-998dea271c260d466d6c-96fd-4081-ab3e-50d7c69afcec.png?preset=small-sq",
+      "url": "https://ucf.campuslabs.com/engage/event/13004243"
+    },
+    {
+      "id": "13003643",
+      "name": "BYOP Bring Your Own Project! [Pre-finals Party!]",
+      "org": "Knights of Fiber Arts",
+      "theme": "Social",
+      "location": "Psychology Building",
+      "date": "2026-12-01",
+      "start": "17:00",
+      "end": "19:00",
+      "blurb": "Join us in the Psychology Building Atrium (location availability permitting) for a picnic-style hang-out to meet new people and work on any fiber-art related pr",
+      "rsvps": 3,
+      "image": "https://se-images.campuslabs.com/clink/images/0cfcf529-2533-45b5-a270-95dee9958a67bd795a6d-06c7-4552-9461-173d13bdd97c.png?preset=small-sq",
+      "url": "https://ucf.campuslabs.com/engage/event/13003643"
+    },
+    {
       "id": "12857944",
       "name": "ARC @ UCF GBM A",
       "org": "Amateur Radio Club at UCF",
@@ -436,6 +445,20 @@
       "rsvps": 0,
       "image": "https://se-images.campuslabs.com/clink/images/c9c8d67b-c618-4bd1-87e1-07719238f8cff94e66fe-dba8-45f7-927a-8992c896f8d1.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/12857944"
+    },
+    {
+      "id": "13004205",
+      "name": "Hands On Healthcare Physical Therapy/ Occupational Therapy Workshop",
+      "org": "Hands On Healthcare",
+      "theme": "ThoughtfulLearning",
+      "location": "classroom building 1- room 117",
+      "date": "2026-12-01",
+      "start": "18:00",
+      "end": "20:30",
+      "blurb": "Join us for our Physical Therapy & Occupational Therapy Workshop! Come learn, practice, and get hands on experience by exploring how PT/OT works! Whether you're",
+      "rsvps": 0,
+      "image": "https://se-images.campuslabs.com/clink/images/d3fb9f2c-1511-47b8-909c-580ad554e20a25e53194-97ac-48ad-ad94-4731f12f5b87.png?preset=small-sq",
+      "url": "https://ucf.campuslabs.com/engage/event/13004205"
     },
     {
       "id": "12902428",
@@ -506,6 +529,20 @@
       "rsvps": 0,
       "image": "https://se-images.campuslabs.com/clink/images/3dd59661-b6d1-422e-9c24-badf4fe4b5548572a737-bdda-40d7-b426-a1edd8d55e48.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/12591760"
+    },
+    {
+      "id": "12983664",
+      "name": "Relaxation Fair ",
+      "org": "Downtown Student Life",
+      "theme": "Social",
+      "location": "DPAC 169",
+      "date": "2026-12-02",
+      "start": "12:00",
+      "end": "14:00",
+      "blurb": "Take a break from the stress of finals and join Winter Reset, a cozy wellness event designed to help students relax, recharge, and finish the semester strong. E",
+      "rsvps": 0,
+      "image": null,
+      "url": "https://ucf.campuslabs.com/engage/event/12983664"
     },
     {
       "id": "13002317",
@@ -671,7 +708,7 @@
       "start": "17:00",
       "end": "18:00",
       "blurb": "I want students to takeaway a feeling of de-stress with nice music and warm milk and cookies. This event is purposely done just before finals week so hopefully ",
-      "rsvps": 5,
+      "rsvps": 8,
       "image": "https://se-images.campuslabs.com/clink/images/5cd5c020-2665-4743-9215-ac30ae69741d3222b7ce-94fe-4791-9fd9-452e0a92297e.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/12929021"
     },
@@ -4078,6 +4115,12 @@
       "changes": {},
       "title": "EGS 1006C Laboratory",
       "url": null,
+      "weather": {
+        "temp": 74,
+        "precip": 5,
+        "label": "Overcast",
+        "icon": "cloud"
+      },
       "courseTitle": "Intro to Engineering"
     },
     {
@@ -4094,6 +4137,12 @@
       "changes": {},
       "title": "ISC 2054 Seminar",
       "url": null,
+      "weather": {
+        "temp": 75,
+        "precip": 43,
+        "label": "Overcast",
+        "icon": "cloud"
+      },
       "courseTitle": "STEM Seminar"
     },
     {
@@ -4110,6 +4159,12 @@
       "changes": {},
       "title": "PHY 2048 Discussion",
       "url": null,
+      "weather": {
+        "temp": 65,
+        "precip": 10,
+        "label": "Overcast",
+        "icon": "cloud"
+      },
       "courseTitle": "Physics: Mechanics"
     },
     {
@@ -4126,6 +4181,12 @@
       "changes": {},
       "title": "ENC 1101 Lecture",
       "url": null,
+      "weather": {
+        "temp": 68,
+        "precip": 28,
+        "label": "Light drizzle",
+        "icon": "drizzle"
+      },
       "courseTitle": "Writing & Composition"
     },
     {
@@ -4142,6 +4203,12 @@
       "changes": {},
       "title": "MAC 2312 Lecture",
       "url": null,
+      "weather": {
+        "temp": 72,
+        "precip": 37,
+        "label": "Overcast",
+        "icon": "cloud"
+      },
       "courseTitle": "Calculus 2"
     },
     {
@@ -4158,6 +4225,12 @@
       "changes": {},
       "title": "PHY 2048 Lecture",
       "url": null,
+      "weather": {
+        "temp": 73,
+        "precip": 34,
+        "label": "Rain",
+        "icon": "rain"
+      },
       "courseTitle": "Physics: Mechanics"
     },
     {
@@ -4174,6 +4247,12 @@
       "changes": {},
       "title": "IDH 1920H Lecture",
       "url": null,
+      "weather": {
+        "temp": 72,
+        "precip": 28,
+        "label": "Rain",
+        "icon": "rain"
+      },
       "courseTitle": "Honors Symposium"
     },
     {
@@ -4190,6 +4269,12 @@
       "changes": {},
       "title": "IDH 1920H Lecture",
       "url": null,
+      "weather": {
+        "temp": 71,
+        "precip": 10,
+        "label": "Overcast",
+        "icon": "cloud"
+      },
       "courseTitle": "Honors Symposium"
     },
     {
@@ -4206,6 +4291,12 @@
       "changes": {},
       "title": "ISC 2054 Seminar",
       "url": null,
+      "weather": {
+        "temp": 80,
+        "precip": 1,
+        "label": "Mostly clear",
+        "icon": "sun"
+      },
       "courseTitle": "STEM Seminar"
     },
     {
@@ -4222,6 +4313,12 @@
       "changes": {},
       "title": "ENC 1101 Lecture",
       "url": null,
+      "weather": {
+        "temp": 75,
+        "precip": 2,
+        "label": "Overcast",
+        "icon": "cloud"
+      },
       "courseTitle": "Writing & Composition"
     },
     {
@@ -4238,6 +4335,12 @@
       "changes": {},
       "title": "MAC 2312 Lecture",
       "url": null,
+      "weather": {
+        "temp": 81,
+        "precip": 2,
+        "label": "Partly cloudy",
+        "icon": "cloud"
+      },
       "courseTitle": "Calculus 2"
     },
     {
@@ -4254,29 +4357,17 @@
       "changes": {},
       "title": "PHY 2048 Lecture",
       "url": null,
+      "weather": {
+        "temp": 78,
+        "precip": 11,
+        "label": "Drizzle",
+        "icon": "drizzle"
+      },
       "courseTitle": "Physics: Mechanics"
     }
   ],
   "alerts": [],
   "assignments": [
-    {
-      "course": "ENC 1101",
-      "courseTitle": "Writing & Composition",
-      "title": "Major Assignment 2: Textual Analysis of Literacy Practices",
-      "dueAt": "2026-10-30T00:00:00-04:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1521509&month=10&year=2026#assignment_9701084"
-    },
-    {
-      "course": "ENC 1101",
-      "courseTitle": "Writing & Composition",
-      "title": "ePortfolio Check-In #2",
-      "dueAt": "2026-10-30T00:00:00-04:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1521509&month=10&year=2026#assignment_9701120"
-    },
     {
       "course": "IDH 1920H",
       "courseTitle": "Honors Symposium",
@@ -4589,7 +4680,7 @@
       "title": "Calculus of Parametric Curves Section 7.2",
       "dueAt": "2026-11-30T00:00:00-05:00",
       "points": null,
-      "overdue": false,
+      "overdue": true,
       "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=11&year=2026#assignment_9672810"
     },
     {
@@ -4598,8 +4689,17 @@
       "title": "Major Assignment #3: Remediation of a Major Assignment",
       "dueAt": "2026-11-30T00:00:00-05:00",
       "points": null,
-      "overdue": false,
+      "overdue": true,
       "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1521509&month=11&year=2026#assignment_9701081"
+    },
+    {
+      "course": "EGS 1006C",
+      "courseTitle": "Intro to Engineering",
+      "title": "CHALLENGE ATTENDANCE",
+      "dueAt": "2026-11-30T10:05:00-05:00",
+      "points": null,
+      "overdue": true,
+      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1519779&month=11&year=2026#assignment_9671366"
     },
     {
       "course": "MAC 2312",
@@ -4618,6 +4718,15 @@
       "points": null,
       "overdue": false,
       "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1521509&month=12&year=2026#assignment_9701121"
+    },
+    {
+      "course": "ENC 1101",
+      "courseTitle": "Writing & Composition",
+      "title": "Final ePortfolio Check-In",
+      "dueAt": "2026-12-02T00:00:00-05:00",
+      "points": null,
+      "overdue": false,
+      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1521509&month=12&year=2026#assignment_9701063"
     }
   ],
   "recentChanges": []
