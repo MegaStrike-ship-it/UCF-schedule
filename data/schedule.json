@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T13:30:28.472797-05:00",
+  "generatedAt": "2026-11-29T20:05:35.182121-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -86,100 +86,7 @@
       "url": null
     }
   ],
-  "weather": {
-    "place": "UCF Orlando",
-    "current": {
-      "temp": 73,
-      "feelsLike": 73,
-      "label": "Overcast",
-      "icon": "cloud",
-      "isDay": true
-    },
-    "days": [
-      {
-        "date": "2026-11-29",
-        "label": "Rain",
-        "icon": "rain",
-        "high": 73,
-        "low": 58,
-        "precip": 60,
-        "uv": 4,
-        "sunrise": "06:58",
-        "sunset": "17:27"
-      },
-      {
-        "date": "2026-11-30",
-        "label": "Heavy rain",
-        "icon": "rain",
-        "high": 75,
-        "low": 61,
-        "precip": 63,
-        "uv": 4,
-        "sunrise": "06:59",
-        "sunset": "17:27"
-      },
-      {
-        "date": "2026-12-01",
-        "label": "Drizzle",
-        "icon": "drizzle",
-        "high": 73,
-        "low": 60,
-        "precip": 29,
-        "uv": 3,
-        "sunrise": "07:00",
-        "sunset": "17:27"
-      },
-      {
-        "date": "2026-12-02",
-        "label": "Overcast",
-        "icon": "cloud",
-        "high": 82,
-        "low": 63,
-        "precip": 9,
-        "uv": 5,
-        "sunrise": "07:00",
-        "sunset": "17:27"
-      },
-      {
-        "date": "2026-12-03",
-        "label": "Light drizzle",
-        "icon": "drizzle",
-        "high": 82,
-        "low": 67,
-        "precip": 10,
-        "uv": 4,
-        "sunrise": "07:01",
-        "sunset": "17:27"
-      },
-      {
-        "date": "2026-12-04",
-        "label": "Overcast",
-        "icon": "cloud",
-        "high": 83,
-        "low": 70,
-        "precip": 37,
-        "uv": 4,
-        "sunrise": "07:02",
-        "sunset": "17:27"
-      },
-      {
-        "date": "2026-12-05",
-        "label": "Thunderstorms",
-        "icon": "storm",
-        "high": 84,
-        "low": 72,
-        "precip": 37,
-        "uv": 4,
-        "sunrise": "07:03",
-        "sunset": "17:27"
-      }
-    ],
-    "air": {
-      "aqi": 60,
-      "label": "Moderate",
-      "pm25": 8.9
-    }
-  },
+  "weather": null,
   "severe": [],
   "football": [
     {
@@ -330,7 +237,7 @@
       "start": "09:00",
       "end": "10:30",
       "blurb": "Join the Natural Resources team in an invasive plant removal shift! We will meet at the Smoothie King across from the College of Sciences building before headin",
-      "rsvps": 12,
+      "rsvps": 13,
       "image": "https://se-images.campuslabs.com/clink/images/4c13ab45-d03b-4c7d-bcb7-b7bd4b6b205fd6d707f6-f32d-4fb4-8efc-8d36807fc860.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/12946893"
     },
@@ -428,7 +335,7 @@
       "start": "19:00",
       "end": "22:00",
       "blurb": "\u2744\ufe0f Winter Wonderland: Winter in New York \ud83d\uddfd Experience the magic of winter in New York right here at UCF! Join us for a night filled with exciting attractions, a",
-      "rsvps": 8,
+      "rsvps": 9,
       "image": "https://se-images.campuslabs.com/clink/images/aa0bab01-9a1b-46dc-91b1-103a3933790e0bedf6c8-daad-4ed9-aff2-02f3f98c1a4e.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/12901837"
     },
@@ -4171,12 +4078,6 @@
       "changes": {},
       "title": "EGS 1006C Laboratory",
       "url": null,
-      "weather": {
-        "temp": 70,
-        "precip": 14,
-        "label": "Overcast",
-        "icon": "cloud"
-      },
       "courseTitle": "Intro to Engineering"
     },
     {
@@ -4193,12 +4094,6 @@
       "changes": {},
       "title": "ISC 2054 Seminar",
       "url": null,
-      "weather": {
-        "temp": 75,
-        "precip": 10,
-        "label": "Overcast",
-        "icon": "cloud"
-      },
       "courseTitle": "STEM Seminar"
     },
     {
@@ -4215,12 +4110,6 @@
       "changes": {},
       "title": "PHY 2048 Discussion",
       "url": null,
-      "weather": {
-        "temp": 63,
-        "precip": 7,
-        "label": "Overcast",
-        "icon": "cloud"
-      },
       "courseTitle": "Physics: Mechanics"
     },
     {
@@ -4237,12 +4126,6 @@
       "changes": {},
       "title": "ENC 1101 Lecture",
       "url": null,
-      "weather": {
-        "temp": 67,
-        "precip": 24,
-        "label": "Overcast",
-        "icon": "cloud"
-      },
       "courseTitle": "Writing & Composition"
     },
     {
@@ -4259,12 +4142,6 @@
       "changes": {},
       "title": "MAC 2312 Lecture",
       "url": null,
-      "weather": {
-        "temp": 71,
-        "precip": 24,
-        "label": "Overcast",
-        "icon": "cloud"
-      },
       "courseTitle": "Calculus 2"
     },
     {
@@ -4281,12 +4158,6 @@
       "changes": {},
       "title": "PHY 2048 Lecture",
       "url": null,
-      "weather": {
-        "temp": 72,
-        "precip": 29,
-        "label": "Overcast",
-        "icon": "cloud"
-      },
       "courseTitle": "Physics: Mechanics"
     },
     {
@@ -4303,12 +4174,6 @@
       "changes": {},
       "title": "IDH 1920H Lecture",
       "url": null,
-      "weather": {
-        "temp": 71,
-        "precip": 29,
-        "label": "Light drizzle",
-        "icon": "drizzle"
-      },
       "courseTitle": "Honors Symposium"
     },
     {
@@ -4325,12 +4190,6 @@
       "changes": {},
       "title": "IDH 1920H Lecture",
       "url": null,
-      "weather": {
-        "temp": 68,
-        "precip": 29,
-        "label": "Overcast",
-        "icon": "cloud"
-      },
       "courseTitle": "Honors Symposium"
     },
     {
@@ -4347,12 +4206,6 @@
       "changes": {},
       "title": "ISC 2054 Seminar",
       "url": null,
-      "weather": {
-        "temp": 82,
-        "precip": 2,
-        "label": "Mostly clear",
-        "icon": "sun"
-      },
       "courseTitle": "STEM Seminar"
     },
     {
@@ -4369,12 +4222,6 @@
       "changes": {},
       "title": "ENC 1101 Lecture",
       "url": null,
-      "weather": {
-        "temp": 77,
-        "precip": 4,
-        "label": "Overcast",
-        "icon": "cloud"
-      },
       "courseTitle": "Writing & Composition"
     },
     {
@@ -4391,12 +4238,6 @@
       "changes": {},
       "title": "MAC 2312 Lecture",
       "url": null,
-      "weather": {
-        "temp": 81,
-        "precip": 4,
-        "label": "Overcast",
-        "icon": "cloud"
-      },
       "courseTitle": "Calculus 2"
     },
     {
@@ -4413,12 +4254,6 @@
       "changes": {},
       "title": "PHY 2048 Lecture",
       "url": null,
-      "weather": {
-        "temp": 80,
-        "precip": 10,
-        "label": "Overcast",
-        "icon": "cloud"
-      },
       "courseTitle": "Physics: Mechanics"
     }
   ],
