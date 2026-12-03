@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T02:32:42.506384-05:00",
+  "generatedAt": "2026-12-03T07:16:27.710035-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -90,41 +90,30 @@
     "place": "UCF Orlando",
     "current": {
       "temp": 66,
-      "feelsLike": 68,
-      "label": "Overcast",
-      "icon": "cloud",
-      "isDay": false
+      "feelsLike": 70,
+      "label": "Fog",
+      "icon": "fog",
+      "isDay": true
     },
     "days": [
       {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "label": "Fog",
         "icon": "fog",
-        "high": 73,
-        "low": 65,
-        "precip": 3,
-        "uv": 5,
-        "sunrise": "07:00",
-        "sunset": "17:27"
-      },
-      {
-        "date": "2026-12-03",
-        "label": "Overcast",
-        "icon": "cloud",
-        "high": 76,
-        "low": 65,
-        "precip": 7,
-        "uv": 5,
+        "high": 79,
+        "low": 66,
+        "precip": 4,
+        "uv": 4,
         "sunrise": "07:01",
         "sunset": "17:27"
       },
       {
         "date": "2026-12-04",
-        "label": "Thunderstorms",
-        "icon": "storm",
-        "high": 85,
-        "low": 71,
-        "precip": 26,
+        "label": "Heavy drizzle",
+        "icon": "drizzle",
+        "high": 81,
+        "low": 69,
+        "precip": 42,
         "uv": 4,
         "sunrise": "07:02",
         "sunset": "17:27"
@@ -133,32 +122,32 @@
         "date": "2026-12-05",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 86,
-        "low": 71,
-        "precip": 16,
+        "high": 85,
+        "low": 72,
+        "precip": 24,
         "uv": 5,
         "sunrise": "07:03",
         "sunset": "17:27"
       },
       {
         "date": "2026-12-06",
-        "label": "Showers",
-        "icon": "rain",
-        "high": 85,
-        "low": 71,
-        "precip": 5,
+        "label": "Light drizzle",
+        "icon": "drizzle",
+        "high": 86,
+        "low": 70,
+        "precip": 3,
         "uv": 5,
         "sunrise": "07:03",
         "sunset": "17:27"
       },
       {
         "date": "2026-12-07",
-        "label": "Mostly clear",
-        "icon": "sun",
+        "label": "Overcast",
+        "icon": "cloud",
         "high": 85,
         "low": 70,
-        "precip": 4,
-        "uv": 4,
+        "precip": 2,
+        "uv": 5,
         "sunrise": "07:04",
         "sunset": "17:27"
       },
@@ -166,21 +155,42 @@
         "date": "2026-12-08",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 74,
-        "low": 64,
-        "precip": 17,
-        "uv": 2,
+        "high": 86,
+        "low": 69,
+        "precip": 19,
+        "uv": 4,
+        "sunrise": "07:05",
+        "sunset": "17:28"
+      },
+      {
+        "date": "2026-12-09",
+        "label": "Overcast",
+        "icon": "cloud",
+        "high": 84,
+        "low": 70,
+        "precip": 10,
+        "uv": 4,
         "sunrise": "07:05",
         "sunset": "17:28"
       }
     ],
     "air": {
-      "aqi": 55,
+      "aqi": 51,
       "label": "Moderate",
-      "pm25": 9.8
+      "pm25": 8.0
     }
   },
-  "severe": [],
+  "severe": [
+    {
+      "event": "Dense Fog Advisory",
+      "severity": "Moderate",
+      "urgency": "Expected",
+      "headline": "Dense Fog Advisory issued December 3 at 12:59AM EST until December 3 at 9:00AM EST by NWS Melbourne FL",
+      "instruction": "If driving, slow down, use your headlights, and leave plenty of\ndistance ahead of you.",
+      "expires": "2026-12-03T09:00:00-05:00",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.901ebb7b8d28b2387fa12d259e483325bb724919.001.1"
+    }
+  ],
   "football": [
     {
       "date": "2026-09-03",
@@ -293,188 +303,6 @@
   ],
   "events": [
     {
-      "id": "12591824",
-      "name": "United Women in Faith",
-      "org": "Wesley at UCF",
-      "theme": "Spirituality",
-      "location": "The Wesley Foundation",
-      "date": "2026-12-02",
-      "start": "10:00",
-      "end": "14:00",
-      "blurb": "Wesley hosts a bible study/women's group every first and third wednesday of the month! It is geared toward empowering women to grow in their faith and encourage",
-      "rsvps": 0,
-      "image": "https://se-images.campuslabs.com/clink/images/5fe88df0-f574-444d-a884-5ee47718e7cc1078d874-a1fc-454d-953b-873b01cfe55c.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/12591824"
-    },
-    {
-      "id": "12591760",
-      "name": "Student Lounge",
-      "org": "Wesley at UCF",
-      "theme": "Social",
-      "location": "The Wesley Foundation ",
-      "date": "2026-12-02",
-      "start": "11:00",
-      "end": "15:00",
-      "blurb": "Wesley's student lounge is open Mon-Thur 10:00am-3:00pm; wednesdays 11:00am-3:00pm. A perfect chill place to gather with friends, talk, study, play a game or ju",
-      "rsvps": 0,
-      "image": "https://se-images.campuslabs.com/clink/images/3dd59661-b6d1-422e-9c24-badf4fe4b5548572a737-bdda-40d7-b426-a1edd8d55e48.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/12591760"
-    },
-    {
-      "id": "12983664",
-      "name": "Relaxation Fair ",
-      "org": "Downtown Student Life",
-      "theme": "Social",
-      "location": "DPAC 169",
-      "date": "2026-12-02",
-      "start": "12:00",
-      "end": "14:00",
-      "blurb": "Take a break from the stress of finals and join Winter Reset, a cozy wellness event designed to help students relax, recharge, and finish the semester strong. E",
-      "rsvps": 2,
-      "image": null,
-      "url": "https://ucf.campuslabs.com/engage/event/12983664"
-    },
-    {
-      "id": "13002421",
-      "name": "Post Up ",
-      "org": "Catholic Campus Ministry",
-      "theme": "Social",
-      "location": "Memory Mall on Campus ",
-      "date": "2026-12-02",
-      "start": "12:30",
-      "end": "14:30",
-      "blurb": "Post Up is where we bring the love that's cultivated in the Chapel and at the Catholic Center out onto UCF's Campus. We set up a table, serve water and lemonade",
-      "rsvps": 0,
-      "image": "https://se-images.campuslabs.com/clink/images/58f510de-7856-4472-a616-afb36330604a083301dd-d99c-4983-b0f0-881c6fda8b91.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/13002421"
-    },
-    {
-      "id": "13002317",
-      "name": "Finals Energy Drink Bar Fundraiser",
-      "org": "National Student Speech Language Hearing Association (NSSLHA) - Orlando",
-      "theme": "Fundraising",
-      "location": "Reflection Pond by Toppers",
-      "date": "2026-12-02",
-      "start": "12:30",
-      "end": "15:15",
-      "blurb": "About: Treat yourself and recharge at NSSLHA's Energy Drink Bar! \ud83e\udee7\ud83e\udeab Choose from our preset menu or create your own energizing drink between your study sessions ",
-      "rsvps": 6,
-      "image": "https://se-images.campuslabs.com/clink/images/8223c6cd-91eb-49fa-8012-f257bd10fa62da4fb382-a1ef-4054-a2c8-73a418aa9f1b.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/13002317"
-    },
-    {
-      "id": "12961371",
-      "name": "The Dramatic SLP LLC Guest Speaking ",
-      "org": "National Student Speech Language Hearing Association (NSSLHA) - Orlando",
-      "theme": "CommunityService",
-      "location": "Teaching Academy, Room 0301",
-      "date": "2026-12-02",
-      "start": "15:30",
-      "end": "16:30",
-      "blurb": "The Dramatic SLP connects the musical and theatrical arts and speech therapy. As a practice, they provide play-based speech and language therapy that helps to b",
-      "rsvps": 5,
-      "image": "https://se-images.campuslabs.com/clink/images/21e917cf-18c6-4ab7-98ad-ae48b2b590714f62e434-19fa-4c88-95d7-9faa42e41fb7.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/12961371"
-    },
-    {
-      "id": "12591324",
-      "name": "Community Knight with Wesley at UCF",
-      "org": "Wesley at UCF",
-      "theme": "Social",
-      "location": "The Wesley Foundation at UCF",
-      "date": "2026-12-02",
-      "start": "17:30",
-      "end": "19:30",
-      "blurb": "Join us at 5:30 p.m. for a free dinner! Hang out with friends, play some games, and de-stress over some warm, free food each Wednesday. Once a month, we will ha",
-      "rsvps": 0,
-      "image": "https://se-images.campuslabs.com/clink/images/b4d1bf74-a590-4bc2-bd63-1997d7f25b7674de23a3-08cb-4410-86c9-ca7075f024b2.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/12591324"
-    },
-    {
-      "id": "12954530",
-      "name": "It's a Wesley Christmas",
-      "org": "Wesley at UCF",
-      "theme": "CommunityService",
-      "location": "The Wesley Foundation",
-      "date": "2026-12-02",
-      "start": "17:30",
-      "end": "20:30",
-      "blurb": "Join us on Wednesday December 2 at 5:30 PM for a Wesley Christmas party! Celebrate the end of the semester and the holidays with some free food, music, and fun ",
-      "rsvps": 1,
-      "image": "https://se-images.campuslabs.com/clink/images/821b1aa5-4a0f-4340-9fee-66e1e8bef168a3dcae16-b46e-4443-b5d4-3ac8912aeb32.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/12954530"
-    },
-    {
-      "id": "12998678",
-      "name": "Christmas Party",
-      "org": "Criminal Justice Club @ UCF",
-      "theme": "Social",
-      "location": "Business Administration 1 Room O115",
-      "date": "2026-12-02",
-      "start": "17:30",
-      "end": "19:30",
-      "blurb": "CJ Club celebrates Christmas with music, case files, and hot cocoa!",
-      "rsvps": 3,
-      "image": "https://se-images.campuslabs.com/clink/images/59669304-4b59-4792-acf9-02649498697c1f8bdd1d-4a43-4824-90c7-d61d5663036b.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/12998678"
-    },
-    {
-      "id": "12857996",
-      "name": "ARC @ UCF GBM B",
-      "org": "Amateur Radio Club at UCF",
-      "theme": "GroupBusiness",
-      "location": "Eng1 456a",
-      "date": "2026-12-02",
-      "start": "17:30",
-      "end": "20:00",
-      "blurb": "Join us for our weekly meeting in the shack!",
-      "rsvps": 0,
-      "image": "https://se-images.campuslabs.com/clink/images/239889c0-8a8d-45e0-9d42-9a4f44c5b4b8e643bb3c-779a-460f-8815-e70280cd318b.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/12857996"
-    },
-    {
-      "id": "13006553",
-      "name": "BOARD GAMES LAST MEETING",
-      "org": "NerdKnighteria",
-      "theme": "Social",
-      "location": "Math Sciences Building",
-      "date": "2026-12-02",
-      "start": "18:15",
-      "end": "21:00",
-      "blurb": "Your FINAL CHANCE (for this semester) to play board games with us. Take a break from studying, just one moment. Your exams will be difficult, allow yourself thi",
-      "rsvps": 0,
-      "image": "https://se-images.campuslabs.com/clink/images/0c38f8fd-ffed-4109-90f3-823706692b52bfa912b0-b6df-407c-a595-bacfce09cd26.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/13006553"
-    },
-    {
-      "id": "12940944",
-      "name": "Riichi Mahjong Knights Weekly Meeting",
-      "org": "Riichi Mahjong Knights",
-      "theme": "Social",
-      "location": "Student Union Second Floor",
-      "date": "2026-12-02",
-      "start": "19:00",
-      "end": "23:45",
-      "blurb": "We host weekly meetings where we get together and play Riichi Mahjong. Everyone is welcome, and no previous experience is needed. We have beginner tables to tea",
-      "rsvps": 1,
-      "image": "https://se-images.campuslabs.com/clink/images/c8289208-f0da-4e1a-b5fd-693ef0e53805cc7cd149-3b2c-4879-84ac-e14ec0e2ffc4.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/12940944"
-    },
-    {
-      "id": "12946292",
-      "name": "Squeeze The Stress Away",
-      "org": "Lake Claire Apartments ",
-      "theme": "Social",
-      "location": "Lake Claire Community Center",
-      "date": "2026-12-02",
-      "start": "19:30",
-      "end": "21:15",
-      "blurb": "Stressed about finals? Join your Lake Claire RA's in making some fun stress balls, enjoying some pizza, and learn about some grounding strategies as we get into",
-      "rsvps": 6,
-      "image": "https://se-images.campuslabs.com/clink/images/f6350e9e-2428-4e73-8d4c-89344e69936713d3b1ab-56be-4ffb-a3d7-ddcf91b1e0e2.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/12946292"
-    },
-    {
       "id": "12690897",
       "name": "Food Pantry",
       "org": "Wesley at UCF",
@@ -515,6 +343,20 @@
       "rsvps": 4,
       "image": "https://se-images.campuslabs.com/clink/images/935af792-4538-4543-b1b9-2aca131b3fc39f82390c-e90e-4502-b392-3f5bf6046dd7.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/13009926"
+    },
+    {
+      "id": "13011484",
+      "name": "March to Abolish Animal Testing ",
+      "org": "Allied Scholars for Animal Protection ",
+      "theme": "Social",
+      "location": "Student Union Patio",
+      "date": "2026-12-03",
+      "start": "12:00",
+      "end": "14:00",
+      "blurb": "Join Allied Scholars for Animal Protection (ASAP) at UCF for the March to Abolish Animal Testing! Stand with fellow students and advocates as we call for transp",
+      "rsvps": 2,
+      "image": "https://se-images.campuslabs.com/clink/images/430ddd0f-75bf-4847-831f-40fa282f6ba01e6edfce-f761-45a1-9310-329e8dc3b607.png?preset=small-sq",
+      "url": "https://ucf.campuslabs.com/engage/event/13011484"
     },
     {
       "id": "12508028",
@@ -4061,12 +3903,6 @@
       "changes": {},
       "title": "ISC 2054 Seminar",
       "url": null,
-      "weather": {
-        "temp": 72,
-        "precip": 3,
-        "label": "Overcast",
-        "icon": "cloud"
-      },
       "courseTitle": "STEM Seminar"
     },
     {
@@ -4084,10 +3920,10 @@
       "title": "ENC 1101 Lecture",
       "url": null,
       "weather": {
-        "temp": 71,
+        "temp": 69,
         "precip": 0,
-        "label": "Overcast",
-        "icon": "cloud"
+        "label": "Fog",
+        "icon": "fog"
       },
       "courseTitle": "Writing & Composition"
     },
@@ -4108,8 +3944,8 @@
       "weather": {
         "temp": 76,
         "precip": 1,
-        "label": "Overcast",
-        "icon": "cloud"
+        "label": "Mostly clear",
+        "icon": "sun"
       },
       "courseTitle": "Calculus 2"
     },
@@ -4128,8 +3964,8 @@
       "title": "PHY 2048 Lecture",
       "url": null,
       "weather": {
-        "temp": 76,
-        "precip": 7,
+        "temp": 78,
+        "precip": 2,
         "label": "Overcast",
         "icon": "cloud"
       },
@@ -4138,24 +3974,6 @@
   ],
   "alerts": [],
   "assignments": [
-    {
-      "course": "EGS 1006C",
-      "courseTitle": "Intro to Engineering",
-      "title": "Lab 10 Entry Attendance",
-      "dueAt": "2026-11-02T09:10:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1519779&month=11&year=2026#assignment_9709009"
-    },
-    {
-      "course": "EGS 1006C",
-      "courseTitle": "Intro to Engineering",
-      "title": "Lab 10 Exit Attendance",
-      "dueAt": "2026-11-02T10:25:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1519779&month=11&year=2026#assignment_9708998"
-    },
     {
       "course": "MAC 2312",
       "courseTitle": "Calculus 2",
@@ -4486,7 +4304,7 @@
       "title": "Area within Polar Curves Section 7.4",
       "dueAt": "2026-12-03T00:00:00-05:00",
       "points": null,
-      "overdue": false,
+      "overdue": true,
       "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=12&year=2026#assignment_9672812"
     },
     {
@@ -4497,6 +4315,24 @@
       "points": null,
       "overdue": false,
       "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1519779&month=12&year=2026#assignment_9671394"
+    },
+    {
+      "course": "EGS 1006C",
+      "courseTitle": "Intro to Engineering",
+      "title": "Robot Challenge Reflections Assignment",
+      "dueAt": "2026-12-06T00:00:00-05:00",
+      "points": null,
+      "overdue": false,
+      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1519779&month=12&year=2026#assignment_9671396"
+    },
+    {
+      "course": "PHY 2048",
+      "courseTitle": "Physics: Mechanics",
+      "title": "End of semester knowledge assessment - Requires Respondus LockDown Browser + Webcam",
+      "dueAt": "2026-12-07T00:00:00-05:00",
+      "points": null,
+      "overdue": false,
+      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1523212&month=12&year=2026#assignment_9685475"
     }
   ],
   "recentChanges": []
