@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T03:13:55.451698-05:00",
+  "generatedAt": "2026-12-04T13:42:27.172604-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -89,41 +89,41 @@
   "weather": {
     "place": "UCF Orlando",
     "current": {
-      "temp": 71,
-      "feelsLike": 78,
-      "label": "Clear",
-      "icon": "sun",
-      "isDay": false
+      "temp": 81,
+      "feelsLike": 88,
+      "label": "Overcast",
+      "icon": "cloud",
+      "isDay": true
     },
     "days": [
       {
         "date": "2026-12-04",
-        "label": "Heavy drizzle",
-        "icon": "drizzle",
+        "label": "Showers",
+        "icon": "rain",
         "high": 82,
-        "low": 70,
-        "precip": 22,
+        "low": 71,
+        "precip": 25,
         "uv": 4,
         "sunrise": "07:02",
         "sunset": "17:27"
       },
       {
         "date": "2026-12-05",
-        "label": "Heavy rain",
-        "icon": "rain",
+        "label": "Fog",
+        "icon": "fog",
         "high": 81,
         "low": 69,
-        "precip": 16,
-        "uv": 4,
+        "precip": 22,
+        "uv": 5,
         "sunrise": "07:03",
         "sunset": "17:27"
       },
       {
         "date": "2026-12-06",
-        "label": "Mostly clear",
-        "icon": "sun",
+        "label": "Light drizzle",
+        "icon": "drizzle",
         "high": 86,
-        "low": 69,
+        "low": 68,
         "precip": 7,
         "uv": 5,
         "sunrise": "07:03",
@@ -135,39 +135,39 @@
         "icon": "cloud",
         "high": 85,
         "low": 70,
-        "precip": 1,
+        "precip": 5,
         "uv": 5,
         "sunrise": "07:04",
         "sunset": "17:27"
       },
       {
         "date": "2026-12-08",
-        "label": "Partly cloudy",
-        "icon": "cloud",
-        "high": 85,
-        "low": 70,
-        "precip": 23,
+        "label": "Light drizzle",
+        "icon": "drizzle",
+        "high": 86,
+        "low": 72,
+        "precip": 28,
         "uv": 5,
         "sunrise": "07:05",
         "sunset": "17:28"
       },
       {
         "date": "2026-12-09",
-        "label": "Mostly clear",
-        "icon": "sun",
-        "high": 85,
+        "label": "Light drizzle",
+        "icon": "drizzle",
+        "high": 84,
         "low": 70,
-        "precip": 9,
+        "precip": 13,
         "uv": 4,
         "sunrise": "07:05",
         "sunset": "17:28"
       },
       {
         "date": "2026-12-10",
-        "label": "Light drizzle",
-        "icon": "drizzle",
+        "label": "Overcast",
+        "icon": "cloud",
         "high": 84,
-        "low": 69,
+        "low": 68,
         "precip": 28,
         "uv": 4,
         "sunrise": "07:06",
@@ -175,9 +175,9 @@
       }
     ],
     "air": {
-      "aqi": 42,
+      "aqi": 35,
       "label": "Good",
-      "pm25": 6.8
+      "pm25": 6.4
     }
   },
   "severe": [],
@@ -302,23 +302,9 @@
       "start": "09:00",
       "end": "17:00",
       "blurb": "The Transfer Engagement Team want to support your success during finals week through a goodie-bag distribution, and promote and provide opportunities for you to",
-      "rsvps": 5,
+      "rsvps": 10,
       "image": "https://se-images.campuslabs.com/clink/images/a5294d54-db49-4d51-9b4a-dd59fe0a0b385bd33cc0-be27-4015-8996-3d85c5f4d305.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/12991082"
-    },
-    {
-      "id": "12929776",
-      "name": "Kram For The Exam Week: Coffee Break",
-      "org": "Student Government Executive Branch",
-      "theme": "CommunityService",
-      "location": "3rd Floor - John C. Hitt Library",
-      "date": "2026-12-04",
-      "start": "10:00",
-      "end": "12:00",
-      "blurb": "Need a little caffeine and pastries to power through finals? Student Government has you covered! Take a break from studying and recharge with a coffee on us dur",
-      "rsvps": 7,
-      "image": "https://se-images.campuslabs.com/clink/images/e79242a1-7c67-4b85-a099-7687c95cf2c68855e48a-73bf-433c-bc97-160b887dd785.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/12929776"
     },
     {
       "id": "12984012",
@@ -386,7 +372,7 @@
       "start": "10:00",
       "end": "12:00",
       "blurb": "Volunteers will pick up trash along the hiking path at Jay Blanchard Park to keep it a nice location for local recreational activities!",
-      "rsvps": 10,
+      "rsvps": 9,
       "image": "https://se-images.campuslabs.com/clink/images/9f675f65-b056-4a1a-8b23-c47a77607e01823b4681-8ccd-4cbd-85a0-3f07ef26a4b7.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/12990697"
     },
@@ -470,7 +456,7 @@
       "start": "12:00",
       "end": "14:00",
       "blurb": "Finals can be ruff, but we're here to help! Join Student Government, STEP at UCF, and Amish Pretzels for Paws & Pretzels during Kram for the Exam Week! Take a w",
-      "rsvps": 6,
+      "rsvps": 7,
       "image": "https://se-images.campuslabs.com/clink/images/5177d57e-dc5a-491a-a43b-c35499837c0d6ee170fc-6e4b-4636-80b6-2e2c788b534c.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/12929804"
     },
