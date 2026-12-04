@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:16:27.710035-05:00",
+  "generatedAt": "2026-12-04T03:13:55.451698-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -89,53 +89,42 @@
   "weather": {
     "place": "UCF Orlando",
     "current": {
-      "temp": 66,
-      "feelsLike": 70,
-      "label": "Fog",
-      "icon": "fog",
-      "isDay": true
+      "temp": 71,
+      "feelsLike": 78,
+      "label": "Clear",
+      "icon": "sun",
+      "isDay": false
     },
     "days": [
-      {
-        "date": "2026-12-03",
-        "label": "Fog",
-        "icon": "fog",
-        "high": 79,
-        "low": 66,
-        "precip": 4,
-        "uv": 4,
-        "sunrise": "07:01",
-        "sunset": "17:27"
-      },
       {
         "date": "2026-12-04",
         "label": "Heavy drizzle",
         "icon": "drizzle",
-        "high": 81,
-        "low": 69,
-        "precip": 42,
+        "high": 82,
+        "low": 70,
+        "precip": 22,
         "uv": 4,
         "sunrise": "07:02",
         "sunset": "17:27"
       },
       {
         "date": "2026-12-05",
-        "label": "Overcast",
-        "icon": "cloud",
-        "high": 85,
-        "low": 72,
-        "precip": 24,
-        "uv": 5,
+        "label": "Heavy rain",
+        "icon": "rain",
+        "high": 81,
+        "low": 69,
+        "precip": 16,
+        "uv": 4,
         "sunrise": "07:03",
         "sunset": "17:27"
       },
       {
         "date": "2026-12-06",
-        "label": "Light drizzle",
-        "icon": "drizzle",
+        "label": "Mostly clear",
+        "icon": "sun",
         "high": 86,
-        "low": 70,
-        "precip": 3,
+        "low": 69,
+        "precip": 7,
         "uv": 5,
         "sunrise": "07:03",
         "sunset": "17:27"
@@ -146,51 +135,52 @@
         "icon": "cloud",
         "high": 85,
         "low": 70,
-        "precip": 2,
+        "precip": 1,
         "uv": 5,
         "sunrise": "07:04",
         "sunset": "17:27"
       },
       {
         "date": "2026-12-08",
-        "label": "Overcast",
+        "label": "Partly cloudy",
         "icon": "cloud",
-        "high": 86,
-        "low": 69,
-        "precip": 19,
-        "uv": 4,
+        "high": 85,
+        "low": 70,
+        "precip": 23,
+        "uv": 5,
         "sunrise": "07:05",
         "sunset": "17:28"
       },
       {
         "date": "2026-12-09",
-        "label": "Overcast",
-        "icon": "cloud",
-        "high": 84,
+        "label": "Mostly clear",
+        "icon": "sun",
+        "high": 85,
         "low": 70,
-        "precip": 10,
+        "precip": 9,
         "uv": 4,
         "sunrise": "07:05",
+        "sunset": "17:28"
+      },
+      {
+        "date": "2026-12-10",
+        "label": "Light drizzle",
+        "icon": "drizzle",
+        "high": 84,
+        "low": 69,
+        "precip": 28,
+        "uv": 4,
+        "sunrise": "07:06",
         "sunset": "17:28"
       }
     ],
     "air": {
-      "aqi": 51,
-      "label": "Moderate",
-      "pm25": 8.0
+      "aqi": 42,
+      "label": "Good",
+      "pm25": 6.8
     }
   },
-  "severe": [
-    {
-      "event": "Dense Fog Advisory",
-      "severity": "Moderate",
-      "urgency": "Expected",
-      "headline": "Dense Fog Advisory issued December 3 at 12:59AM EST until December 3 at 9:00AM EST by NWS Melbourne FL",
-      "instruction": "If driving, slow down, use your headlights, and leave plenty of\ndistance ahead of you.",
-      "expires": "2026-12-03T09:00:00-05:00",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.901ebb7b8d28b2387fa12d259e483325bb724919.001.1"
-    }
-  ],
+  "severe": [],
   "football": [
     {
       "date": "2026-09-03",
@@ -303,118 +293,6 @@
   ],
   "events": [
     {
-      "id": "12690897",
-      "name": "Food Pantry",
-      "org": "Wesley at UCF",
-      "theme": "CommunityService",
-      "location": "Faith UMC",
-      "date": "2026-12-03",
-      "start": "10:00",
-      "end": "12:00",
-      "blurb": "Need a week's worth of free food? Wesley is here to support you! Faith UMC hosts a food pantry every Thursday, and we are happy to provide transportation to tho",
-      "rsvps": 0,
-      "image": "https://se-images.campuslabs.com/clink/images/ae6d6e40-3287-48bd-8132-16073d4b888acd774bb2-80b7-4939-86fb-e9997e260ef8.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/12690897"
-    },
-    {
-      "id": "12591761",
-      "name": "Student Lounge",
-      "org": "Wesley at UCF",
-      "theme": "Social",
-      "location": "The Wesley Foundation ",
-      "date": "2026-12-03",
-      "start": "10:00",
-      "end": "15:00",
-      "blurb": "Wesley's student lounge is open Mon-Thur 10:00am-3:00pm; wednesdays 11:00am-3:00pm. A perfect chill place to gather with friends, talk, study, play a game or ju",
-      "rsvps": 0,
-      "image": "https://se-images.campuslabs.com/clink/images/3dd59661-b6d1-422e-9c24-badf4fe4b5548572a737-bdda-40d7-b426-a1edd8d55e48.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/12591761"
-    },
-    {
-      "id": "13009926",
-      "name": "Stress Less Fair",
-      "org": "Active Minds ",
-      "theme": "Social",
-      "location": "Between Counseling and Psychological Services & Student Health Services",
-      "date": "2026-12-03",
-      "start": "11:00",
-      "end": "13:00",
-      "blurb": "Want to relax before exams start or take a break from studying? Come join us at our Stress Less Fair! We will be having CAPS and other mental health organizatio",
-      "rsvps": 4,
-      "image": "https://se-images.campuslabs.com/clink/images/935af792-4538-4543-b1b9-2aca131b3fc39f82390c-e90e-4502-b392-3f5bf6046dd7.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/13009926"
-    },
-    {
-      "id": "13011484",
-      "name": "March to Abolish Animal Testing ",
-      "org": "Allied Scholars for Animal Protection ",
-      "theme": "Social",
-      "location": "Student Union Patio",
-      "date": "2026-12-03",
-      "start": "12:00",
-      "end": "14:00",
-      "blurb": "Join Allied Scholars for Animal Protection (ASAP) at UCF for the March to Abolish Animal Testing! Stand with fellow students and advocates as we call for transp",
-      "rsvps": 2,
-      "image": "https://se-images.campuslabs.com/clink/images/430ddd0f-75bf-4847-831f-40fa282f6ba01e6edfce-f761-45a1-9310-329e8dc3b607.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/13011484"
-    },
-    {
-      "id": "12508028",
-      "name": "LeaderShape \"Empower\" Workshop",
-      "org": "LEAD2",
-      "theme": "ThoughtfulLearning",
-      "location": "Student Union, Room 222",
-      "date": "2026-12-03",
-      "start": "13:00",
-      "end": "14:00",
-      "blurb": "The LeaderShape workshop \"Empower\" is an in -person workshop that helps student leaders understand how to focus on member engagement strategies. The learning ob",
-      "rsvps": 0,
-      "image": "https://se-images.campuslabs.com/clink/images/6876781c-0cca-4118-a958-dee97347c7a7844c2bbc-222f-4a89-bdea-9c26e2fc29b2.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/12508028"
-    },
-    {
-      "id": "12929021",
-      "name": "A Knight of Milk and Cookies",
-      "org": "Towers I Apartments",
-      "theme": "Social",
-      "location": "Tower I First Floor Lobby ",
-      "date": "2026-12-03",
-      "start": "17:00",
-      "end": "18:00",
-      "blurb": "I want students to takeaway a feeling of de-stress with nice music and warm milk and cookies. This event is purposely done just before finals week so hopefully ",
-      "rsvps": 8,
-      "image": "https://se-images.campuslabs.com/clink/images/5cd5c020-2665-4743-9215-ac30ae69741d3222b7ce-94fe-4791-9fd9-452e0a92297e.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/12929021"
-    },
-    {
-      "id": "12992531",
-      "name": "Exam Study Hall",
-      "org": "Entrepreneurship Club",
-      "theme": "Social",
-      "location": "Nicholson School of Communication and Media, Room 111",
-      "date": "2026-12-03",
-      "start": "17:00",
-      "end": "18:30",
-      "blurb": "Finals week is approaching, and the UCF Entrepreneurship Club is here to help you finish the semester strong! Join us for a supportive and productive study sess",
-      "rsvps": 0,
-      "image": "https://se-images.campuslabs.com/clink/images/c1d21801-febd-4f0f-940a-f927c9317adad9679480-0f3e-4e3a-ab4d-f267267392c6.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/12992531"
-    },
-    {
-      "id": "13002422",
-      "name": "Women's Group: Study Night",
-      "org": "Catholic Campus Ministry",
-      "theme": "Spirituality",
-      "location": "Catholic Campus Ministry at Northview ",
-      "date": "2026-12-03",
-      "start": "19:30",
-      "end": "21:00",
-      "blurb": "Our women's community will be having a study night this Thursday! If you're looking to go into finals week prepared, come out and study with a community of amaz",
-      "rsvps": 0,
-      "image": "https://se-images.campuslabs.com/clink/images/28c6d8aa-bc95-42b4-8a00-d84ab3985f9475bbfa95-3b0e-40c6-9222-c4aed6175fe7.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/13002422"
-    },
-    {
       "id": "12991082",
       "name": " Don't Stress, Grab Success! (Finals Survival Kits)",
       "org": "Transfer Engagement",
@@ -424,7 +302,7 @@
       "start": "09:00",
       "end": "17:00",
       "blurb": "The Transfer Engagement Team want to support your success during finals week through a goodie-bag distribution, and promote and provide opportunities for you to",
-      "rsvps": 2,
+      "rsvps": 5,
       "image": "https://se-images.campuslabs.com/clink/images/a5294d54-db49-4d51-9b4a-dd59fe0a0b385bd33cc0-be27-4015-8996-3d85c5f4d305.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/12991082"
     },
@@ -438,7 +316,7 @@
       "start": "10:00",
       "end": "12:00",
       "blurb": "Need a little caffeine and pastries to power through finals? Student Government has you covered! Take a break from studying and recharge with a coffee on us dur",
-      "rsvps": 1,
+      "rsvps": 7,
       "image": "https://se-images.campuslabs.com/clink/images/e79242a1-7c67-4b85-a099-7687c95cf2c68855e48a-73bf-433c-bc97-160b887dd785.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/12929776"
     },
@@ -447,13 +325,13 @@
       "name": "Maximizing Your Gap Year Talk w/ Princeton Review",
       "org": "Latino Medical Student Association Plus",
       "theme": "ThoughtfulLearning",
-      "location": "Online",
+      "location": "Online! Meeting link sent to you upon RSVP with the provided link!",
       "date": "2026-12-04",
       "start": "17:00",
       "end": "17:30",
-      "blurb": "Stay tuned for more information! \u30fbDecember 4, Friday \u30fb5:00 PM - 5:30 PM \u30fbOnline location: Zoom! See you there!",
-      "rsvps": 0,
-      "image": null,
+      "blurb": "&iexcl;Hola familia! Interested in taking a gap year before medical school? Then join LMSA+ and The Princeton Review for our last event of the semester, a virtu",
+      "rsvps": 1,
+      "image": "https://se-images.campuslabs.com/clink/images/b81b2997-a99f-44e7-be68-aee192bedc7c53484b06-9d7b-480b-a309-b08c476990a1.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/12984012"
     },
     {
@@ -494,7 +372,7 @@
       "start": "19:00",
       "end": "22:00",
       "blurb": "This Friday we'll be having a Christmas Potluck and Movie Night! We'll be watching a Christmas movie and enjoying some great food together, and we'll also have ",
-      "rsvps": 0,
+      "rsvps": 1,
       "image": "https://se-images.campuslabs.com/clink/images/c1d877c5-13b0-42f1-96af-e942db74fca74c1060fe-a95d-401d-9f00-ca98375ff12f.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/13002423"
     },
@@ -508,7 +386,7 @@
       "start": "10:00",
       "end": "12:00",
       "blurb": "Volunteers will pick up trash along the hiking path at Jay Blanchard Park to keep it a nice location for local recreational activities!",
-      "rsvps": 8,
+      "rsvps": 10,
       "image": "https://se-images.campuslabs.com/clink/images/9f675f65-b056-4a1a-8b23-c47a77607e01823b4681-8ccd-4cbd-85a0-3f07ef26a4b7.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/12990697"
     },
@@ -522,7 +400,7 @@
       "start": "11:00",
       "end": "17:00",
       "blurb": "When: Saturday, December 5th, 11:00am-5:00pm Where: Painted Oaks, 15100 Lake Pickett Rd About: UCF PALS CARD: Holiday Fest Volunteer Opportunity! \ud83c\udf84 Join us for ",
-      "rsvps": 4,
+      "rsvps": 3,
       "image": "https://se-images.campuslabs.com/clink/images/7521c3ca-9f2b-4638-86b8-9ada406b68c4f935bbbe-d7a6-4bac-a693-f450e63fe1f7.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/12859829"
     },
@@ -564,7 +442,7 @@
       "start": "22:00",
       "end": "23:45",
       "blurb": "Late-night studying calls for a breakfast break! Join Student Government for Midnight Breakfast during Kram for the Exam Week! Take a break from textbooks, enjo",
-      "rsvps": 1,
+      "rsvps": 6,
       "image": "https://se-images.campuslabs.com/clink/images/122037a5-fe87-4701-9a1f-0841d49e4963698c0311-d384-4208-8942-b56e1b5d385c.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/12929787"
     },
@@ -592,7 +470,7 @@
       "start": "12:00",
       "end": "14:00",
       "blurb": "Finals can be ruff, but we're here to help! Join Student Government, STEP at UCF, and Amish Pretzels for Paws & Pretzels during Kram for the Exam Week! Take a w",
-      "rsvps": 1,
+      "rsvps": 6,
       "image": "https://se-images.campuslabs.com/clink/images/5177d57e-dc5a-491a-a43b-c35499837c0d6ee170fc-6e4b-4636-80b6-2e2c788b534c.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/12929804"
     },
@@ -654,10 +532,6 @@
     }
   ],
   "keyDates": [
-    {
-      "date": "2026-12-03",
-      "label": "Last day of classes"
-    },
     {
       "date": "2026-12-04",
       "label": "Finals begin",
@@ -3919,12 +3793,6 @@
       "changes": {},
       "title": "ENC 1101 Lecture",
       "url": null,
-      "weather": {
-        "temp": 69,
-        "precip": 0,
-        "label": "Fog",
-        "icon": "fog"
-      },
       "courseTitle": "Writing & Composition"
     },
     {
@@ -3941,12 +3809,6 @@
       "changes": {},
       "title": "MAC 2312 Lecture",
       "url": null,
-      "weather": {
-        "temp": 76,
-        "precip": 1,
-        "label": "Mostly clear",
-        "icon": "sun"
-      },
       "courseTitle": "Calculus 2"
     },
     {
@@ -3963,12 +3825,6 @@
       "changes": {},
       "title": "PHY 2048 Lecture",
       "url": null,
-      "weather": {
-        "temp": 78,
-        "precip": 2,
-        "label": "Overcast",
-        "icon": "cloud"
-      },
       "courseTitle": "Physics: Mechanics"
     }
   ],
