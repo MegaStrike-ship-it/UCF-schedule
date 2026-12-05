@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T13:42:27.172604-05:00",
+  "generatedAt": "2026-12-04T20:31:50.000338-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -89,31 +89,31 @@
   "weather": {
     "place": "UCF Orlando",
     "current": {
-      "temp": 81,
-      "feelsLike": 88,
+      "temp": 76,
+      "feelsLike": 85,
       "label": "Overcast",
       "icon": "cloud",
-      "isDay": true
+      "isDay": false
     },
     "days": [
       {
         "date": "2026-12-04",
-        "label": "Showers",
-        "icon": "rain",
-        "high": 82,
+        "label": "Fog",
+        "icon": "fog",
+        "high": 84,
         "low": 71,
-        "precip": 25,
+        "precip": 18,
         "uv": 4,
         "sunrise": "07:02",
         "sunset": "17:27"
       },
       {
         "date": "2026-12-05",
-        "label": "Fog",
-        "icon": "fog",
+        "label": "Overcast",
+        "icon": "cloud",
         "high": 81,
-        "low": 69,
-        "precip": 22,
+        "low": 72,
+        "precip": 32,
         "uv": 5,
         "sunrise": "07:03",
         "sunset": "17:27"
@@ -122,9 +122,9 @@
         "date": "2026-12-06",
         "label": "Light drizzle",
         "icon": "drizzle",
-        "high": 86,
-        "low": 68,
-        "precip": 7,
+        "high": 85,
+        "low": 69,
+        "precip": 3,
         "uv": 5,
         "sunrise": "07:03",
         "sunset": "17:27"
@@ -133,7 +133,7 @@
         "date": "2026-12-07",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 85,
+        "high": 84,
         "low": 70,
         "precip": 5,
         "uv": 5,
@@ -142,10 +142,10 @@
       },
       {
         "date": "2026-12-08",
-        "label": "Light drizzle",
-        "icon": "drizzle",
-        "high": 86,
-        "low": 72,
+        "label": "Overcast",
+        "icon": "cloud",
+        "high": 85,
+        "low": 70,
         "precip": 28,
         "uv": 5,
         "sunrise": "07:05",
@@ -155,10 +155,10 @@
         "date": "2026-12-09",
         "label": "Light drizzle",
         "icon": "drizzle",
-        "high": 84,
-        "low": 70,
-        "precip": 13,
-        "uv": 4,
+        "high": 83,
+        "low": 69,
+        "precip": 17,
+        "uv": 5,
         "sunrise": "07:05",
         "sunset": "17:28"
       },
@@ -167,17 +167,17 @@
         "label": "Overcast",
         "icon": "cloud",
         "high": 84,
-        "low": 68,
-        "precip": 28,
+        "low": 63,
+        "precip": 25,
         "uv": 4,
         "sunrise": "07:06",
         "sunset": "17:28"
       }
     ],
     "air": {
-      "aqi": 35,
+      "aqi": 37,
       "label": "Good",
-      "pm25": 6.4
+      "pm25": 7.4
     }
   },
   "severe": [],
@@ -302,51 +302,9 @@
       "start": "09:00",
       "end": "17:00",
       "blurb": "The Transfer Engagement Team want to support your success during finals week through a goodie-bag distribution, and promote and provide opportunities for you to",
-      "rsvps": 10,
+      "rsvps": 12,
       "image": "https://se-images.campuslabs.com/clink/images/a5294d54-db49-4d51-9b4a-dd59fe0a0b385bd33cc0-be27-4015-8996-3d85c5f4d305.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/12991082"
-    },
-    {
-      "id": "12984012",
-      "name": "Maximizing Your Gap Year Talk w/ Princeton Review",
-      "org": "Latino Medical Student Association Plus",
-      "theme": "ThoughtfulLearning",
-      "location": "Online! Meeting link sent to you upon RSVP with the provided link!",
-      "date": "2026-12-04",
-      "start": "17:00",
-      "end": "17:30",
-      "blurb": "&iexcl;Hola familia! Interested in taking a gap year before medical school? Then join LMSA+ and The Princeton Review for our last event of the semester, a virtu",
-      "rsvps": 1,
-      "image": "https://se-images.campuslabs.com/clink/images/b81b2997-a99f-44e7-be68-aee192bedc7c53484b06-9d7b-480b-a309-b08c476990a1.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/12984012"
-    },
-    {
-      "id": "12892468",
-      "name": "Phi Alpha Nu Pi Graduation + Induction + Networking",
-      "org": "Phi Alpha Social Work Honor Society",
-      "theme": "Social",
-      "location": "DPAC 403A",
-      "date": "2026-12-04",
-      "start": "17:30",
-      "end": "19:30",
-      "blurb": "Phi Alpha Nu Pi members who are graduating or joining are invited to our blended Induction and Graduation ceremony! Graduating members will also be able to rece",
-      "rsvps": 30,
-      "image": "https://se-images.campuslabs.com/clink/images/f1763ff7-924a-489a-9c6a-3b7d26c6647c9024f35f-4bc9-4317-9a51-eb9a3c7ceaa5.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/12892468"
-    },
-    {
-      "id": "12928908",
-      "name": "Candy Apple Craze",
-      "org": "Towers I Apartments",
-      "theme": "Social",
-      "location": "Tower I First Floor Lobby ",
-      "date": "2026-12-04",
-      "start": "18:30",
-      "end": "19:30",
-      "blurb": "This program will offer students an interactive fall celebration designed to foster peer connection and community building. Participants will enjoy a DIY candy ",
-      "rsvps": 2,
-      "image": "https://se-images.campuslabs.com/clink/images/e2374955-a48c-42f4-814c-4f0472762afafe35d323-d063-47bb-ba05-500dc36b5ec4.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/12928908"
     },
     {
       "id": "13002423",
@@ -372,7 +330,7 @@
       "start": "10:00",
       "end": "12:00",
       "blurb": "Volunteers will pick up trash along the hiking path at Jay Blanchard Park to keep it a nice location for local recreational activities!",
-      "rsvps": 9,
+      "rsvps": 7,
       "image": "https://se-images.campuslabs.com/clink/images/9f675f65-b056-4a1a-8b23-c47a77607e01823b4681-8ccd-4cbd-85a0-3f07ef26a4b7.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/12990697"
     },
