@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T20:31:50.000338-05:00",
+  "generatedAt": "2026-12-05T13:36:56.741308-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -89,42 +89,31 @@
   "weather": {
     "place": "UCF Orlando",
     "current": {
-      "temp": 76,
-      "feelsLike": 85,
+      "temp": 82,
+      "feelsLike": 91,
       "label": "Overcast",
       "icon": "cloud",
-      "isDay": false
+      "isDay": true
     },
     "days": [
-      {
-        "date": "2026-12-04",
-        "label": "Fog",
-        "icon": "fog",
-        "high": 84,
-        "low": 71,
-        "precip": 18,
-        "uv": 4,
-        "sunrise": "07:02",
-        "sunset": "17:27"
-      },
       {
         "date": "2026-12-05",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 81,
-        "low": 72,
-        "precip": 32,
+        "high": 82,
+        "low": 71,
+        "precip": 19,
         "uv": 5,
         "sunrise": "07:03",
         "sunset": "17:27"
       },
       {
         "date": "2026-12-06",
-        "label": "Light drizzle",
-        "icon": "drizzle",
-        "high": 85,
-        "low": 69,
-        "precip": 3,
+        "label": "Fog",
+        "icon": "fog",
+        "high": 79,
+        "low": 71,
+        "precip": 12,
         "uv": 5,
         "sunrise": "07:03",
         "sunset": "17:27"
@@ -133,9 +122,9 @@
         "date": "2026-12-07",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 84,
-        "low": 70,
-        "precip": 5,
+        "high": 85,
+        "low": 69,
+        "precip": 1,
         "uv": 5,
         "sunrise": "07:04",
         "sunset": "17:27"
@@ -146,7 +135,7 @@
         "icon": "cloud",
         "high": 85,
         "low": 70,
-        "precip": 28,
+        "precip": 41,
         "uv": 5,
         "sunrise": "07:05",
         "sunset": "17:28"
@@ -157,27 +146,38 @@
         "icon": "drizzle",
         "high": 83,
         "low": 69,
-        "precip": 17,
+        "precip": 18,
         "uv": 5,
         "sunrise": "07:05",
         "sunset": "17:28"
       },
       {
         "date": "2026-12-10",
-        "label": "Overcast",
-        "icon": "cloud",
+        "label": "Light drizzle",
+        "icon": "drizzle",
         "high": 84,
-        "low": 63,
-        "precip": 25,
+        "low": 62,
+        "precip": 29,
         "uv": 4,
         "sunrise": "07:06",
+        "sunset": "17:28"
+      },
+      {
+        "date": "2026-12-11",
+        "label": "Overcast",
+        "icon": "cloud",
+        "high": 65,
+        "low": 51,
+        "precip": 17,
+        "uv": 4,
+        "sunrise": "07:07",
         "sunset": "17:28"
       }
     ],
     "air": {
-      "aqi": 37,
+      "aqi": 40,
       "label": "Good",
-      "pm25": 7.4
+      "pm25": 7.7
     }
   },
   "severe": [],
@@ -293,48 +293,6 @@
   ],
   "events": [
     {
-      "id": "12991082",
-      "name": " Don't Stress, Grab Success! (Finals Survival Kits)",
-      "org": "Transfer Engagement",
-      "theme": "Social",
-      "location": "Office of Student Involvement",
-      "date": "2026-12-04",
-      "start": "09:00",
-      "end": "17:00",
-      "blurb": "The Transfer Engagement Team want to support your success during finals week through a goodie-bag distribution, and promote and provide opportunities for you to",
-      "rsvps": 12,
-      "image": "https://se-images.campuslabs.com/clink/images/a5294d54-db49-4d51-9b4a-dd59fe0a0b385bd33cc0-be27-4015-8996-3d85c5f4d305.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/12991082"
-    },
-    {
-      "id": "13002423",
-      "name": "Christmas Potluck and Movie Night",
-      "org": "Catholic Campus Ministry",
-      "theme": "Social",
-      "location": "Catholic Center at CCM",
-      "date": "2026-12-04",
-      "start": "19:00",
-      "end": "22:00",
-      "blurb": "This Friday we'll be having a Christmas Potluck and Movie Night! We'll be watching a Christmas movie and enjoying some great food together, and we'll also have ",
-      "rsvps": 1,
-      "image": "https://se-images.campuslabs.com/clink/images/c1d877c5-13b0-42f1-96af-e942db74fca74c1060fe-a95d-401d-9f00-ca98375ff12f.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/13002423"
-    },
-    {
-      "id": "12990697",
-      "name": "Jay Blanchard Park Clean-Up",
-      "org": "Volunteer UCF",
-      "theme": "CommunityService",
-      "location": "Jay Blanchard Park",
-      "date": "2026-12-05",
-      "start": "10:00",
-      "end": "12:00",
-      "blurb": "Volunteers will pick up trash along the hiking path at Jay Blanchard Park to keep it a nice location for local recreational activities!",
-      "rsvps": 7,
-      "image": "https://se-images.campuslabs.com/clink/images/9f675f65-b056-4a1a-8b23-c47a77607e01823b4681-8ccd-4cbd-85a0-3f07ef26a4b7.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/12990697"
-    },
-    {
       "id": "12859829",
       "name": "UCF PALS CARD: Holiday Fest Volunteer Opportunity!",
       "org": "National Student Speech Language Hearing Association (NSSLHA) - Orlando",
@@ -386,7 +344,7 @@
       "start": "22:00",
       "end": "23:45",
       "blurb": "Late-night studying calls for a breakfast break! Join Student Government for Midnight Breakfast during Kram for the Exam Week! Take a break from textbooks, enjo",
-      "rsvps": 6,
+      "rsvps": 7,
       "image": "https://se-images.campuslabs.com/clink/images/122037a5-fe87-4701-9a1f-0841d49e4963698c0311-d384-4208-8942-b56e1b5d385c.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/12929787"
     },
@@ -476,11 +434,6 @@
     }
   ],
   "keyDates": [
-    {
-      "date": "2026-12-04",
-      "label": "Finals begin",
-      "note": "Through Dec 10"
-    },
     {
       "date": "2026-12-10",
       "label": "Finals end"
@@ -3775,33 +3728,6 @@
   "alerts": [],
   "assignments": [
     {
-      "course": "MAC 2312",
-      "courseTitle": "Calculus 2",
-      "title": "Power Series and Functions Section 6.1",
-      "dueAt": "2026-11-04T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=11&year=2026#assignment_9672803"
-    },
-    {
-      "course": "ENC 1101",
-      "courseTitle": "Writing & Composition",
-      "title": "Discussion Post #10:  Visual Rhetoric",
-      "dueAt": "2026-11-04T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1521509&month=11&year=2026#assignment_9701043"
-    },
-    {
-      "course": "ENC 1101",
-      "courseTitle": "Writing & Composition",
-      "title": "Upload Class Assignment Here - Week 11a",
-      "dueAt": "2026-11-04T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1521509&month=11&year=2026#assignment_9762300"
-    },
-    {
       "course": "ENC 1101",
       "courseTitle": "Writing & Composition",
       "title": "Upload Class Assignment Here - Week 11b - Genres for MA3",
@@ -4133,6 +4059,33 @@
       "points": null,
       "overdue": false,
       "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1523212&month=12&year=2026#assignment_9685475"
+    },
+    {
+      "course": "ENC 1101",
+      "courseTitle": "Writing & Composition",
+      "title": "ePortfolio Presentations (Post your ePortfolio URLs Here)",
+      "dueAt": "2026-12-09T00:00:00-05:00",
+      "points": null,
+      "overdue": false,
+      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1521509&month=12&year=2026#assignment_9701057"
+    },
+    {
+      "course": "ENC 1101",
+      "courseTitle": "Writing & Composition",
+      "title": "Major Assignment #4: ePortfolio",
+      "dueAt": "2026-12-09T00:00:00-05:00",
+      "points": null,
+      "overdue": false,
+      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1521509&month=12&year=2026#assignment_9701082"
+    },
+    {
+      "course": "EGS 1006C",
+      "courseTitle": "Intro to Engineering",
+      "title": "EGN 1006C LECTURE: Syllabus Quiz (Academic Engagement Activity for Financial Aid)",
+      "dueAt": "2026-12-10T00:00:00-05:00",
+      "points": null,
+      "overdue": false,
+      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1519775&month=12&year=2026#assignment_9699601"
     }
   ],
   "recentChanges": []
