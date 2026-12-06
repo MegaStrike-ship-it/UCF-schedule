@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T13:36:56.741308-05:00",
+  "generatedAt": "2026-12-05T19:45:43.259281-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -89,31 +89,31 @@
   "weather": {
     "place": "UCF Orlando",
     "current": {
-      "temp": 82,
-      "feelsLike": 91,
-      "label": "Overcast",
-      "icon": "cloud",
-      "isDay": true
+      "temp": 77,
+      "feelsLike": 86,
+      "label": "Mostly clear",
+      "icon": "sun",
+      "isDay": false
     },
     "days": [
       {
         "date": "2026-12-05",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 82,
-        "low": 71,
-        "precip": 19,
+        "high": 84,
+        "low": 75,
+        "precip": 28,
         "uv": 5,
         "sunrise": "07:03",
         "sunset": "17:27"
       },
       {
         "date": "2026-12-06",
-        "label": "Fog",
-        "icon": "fog",
-        "high": 79,
+        "label": "Light drizzle",
+        "icon": "drizzle",
+        "high": 80,
         "low": 71,
-        "precip": 12,
+        "precip": 11,
         "uv": 5,
         "sunrise": "07:03",
         "sunset": "17:27"
@@ -123,19 +123,19 @@
         "label": "Overcast",
         "icon": "cloud",
         "high": 85,
-        "low": 69,
-        "precip": 1,
+        "low": 70,
+        "precip": 17,
         "uv": 5,
         "sunrise": "07:04",
         "sunset": "17:27"
       },
       {
         "date": "2026-12-08",
-        "label": "Overcast",
-        "icon": "cloud",
+        "label": "Drizzle",
+        "icon": "drizzle",
         "high": 85,
         "low": 70,
-        "precip": 41,
+        "precip": 42,
         "uv": 5,
         "sunrise": "07:05",
         "sunset": "17:28"
@@ -146,18 +146,18 @@
         "icon": "drizzle",
         "high": 83,
         "low": 69,
-        "precip": 18,
+        "precip": 16,
         "uv": 5,
         "sunrise": "07:05",
         "sunset": "17:28"
       },
       {
         "date": "2026-12-10",
-        "label": "Light drizzle",
+        "label": "Drizzle",
         "icon": "drizzle",
-        "high": 84,
-        "low": 62,
-        "precip": 29,
+        "high": 82,
+        "low": 60,
+        "precip": 36,
         "uv": 4,
         "sunrise": "07:06",
         "sunset": "17:28"
@@ -166,7 +166,7 @@
         "date": "2026-12-11",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 65,
+        "high": 64,
         "low": 51,
         "precip": 17,
         "uv": 4,
@@ -175,9 +175,9 @@
       }
     ],
     "air": {
-      "aqi": 40,
+      "aqi": 34,
       "label": "Good",
-      "pm25": 7.7
+      "pm25": 3.5
     }
   },
   "severe": [],
@@ -292,20 +292,6 @@
     }
   ],
   "events": [
-    {
-      "id": "12859829",
-      "name": "UCF PALS CARD: Holiday Fest Volunteer Opportunity!",
-      "org": "National Student Speech Language Hearing Association (NSSLHA) - Orlando",
-      "theme": "CommunityService",
-      "location": "Painted Oaks, 15100 Lake Pickett Rd",
-      "date": "2026-12-05",
-      "start": "11:00",
-      "end": "17:00",
-      "blurb": "When: Saturday, December 5th, 11:00am-5:00pm Where: Painted Oaks, 15100 Lake Pickett Rd About: UCF PALS CARD: Holiday Fest Volunteer Opportunity! \ud83c\udf84 Join us for ",
-      "rsvps": 3,
-      "image": "https://se-images.campuslabs.com/clink/images/7521c3ca-9f2b-4638-86b8-9ada406b68c4f935bbbe-d7a6-4bac-a693-f450e63fe1f7.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/12859829"
-    },
     {
       "id": "13002424",
       "name": "Sunday Mass",
