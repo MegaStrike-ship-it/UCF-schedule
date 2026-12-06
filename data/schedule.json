@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T19:45:43.259281-05:00",
+  "generatedAt": "2026-12-06T13:31:15.546338-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -89,31 +89,20 @@
   "weather": {
     "place": "UCF Orlando",
     "current": {
-      "temp": 77,
-      "feelsLike": 86,
-      "label": "Mostly clear",
-      "icon": "sun",
-      "isDay": false
+      "temp": 81,
+      "feelsLike": 87,
+      "label": "Partly cloudy",
+      "icon": "cloud",
+      "isDay": true
     },
     "days": [
       {
-        "date": "2026-12-05",
-        "label": "Overcast",
-        "icon": "cloud",
-        "high": 84,
-        "low": 75,
-        "precip": 28,
-        "uv": 5,
-        "sunrise": "07:03",
-        "sunset": "17:27"
-      },
-      {
         "date": "2026-12-06",
-        "label": "Light drizzle",
-        "icon": "drizzle",
-        "high": 80,
-        "low": 71,
-        "precip": 11,
+        "label": "Fog",
+        "icon": "fog",
+        "high": 82,
+        "low": 70,
+        "precip": 15,
         "uv": 5,
         "sunrise": "07:03",
         "sunset": "17:27"
@@ -122,21 +111,21 @@
         "date": "2026-12-07",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 85,
-        "low": 70,
-        "precip": 17,
+        "high": 81,
+        "low": 71,
+        "precip": 15,
         "uv": 5,
         "sunrise": "07:04",
         "sunset": "17:27"
       },
       {
         "date": "2026-12-08",
-        "label": "Drizzle",
-        "icon": "drizzle",
-        "high": 85,
-        "low": 70,
-        "precip": 42,
-        "uv": 5,
+        "label": "Light rain",
+        "icon": "rain",
+        "high": 75,
+        "low": 67,
+        "precip": 15,
+        "uv": 2,
         "sunrise": "07:05",
         "sunset": "17:28"
       },
@@ -144,8 +133,8 @@
         "date": "2026-12-09",
         "label": "Light drizzle",
         "icon": "drizzle",
-        "high": 83,
-        "low": 69,
+        "high": 84,
+        "low": 67,
         "precip": 16,
         "uv": 5,
         "sunrise": "07:05",
@@ -155,9 +144,9 @@
         "date": "2026-12-10",
         "label": "Drizzle",
         "icon": "drizzle",
-        "high": 82,
+        "high": 79,
         "low": 60,
-        "precip": 36,
+        "precip": 25,
         "uv": 4,
         "sunrise": "07:06",
         "sunset": "17:28"
@@ -166,18 +155,29 @@
         "date": "2026-12-11",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 64,
-        "low": 51,
-        "precip": 17,
+        "high": 65,
+        "low": 52,
+        "precip": 12,
+        "uv": 4,
+        "sunrise": "07:07",
+        "sunset": "17:28"
+      },
+      {
+        "date": "2026-12-12",
+        "label": "Overcast",
+        "icon": "cloud",
+        "high": 72,
+        "low": 49,
+        "precip": 11,
         "uv": 4,
         "sunrise": "07:07",
         "sunset": "17:28"
       }
     ],
     "air": {
-      "aqi": 34,
+      "aqi": 46,
       "label": "Good",
-      "pm25": 3.5
+      "pm25": 5.2
     }
   },
   "severe": [],
@@ -293,20 +293,6 @@
   ],
   "events": [
     {
-      "id": "13002424",
-      "name": "Sunday Mass",
-      "org": "Catholic Campus Ministry",
-      "theme": "Spirituality",
-      "location": "The Live Oak Ballroom ",
-      "date": "2026-12-06",
-      "start": "12:00",
-      "end": "13:15",
-      "blurb": "Mass is the center of our Catholic Faith. It's where we come together as a Church to worship God through Christ's offering of Himself to the Father and for us i",
-      "rsvps": 0,
-      "image": "https://se-images.campuslabs.com/clink/images/b26dd1bb-8eeb-4ed1-83ba-c09d69337291ab7f1f18-46f2-4926-bc90-2aab01f9fec1.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/13002424"
-    },
-    {
       "id": "12578741",
       "name": "Meditation Monday",
       "org": "Bhakti Yoga Club ",
@@ -330,7 +316,7 @@
       "start": "22:00",
       "end": "23:45",
       "blurb": "Late-night studying calls for a breakfast break! Join Student Government for Midnight Breakfast during Kram for the Exam Week! Take a break from textbooks, enjo",
-      "rsvps": 7,
+      "rsvps": 8,
       "image": "https://se-images.campuslabs.com/clink/images/122037a5-fe87-4701-9a1f-0841d49e4963698c0311-d384-4208-8942-b56e1b5d385c.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/12929787"
     },
@@ -358,7 +344,7 @@
       "start": "12:00",
       "end": "14:00",
       "blurb": "Finals can be ruff, but we're here to help! Join Student Government, STEP at UCF, and Amish Pretzels for Paws & Pretzels during Kram for the Exam Week! Take a w",
-      "rsvps": 7,
+      "rsvps": 8,
       "image": "https://se-images.campuslabs.com/clink/images/5177d57e-dc5a-491a-a43b-c35499837c0d6ee170fc-6e4b-4636-80b6-2e2c788b534c.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/12929804"
     },
@@ -389,6 +375,34 @@
       "rsvps": 0,
       "image": "https://se-images.campuslabs.com/clink/images/239889c0-8a8d-45e0-9d42-9a4f44c5b4b8e643bb3c-779a-460f-8815-e70280cd318b.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/12857997"
+    },
+    {
+      "id": "13017413",
+      "name": "Garage Worship Night",
+      "org": "Baptist Collegiate Ministries",
+      "theme": "Spirituality",
+      "location": "Garage C AT UCF",
+      "date": "2026-12-10",
+      "start": "19:30",
+      "end": "20:30",
+      "blurb": "WORSHIP NIGHT THIS THURSDAY!! \ud83e\udd29\ud83d\ude4c Come hang out with us for a night of worship at Garage C! We&rsquo;ll have hot chocolate, so grab a friend and come join us! \u2615\ufe0f",
+      "rsvps": 0,
+      "image": "https://se-images.campuslabs.com/clink/images/ed59c79f-d5a7-4911-942a-3ebce38cb9ca9632df80-02fc-4ddf-8edb-6c40bc40b875.png?preset=small-sq",
+      "url": "https://ucf.campuslabs.com/engage/event/13017413"
+    },
+    {
+      "id": "13017414",
+      "name": "Garage Worship Night",
+      "org": "Baptist Collegiate Ministries",
+      "theme": "Spirituality",
+      "location": "Garage C AT UCF",
+      "date": "2026-12-10",
+      "start": "19:30",
+      "end": "20:30",
+      "blurb": "WORSHIP NIGHT THIS THURSDAY!! \ud83e\udd29\ud83d\ude4c Come hang out with us for a night of worship at Garage C! We&rsquo;ll have hot chocolate, so grab a friend and come join us! \u2615\ufe0f",
+      "rsvps": 0,
+      "image": "https://se-images.campuslabs.com/clink/images/ed59c79f-d5a7-4911-942a-3ebce38cb9ca9632df80-02fc-4ddf-8edb-6c40bc40b875.png?preset=small-sq",
+      "url": "https://ucf.campuslabs.com/engage/event/13017414"
     },
     {
       "id": "12996158",
@@ -3714,24 +3728,6 @@
   "alerts": [],
   "assignments": [
     {
-      "course": "ENC 1101",
-      "courseTitle": "Writing & Composition",
-      "title": "Upload Class Assignment Here - Week 11b - Genres for MA3",
-      "dueAt": "2026-11-05T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1521509&month=11&year=2026#assignment_9766014"
-    },
-    {
-      "course": "EGS 1006C",
-      "courseTitle": "Intro to Engineering",
-      "title": "Attendance Quiz - Week 11 - Nov. 6 (Employer Panel Quiz)",
-      "dueAt": "2026-11-06T09:30:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1519775&month=11&year=2026#assignment_9767248"
-    },
-    {
       "course": "MAC 2312",
       "courseTitle": "Calculus 2",
       "title": "Combining Power Series Section 6.2",
@@ -4025,7 +4021,7 @@
       "title": "Robot Challenge Peer Eval Assignment",
       "dueAt": "2026-12-06T00:00:00-05:00",
       "points": null,
-      "overdue": false,
+      "overdue": true,
       "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1519779&month=12&year=2026#assignment_9671394"
     },
     {
@@ -4034,7 +4030,7 @@
       "title": "Robot Challenge Reflections Assignment",
       "dueAt": "2026-12-06T00:00:00-05:00",
       "points": null,
-      "overdue": false,
+      "overdue": true,
       "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1519779&month=12&year=2026#assignment_9671396"
     },
     {
@@ -4072,6 +4068,24 @@
       "points": null,
       "overdue": false,
       "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1519775&month=12&year=2026#assignment_9699601"
+    },
+    {
+      "course": "MAC 2312",
+      "courseTitle": "Calculus 2",
+      "title": "Non-Credit Practice of Applications of Integration",
+      "dueAt": "2026-12-10T00:00:00-05:00",
+      "points": null,
+      "overdue": false,
+      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=12&year=2026#assignment_9672816"
+    },
+    {
+      "course": "MAC 2312",
+      "courseTitle": "Calculus 2",
+      "title": "Non-Credit Practice of Improper Integrals Arc Length and Parametric Equations",
+      "dueAt": "2026-12-10T00:00:00-05:00",
+      "points": null,
+      "overdue": false,
+      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=12&year=2026#assignment_9672818"
     }
   ],
   "recentChanges": []
