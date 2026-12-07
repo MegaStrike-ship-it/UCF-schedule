@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T19:56:26.528068-05:00",
+  "generatedAt": "2026-12-07T18:34:40.227920-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -89,43 +89,32 @@
   "weather": {
     "place": "UCF Orlando",
     "current": {
-      "temp": 79,
-      "feelsLike": 89,
-      "label": "Overcast",
-      "icon": "cloud",
+      "temp": 78,
+      "feelsLike": 85,
+      "label": "Clear",
+      "icon": "sun",
       "isDay": false
     },
     "days": [
       {
-        "date": "2026-12-06",
-        "label": "Fog",
-        "icon": "fog",
-        "high": 83,
-        "low": 70,
-        "precip": 13,
-        "uv": 5,
-        "sunrise": "07:03",
-        "sunset": "17:27"
-      },
-      {
         "date": "2026-12-07",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 80,
+        "high": 84,
         "low": 71,
-        "precip": 3,
+        "precip": 5,
         "uv": 5,
         "sunrise": "07:04",
         "sunset": "17:27"
       },
       {
         "date": "2026-12-08",
-        "label": "Fog",
-        "icon": "fog",
+        "label": "Overcast",
+        "icon": "cloud",
         "high": 75,
-        "low": 66,
-        "precip": 16,
-        "uv": 2,
+        "low": 67,
+        "precip": 6,
+        "uv": 4,
         "sunrise": "07:05",
         "sunset": "17:28"
       },
@@ -134,19 +123,19 @@
         "label": "Light drizzle",
         "icon": "drizzle",
         "high": 82,
-        "low": 66,
-        "precip": 20,
-        "uv": 5,
+        "low": 64,
+        "precip": 11,
+        "uv": 4,
         "sunrise": "07:05",
         "sunset": "17:28"
       },
       {
         "date": "2026-12-10",
-        "label": "Drizzle",
-        "icon": "drizzle",
-        "high": 80,
+        "label": "Showers",
+        "icon": "rain",
+        "high": 73,
         "low": 60,
-        "precip": 38,
+        "precip": 52,
         "uv": 4,
         "sunrise": "07:06",
         "sunset": "17:28"
@@ -155,29 +144,40 @@
         "date": "2026-12-11",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 65,
-        "low": 52,
-        "precip": 13,
-        "uv": 4,
+        "high": 64,
+        "low": 49,
+        "precip": 8,
+        "uv": 5,
         "sunrise": "07:07",
         "sunset": "17:28"
       },
       {
         "date": "2026-12-12",
-        "label": "Partly cloudy",
+        "label": "Overcast",
         "icon": "cloud",
-        "high": 74,
-        "low": 51,
-        "precip": 9,
-        "uv": 4,
+        "high": 72,
+        "low": 48,
+        "precip": 2,
+        "uv": 5,
         "sunrise": "07:07",
         "sunset": "17:28"
+      },
+      {
+        "date": "2026-12-13",
+        "label": "Light drizzle",
+        "icon": "drizzle",
+        "high": 75,
+        "low": 61,
+        "precip": 54,
+        "uv": 3,
+        "sunrise": "07:08",
+        "sunset": "17:29"
       }
     ],
     "air": {
-      "aqi": 45,
-      "label": "Good",
-      "pm25": 9.8
+      "aqi": 53,
+      "label": "Moderate",
+      "pm25": 14.7
     }
   },
   "severe": [],
@@ -316,7 +316,7 @@
       "start": "22:00",
       "end": "23:45",
       "blurb": "Late-night studying calls for a breakfast break! Join Student Government for Midnight Breakfast during Kram for the Exam Week! Take a break from textbooks, enjo",
-      "rsvps": 8,
+      "rsvps": 11,
       "image": "https://se-images.campuslabs.com/clink/images/122037a5-fe87-4701-9a1f-0841d49e4963698c0311-d384-4208-8942-b56e1b5d385c.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/12929787"
     },
@@ -344,7 +344,7 @@
       "start": "12:00",
       "end": "14:00",
       "blurb": "Finals can be ruff, but we're here to help! Join Student Government, STEP at UCF, and Amish Pretzels for Paws & Pretzels during Kram for the Exam Week! Take a w",
-      "rsvps": 8,
+      "rsvps": 10,
       "image": "https://se-images.campuslabs.com/clink/images/5177d57e-dc5a-491a-a43b-c35499837c0d6ee170fc-6e4b-4636-80b6-2e2c788b534c.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/12929804"
     },
@@ -3926,15 +3926,6 @@
       "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1519775&month=11&year=2026#assignment_9795285"
     },
     {
-      "course": "ENC 1101",
-      "courseTitle": "Writing & Composition",
-      "title": "Extra Credit: Visit The Writing Center For A Session",
-      "dueAt": "2026-11-21T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1521509&month=11&year=2026#assignment_9701061"
-    },
-    {
       "course": "EGS 1006C",
       "courseTitle": "Intro to Engineering",
       "title": "Forage Simulation Quiz",
@@ -4016,6 +4007,15 @@
       "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=12&year=2026#assignment_9672812"
     },
     {
+      "course": "ENC 1101",
+      "courseTitle": "Writing & Composition",
+      "title": "Extra Credit: Visit The Writing Center For A Session",
+      "dueAt": "2026-12-04T00:00:00-05:00",
+      "points": null,
+      "overdue": true,
+      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1521509&month=12&year=2026#assignment_9701061"
+    },
+    {
       "course": "EGS 1006C",
       "courseTitle": "Intro to Engineering",
       "title": "Robot Challenge Peer Eval Assignment",
@@ -4039,7 +4039,7 @@
       "title": "End of semester knowledge assessment - Requires Respondus LockDown Browser + Webcam",
       "dueAt": "2026-12-07T00:00:00-05:00",
       "points": null,
-      "overdue": false,
+      "overdue": true,
       "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1523212&month=12&year=2026#assignment_9685475"
     },
     {
