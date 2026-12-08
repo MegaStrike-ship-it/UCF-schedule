@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T18:34:40.227920-05:00",
+  "generatedAt": "2026-12-08T16:44:36.774384-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -89,53 +89,42 @@
   "weather": {
     "place": "UCF Orlando",
     "current": {
-      "temp": 78,
-      "feelsLike": 85,
-      "label": "Clear",
-      "icon": "sun",
-      "isDay": false
+      "temp": 75,
+      "feelsLike": 82,
+      "label": "Overcast",
+      "icon": "cloud",
+      "isDay": true
     },
     "days": [
-      {
-        "date": "2026-12-07",
-        "label": "Overcast",
-        "icon": "cloud",
-        "high": 84,
-        "low": 71,
-        "precip": 5,
-        "uv": 5,
-        "sunrise": "07:04",
-        "sunset": "17:27"
-      },
       {
         "date": "2026-12-08",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 75,
-        "low": 67,
-        "precip": 6,
-        "uv": 4,
+        "high": 77,
+        "low": 68,
+        "precip": 26,
+        "uv": 3,
         "sunrise": "07:05",
         "sunset": "17:28"
       },
       {
         "date": "2026-12-09",
-        "label": "Light drizzle",
+        "label": "Drizzle",
         "icon": "drizzle",
-        "high": 82,
-        "low": 64,
-        "precip": 11,
-        "uv": 4,
+        "high": 76,
+        "low": 67,
+        "precip": 14,
+        "uv": 5,
         "sunrise": "07:05",
         "sunset": "17:28"
       },
       {
         "date": "2026-12-10",
-        "label": "Showers",
+        "label": "Rain",
         "icon": "rain",
-        "high": 73,
+        "high": 72,
         "low": 60,
-        "precip": 52,
+        "precip": 63,
         "uv": 4,
         "sunrise": "07:06",
         "sunset": "17:28"
@@ -145,39 +134,50 @@
         "label": "Overcast",
         "icon": "cloud",
         "high": 64,
-        "low": 49,
-        "precip": 8,
+        "low": 50,
+        "precip": 1,
         "uv": 5,
         "sunrise": "07:07",
         "sunset": "17:28"
       },
       {
         "date": "2026-12-12",
-        "label": "Overcast",
-        "icon": "cloud",
-        "high": 72,
+        "label": "Mostly clear",
+        "icon": "sun",
+        "high": 71,
         "low": 48,
-        "precip": 2,
+        "precip": 5,
         "uv": 5,
         "sunrise": "07:07",
         "sunset": "17:28"
       },
       {
         "date": "2026-12-13",
-        "label": "Light drizzle",
+        "label": "Heavy drizzle",
         "icon": "drizzle",
-        "high": 75,
-        "low": 61,
-        "precip": 54,
+        "high": 74,
+        "low": 60,
+        "precip": 59,
         "uv": 3,
         "sunrise": "07:08",
+        "sunset": "17:29"
+      },
+      {
+        "date": "2026-12-14",
+        "label": "Thunderstorms",
+        "icon": "storm",
+        "high": 77,
+        "low": 67,
+        "precip": 70,
+        "uv": 2,
+        "sunrise": "07:09",
         "sunset": "17:29"
       }
     ],
     "air": {
-      "aqi": 53,
+      "aqi": 51,
       "label": "Moderate",
-      "pm25": 14.7
+      "pm25": 14.3
     }
   },
   "severe": [],
@@ -293,34 +293,6 @@
   ],
   "events": [
     {
-      "id": "12578741",
-      "name": "Meditation Monday",
-      "org": "Bhakti Yoga Club ",
-      "theme": "Spirituality",
-      "location": "ISKCON Orlando",
-      "date": "2026-12-07",
-      "start": "19:00",
-      "end": "20:00",
-      "blurb": "Join us for Meditation Monday , a chance to slow down, step away from the busyness of college life, and reconnect with yourself in good company. Each week, we e",
-      "rsvps": 0,
-      "image": "https://se-images.campuslabs.com/clink/images/2a348e23-5afa-4435-9881-3cf5d2e0fcf9d119ad82-7c19-4653-b960-ea17a6d6b131.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/12578741"
-    },
-    {
-      "id": "12929787",
-      "name": "Kram For The Exam Week: Midnight Breakfast",
-      "org": "Student Government Executive Branch",
-      "theme": "CommunityService",
-      "location": "Student Union Atrium",
-      "date": "2026-12-07",
-      "start": "22:00",
-      "end": "23:45",
-      "blurb": "Late-night studying calls for a breakfast break! Join Student Government for Midnight Breakfast during Kram for the Exam Week! Take a break from textbooks, enjo",
-      "rsvps": 11,
-      "image": "https://se-images.campuslabs.com/clink/images/122037a5-fe87-4701-9a1f-0841d49e4963698c0311-d384-4208-8942-b56e1b5d385c.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/12929787"
-    },
-    {
       "id": "12857945",
       "name": "ARC @ UCF GBM A",
       "org": "Amateur Radio Club at UCF",
@@ -344,7 +316,7 @@
       "start": "12:00",
       "end": "14:00",
       "blurb": "Finals can be ruff, but we're here to help! Join Student Government, STEP at UCF, and Amish Pretzels for Paws & Pretzels during Kram for the Exam Week! Take a w",
-      "rsvps": 10,
+      "rsvps": 19,
       "image": "https://se-images.campuslabs.com/clink/images/5177d57e-dc5a-491a-a43b-c35499837c0d6ee170fc-6e4b-4636-80b6-2e2c788b534c.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/12929804"
     },
