@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T01:25:03.457976-05:00",
+  "generatedAt": "2026-12-09T19:35:05.437865-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -89,53 +89,53 @@
   "weather": {
     "place": "UCF Orlando",
     "current": {
-      "temp": 66,
-      "feelsLike": 70,
-      "label": "Clear",
-      "icon": "sun",
+      "temp": 71,
+      "feelsLike": 75,
+      "label": "Partly cloudy",
+      "icon": "cloud",
       "isDay": false
     },
     "days": [
       {
         "date": "2026-12-09",
-        "label": "Heavy rain",
-        "icon": "rain",
-        "high": 78,
+        "label": "Drizzle",
+        "icon": "drizzle",
+        "high": 77,
         "low": 66,
-        "precip": 40,
-        "uv": 5,
+        "precip": 28,
+        "uv": 3,
         "sunrise": "07:05",
         "sunset": "17:28"
       },
       {
         "date": "2026-12-10",
-        "label": "Rain",
-        "icon": "rain",
-        "high": 71,
-        "low": 60,
-        "precip": 53,
+        "label": "Drizzle",
+        "icon": "drizzle",
+        "high": 75,
+        "low": 56,
+        "precip": 42,
         "uv": 3,
         "sunrise": "07:06",
         "sunset": "17:28"
       },
       {
         "date": "2026-12-11",
-        "label": "Overcast",
-        "icon": "cloud",
+        "label": "Clear",
+        "icon": "sun",
         "high": 64,
-        "low": 50,
-        "precip": 1,
+        "low": 45,
+        "precip": 0,
         "uv": 5,
         "sunrise": "07:07",
         "sunset": "17:28"
       },
       {
         "date": "2026-12-12",
-        "label": "Clear",
-        "icon": "sun",
+        "label": "Overcast",
+        "icon": "cloud",
         "high": 72,
         "low": 48,
-        "precip": 7,
+        "precip": 5,
         "uv": 5,
         "sunrise": "07:07",
         "sunset": "17:28"
@@ -145,8 +145,8 @@
         "label": "Showers",
         "icon": "rain",
         "high": 76,
-        "low": 60,
-        "precip": 59,
+        "low": 64,
+        "precip": 64,
         "uv": 4,
         "sunrise": "07:08",
         "sunset": "17:29"
@@ -155,10 +155,10 @@
         "date": "2026-12-14",
         "label": "Thunderstorms",
         "icon": "storm",
-        "high": 76,
-        "low": 66,
-        "precip": 70,
-        "uv": 1,
+        "high": 78,
+        "low": 68,
+        "precip": 78,
+        "uv": 3,
         "sunrise": "07:09",
         "sunset": "17:29"
       },
@@ -168,16 +168,16 @@
         "icon": "drizzle",
         "high": 68,
         "low": 49,
-        "precip": 66,
+        "precip": 64,
         "uv": 4,
         "sunrise": "07:09",
         "sunset": "17:30"
       }
     ],
     "air": {
-      "aqi": 56,
+      "aqi": 57,
       "label": "Moderate",
-      "pm25": 14.4
+      "pm25": 14.1
     }
   },
   "severe": [],
@@ -292,34 +292,6 @@
     }
   ],
   "events": [
-    {
-      "id": "12929804",
-      "name": "Kram For The Exam Week: Paws & Pretzels",
-      "org": "Student Government Executive Branch",
-      "theme": "Social",
-      "location": "Student Union Patio",
-      "date": "2026-12-09",
-      "start": "12:00",
-      "end": "14:00",
-      "blurb": "Finals can be ruff, but we're here to help! Join Student Government, STEP at UCF, and Amish Pretzels for Paws & Pretzels during Kram for the Exam Week! Take a w",
-      "rsvps": 20,
-      "image": "https://se-images.campuslabs.com/clink/images/5177d57e-dc5a-491a-a43b-c35499837c0d6ee170fc-6e4b-4636-80b6-2e2c788b534c.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/12929804"
-    },
-    {
-      "id": "12879770",
-      "name": "Bi-Monthly General Meeting",
-      "org": "Student Veterans of America @ UCF",
-      "theme": "GroupBusiness",
-      "location": "Military and Veteran Success Center",
-      "date": "2026-12-09",
-      "start": "16:00",
-      "end": "17:00",
-      "blurb": "Join the UCF Student Veterans Association (SVA) for our general membership meeting! As we continue to grow our organization and build a strong foundation, we in",
-      "rsvps": 0,
-      "image": "https://se-images.campuslabs.com/clink/images/08dd9c68-32dd-4a5c-b9ba-385fbcecf6f359fd5e95-739c-4a3a-ab98-95a70367db94.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/12879770"
-    },
     {
       "id": "12857997",
       "name": "ARC @ UCF GBM B",
@@ -3704,24 +3676,6 @@
       "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1519779&month=11&year=2026#assignment_9671392"
     },
     {
-      "course": "EGS 1006C",
-      "courseTitle": "Intro to Engineering",
-      "title": "Lab 11 Entry Attendance",
-      "dueAt": "2026-11-09T09:10:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1519779&month=11&year=2026#assignment_9709011"
-    },
-    {
-      "course": "EGS 1006C",
-      "courseTitle": "Intro to Engineering",
-      "title": "Lab 11 Exit Attendance",
-      "dueAt": "2026-11-09T10:25:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1519779&month=11&year=2026#assignment_9709000"
-    },
-    {
       "course": "MAC 2312",
       "courseTitle": "Calculus 2",
       "title": "Differentiating and Integrating Power Series Section 6.2",
@@ -4044,6 +3998,24 @@
       "points": null,
       "overdue": false,
       "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=12&year=2026#assignment_9672820"
+    },
+    {
+      "course": "MAC 2312",
+      "courseTitle": "Calculus 2",
+      "title": "Non-Credit Practice of Series Tests",
+      "dueAt": "2026-12-10T00:00:00-05:00",
+      "points": null,
+      "overdue": false,
+      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=12&year=2026#assignment_9672821"
+    },
+    {
+      "course": "MAC 2312",
+      "courseTitle": "Calculus 2",
+      "title": "Non-Credit Practice of Techniques of Integration",
+      "dueAt": "2026-12-10T00:00:00-05:00",
+      "points": null,
+      "overdue": false,
+      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=12&year=2026#assignment_9672817"
     }
   ],
   "recentChanges": []
