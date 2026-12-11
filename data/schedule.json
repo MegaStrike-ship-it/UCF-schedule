@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T19:35:05.437865-05:00",
+  "generatedAt": "2026-12-10T22:01:31.738883-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -89,41 +89,30 @@
   "weather": {
     "place": "UCF Orlando",
     "current": {
-      "temp": 71,
-      "feelsLike": 75,
-      "label": "Partly cloudy",
-      "icon": "cloud",
+      "temp": 58,
+      "feelsLike": 55,
+      "label": "Clear",
+      "icon": "sun",
       "isDay": false
     },
     "days": [
       {
-        "date": "2026-12-09",
-        "label": "Drizzle",
-        "icon": "drizzle",
-        "high": 77,
-        "low": 66,
-        "precip": 28,
-        "uv": 3,
-        "sunrise": "07:05",
-        "sunset": "17:28"
-      },
-      {
         "date": "2026-12-10",
-        "label": "Drizzle",
-        "icon": "drizzle",
+        "label": "Heavy rain",
+        "icon": "rain",
         "high": 75,
-        "low": 56,
-        "precip": 42,
-        "uv": 3,
+        "low": 57,
+        "precip": 51,
+        "uv": 4,
         "sunrise": "07:06",
         "sunset": "17:28"
       },
       {
         "date": "2026-12-11",
-        "label": "Clear",
-        "icon": "sun",
-        "high": 64,
-        "low": 45,
+        "label": "Overcast",
+        "icon": "cloud",
+        "high": 58,
+        "low": 46,
         "precip": 0,
         "uv": 5,
         "sunrise": "07:07",
@@ -133,20 +122,20 @@
         "date": "2026-12-12",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 72,
-        "low": 48,
-        "precip": 5,
+        "high": 68,
+        "low": 44,
+        "precip": 0,
         "uv": 5,
         "sunrise": "07:07",
         "sunset": "17:28"
       },
       {
         "date": "2026-12-13",
-        "label": "Showers",
-        "icon": "rain",
-        "high": 76,
-        "low": 64,
-        "precip": 64,
+        "label": "Thunderstorms",
+        "icon": "storm",
+        "high": 78,
+        "low": 65,
+        "precip": 79,
         "uv": 4,
         "sunrise": "07:08",
         "sunset": "17:29"
@@ -155,10 +144,10 @@
         "date": "2026-12-14",
         "label": "Thunderstorms",
         "icon": "storm",
-        "high": 78,
-        "low": 68,
-        "precip": 78,
-        "uv": 3,
+        "high": 77,
+        "low": 69,
+        "precip": 86,
+        "uv": 2,
         "sunrise": "07:09",
         "sunset": "17:29"
       },
@@ -166,18 +155,29 @@
         "date": "2026-12-15",
         "label": "Light drizzle",
         "icon": "drizzle",
-        "high": 68,
-        "low": 49,
-        "precip": 64,
+        "high": 69,
+        "low": 48,
+        "precip": 83,
         "uv": 4,
         "sunrise": "07:09",
+        "sunset": "17:30"
+      },
+      {
+        "date": "2026-12-16",
+        "label": "Overcast",
+        "icon": "cloud",
+        "high": 60,
+        "low": 43,
+        "precip": 7,
+        "uv": 4,
+        "sunrise": "07:10",
         "sunset": "17:30"
       }
     ],
     "air": {
-      "aqi": 57,
-      "label": "Moderate",
-      "pm25": 14.1
+      "aqi": 37,
+      "label": "Good",
+      "pm25": 7.1
     }
   },
   "severe": [],
@@ -293,48 +293,6 @@
   ],
   "events": [
     {
-      "id": "12857997",
-      "name": "ARC @ UCF GBM B",
-      "org": "Amateur Radio Club at UCF",
-      "theme": "GroupBusiness",
-      "location": "Eng1 456a",
-      "date": "2026-12-09",
-      "start": "17:30",
-      "end": "20:00",
-      "blurb": "Join us for our weekly meeting in the shack!",
-      "rsvps": 0,
-      "image": "https://se-images.campuslabs.com/clink/images/239889c0-8a8d-45e0-9d42-9a4f44c5b4b8e643bb3c-779a-460f-8815-e70280cd318b.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/12857997"
-    },
-    {
-      "id": "13017413",
-      "name": "Garage Worship Night",
-      "org": "Baptist Collegiate Ministries",
-      "theme": "Spirituality",
-      "location": "Garage C AT UCF",
-      "date": "2026-12-10",
-      "start": "19:30",
-      "end": "20:30",
-      "blurb": "WORSHIP NIGHT THIS THURSDAY!! \ud83e\udd29\ud83d\ude4c Come hang out with us for a night of worship at Garage C! We&rsquo;ll have hot chocolate, so grab a friend and come join us! \u2615\ufe0f",
-      "rsvps": 0,
-      "image": "https://se-images.campuslabs.com/clink/images/ed59c79f-d5a7-4911-942a-3ebce38cb9ca9632df80-02fc-4ddf-8edb-6c40bc40b875.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/13017413"
-    },
-    {
-      "id": "13017414",
-      "name": "Garage Worship Night",
-      "org": "Baptist Collegiate Ministries",
-      "theme": "Spirituality",
-      "location": "Garage C AT UCF",
-      "date": "2026-12-10",
-      "start": "19:30",
-      "end": "20:30",
-      "blurb": "WORSHIP NIGHT THIS THURSDAY!! \ud83e\udd29\ud83d\ude4c Come hang out with us for a night of worship at Garage C! We&rsquo;ll have hot chocolate, so grab a friend and come join us! \u2615\ufe0f",
-      "rsvps": 0,
-      "image": "https://se-images.campuslabs.com/clink/images/ed59c79f-d5a7-4911-942a-3ebce38cb9ca9632df80-02fc-4ddf-8edb-6c40bc40b875.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/13017414"
-    },
-    {
       "id": "12996158",
       "name": "End of Semester Dinner",
       "org": "Women Veterans Association ",
@@ -361,6 +319,20 @@
       "rsvps": 0,
       "image": "https://se-images.campuslabs.com/clink/images/2a348e23-5afa-4435-9881-3cf5d2e0fcf9d119ad82-7c19-4653-b960-ea17a6d6b131.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/12578742"
+    },
+    {
+      "id": "13025696",
+      "name": "Holiday Movie Night",
+      "org": "Biomedical Sciences Graduate Student Association",
+      "theme": "Social",
+      "location": "BBS 103",
+      "date": "2026-12-16",
+      "start": "17:30",
+      "end": "18:30",
+      "blurb": "I hope everyone is doing well as we approach the end of the year! With the holidays right around the corner, BSGSA would like to invite everyone to join us for ",
+      "rsvps": 4,
+      "image": "https://se-images.campuslabs.com/clink/images/a489769c-d2e9-4d82-a5f5-011da6cf749e27291344-f33d-4b3f-af37-ac4db0514bbf.png?preset=small-sq",
+      "url": "https://ucf.campuslabs.com/engage/event/13025696"
     }
   ],
   "keyDates": [
@@ -3658,24 +3630,6 @@
   "alerts": [],
   "assignments": [
     {
-      "course": "EGS 1006C",
-      "courseTitle": "Intro to Engineering",
-      "title": "Fusion Launcher Design",
-      "dueAt": "2026-11-09T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1519779&month=11&year=2026#assignment_9759448"
-    },
-    {
-      "course": "EGS 1006C",
-      "courseTitle": "Intro to Engineering",
-      "title": "Prototype Launcher Due IN LAB",
-      "dueAt": "2026-11-09T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1519779&month=11&year=2026#assignment_9671392"
-    },
-    {
       "course": "MAC 2312",
       "courseTitle": "Calculus 2",
       "title": "Differentiating and Integrating Power Series Section 6.2",
@@ -3951,7 +3905,7 @@
       "title": "EGN 1006C LECTURE: Syllabus Quiz (Academic Engagement Activity for Financial Aid)",
       "dueAt": "2026-12-10T00:00:00-05:00",
       "points": null,
-      "overdue": false,
+      "overdue": true,
       "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1519775&month=12&year=2026#assignment_9699601"
     },
     {
@@ -3960,7 +3914,7 @@
       "title": "Non-Credit Practice of Applications of Integration",
       "dueAt": "2026-12-10T00:00:00-05:00",
       "points": null,
-      "overdue": false,
+      "overdue": true,
       "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=12&year=2026#assignment_9672816"
     },
     {
@@ -3969,7 +3923,7 @@
       "title": "Non-Credit Practice of Improper Integrals Arc Length and Parametric Equations",
       "dueAt": "2026-12-10T00:00:00-05:00",
       "points": null,
-      "overdue": false,
+      "overdue": true,
       "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=12&year=2026#assignment_9672818"
     },
     {
@@ -3978,7 +3932,7 @@
       "title": "Non-Credit Practice of Polar Coordinates Polar Curves and Finding Areas within Polar Curves",
       "dueAt": "2026-12-10T00:00:00-05:00",
       "points": null,
-      "overdue": false,
+      "overdue": true,
       "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=12&year=2026#assignment_9672819"
     },
     {
@@ -3987,7 +3941,7 @@
       "title": "Non-Credit Practice of Power Series Taylor and Maclaurin Series and Polynomials",
       "dueAt": "2026-12-10T00:00:00-05:00",
       "points": null,
-      "overdue": false,
+      "overdue": true,
       "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=12&year=2026#assignment_9672822"
     },
     {
@@ -3996,7 +3950,7 @@
       "title": "Non-Credit Practice of Sequences Introduction to Series Integral Test and Test for Divergence",
       "dueAt": "2026-12-10T00:00:00-05:00",
       "points": null,
-      "overdue": false,
+      "overdue": true,
       "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=12&year=2026#assignment_9672820"
     },
     {
@@ -4005,7 +3959,7 @@
       "title": "Non-Credit Practice of Series Tests",
       "dueAt": "2026-12-10T00:00:00-05:00",
       "points": null,
-      "overdue": false,
+      "overdue": true,
       "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=12&year=2026#assignment_9672821"
     },
     {
@@ -4014,8 +3968,26 @@
       "title": "Non-Credit Practice of Techniques of Integration",
       "dueAt": "2026-12-10T00:00:00-05:00",
       "points": null,
-      "overdue": false,
+      "overdue": true,
       "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=12&year=2026#assignment_9672817"
+    },
+    {
+      "course": "MAC 2312",
+      "courseTitle": "Calculus 2",
+      "title": "Non-Credit Review of Differentiation",
+      "dueAt": "2026-12-10T00:00:00-05:00",
+      "points": null,
+      "overdue": true,
+      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=12&year=2026#assignment_9672813"
+    },
+    {
+      "course": "MAC 2312",
+      "courseTitle": "Calculus 2",
+      "title": "Non-Credit Review of Graphs of Functions",
+      "dueAt": "2026-12-10T00:00:00-05:00",
+      "points": null,
+      "overdue": true,
+      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=12&year=2026#assignment_9672814"
     }
   ],
   "recentChanges": []
