@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T22:01:31.738883-05:00",
+  "generatedAt": "2026-12-11T22:01:18.924198-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -14,7 +14,7 @@
   "canvas": {
     "connected": true,
     "baseUrl": "https://webcourses.ucf.edu",
-    "coursesMatched": 5,
+    "coursesMatched": 4,
     "errors": [
       "courses -> HTTP 401"
     ],
@@ -89,30 +89,19 @@
   "weather": {
     "place": "UCF Orlando",
     "current": {
-      "temp": 58,
-      "feelsLike": 55,
+      "temp": 52,
+      "feelsLike": 48,
       "label": "Clear",
       "icon": "sun",
       "isDay": false
     },
     "days": [
       {
-        "date": "2026-12-10",
-        "label": "Heavy rain",
-        "icon": "rain",
-        "high": 75,
-        "low": 57,
-        "precip": 51,
-        "uv": 4,
-        "sunrise": "07:06",
-        "sunset": "17:28"
-      },
-      {
         "date": "2026-12-11",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 58,
-        "low": 46,
+        "high": 63,
+        "low": 50,
         "precip": 0,
         "uv": 5,
         "sunrise": "07:07",
@@ -122,20 +111,20 @@
         "date": "2026-12-12",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 68,
-        "low": 44,
-        "precip": 0,
+        "high": 70,
+        "low": 46,
+        "precip": 1,
         "uv": 5,
         "sunrise": "07:07",
         "sunset": "17:28"
       },
       {
         "date": "2026-12-13",
-        "label": "Thunderstorms",
-        "icon": "storm",
-        "high": 78,
-        "low": 65,
-        "precip": 79,
+        "label": "Overcast",
+        "icon": "cloud",
+        "high": 77,
+        "low": 60,
+        "precip": 82,
         "uv": 4,
         "sunrise": "07:08",
         "sunset": "17:29"
@@ -144,21 +133,21 @@
         "date": "2026-12-14",
         "label": "Thunderstorms",
         "icon": "storm",
-        "high": 77,
-        "low": 69,
-        "precip": 86,
-        "uv": 2,
+        "high": 81,
+        "low": 71,
+        "precip": 93,
+        "uv": 3,
         "sunrise": "07:09",
         "sunset": "17:29"
       },
       {
         "date": "2026-12-15",
-        "label": "Light drizzle",
-        "icon": "drizzle",
-        "high": 69,
-        "low": 48,
-        "precip": 83,
-        "uv": 4,
+        "label": "Thunderstorms",
+        "icon": "storm",
+        "high": 72,
+        "low": 55,
+        "precip": 93,
+        "uv": 2,
         "sunrise": "07:09",
         "sunset": "17:30"
       },
@@ -166,18 +155,29 @@
         "date": "2026-12-16",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 60,
-        "low": 43,
-        "precip": 7,
+        "high": 59,
+        "low": 46,
+        "precip": 11,
         "uv": 4,
         "sunrise": "07:10",
+        "sunset": "17:30"
+      },
+      {
+        "date": "2026-12-17",
+        "label": "Overcast",
+        "icon": "cloud",
+        "high": 69,
+        "low": 46,
+        "precip": 3,
+        "uv": 4,
+        "sunrise": "07:11",
         "sunset": "17:30"
       }
     ],
     "air": {
-      "aqi": 37,
+      "aqi": 31,
       "label": "Good",
-      "pm25": 7.1
+      "pm25": 9.6
     }
   },
   "severe": [],
@@ -293,20 +293,6 @@
   ],
   "events": [
     {
-      "id": "12996158",
-      "name": "End of Semester Dinner",
-      "org": "Women Veterans Association ",
-      "theme": "Social",
-      "location": "Texas de Brazil",
-      "date": "2026-12-11",
-      "start": "18:45",
-      "end": "20:45",
-      "blurb": "Let's close out the semester and exchange our Secret Snowflake gifts over dinner!",
-      "rsvps": 1,
-      "image": "https://se-images.campuslabs.com/clink/images/28ca226a-4588-412b-bea0-53fd4fb8988acf7b6c0c-eb12-4565-98c2-e00ad53bafa7.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/12996158"
-    },
-    {
       "id": "12578742",
       "name": "Meditation Monday",
       "org": "Bhakti Yoga Club ",
@@ -330,16 +316,12 @@
       "start": "17:30",
       "end": "18:30",
       "blurb": "I hope everyone is doing well as we approach the end of the year! With the holidays right around the corner, BSGSA would like to invite everyone to join us for ",
-      "rsvps": 4,
+      "rsvps": 5,
       "image": "https://se-images.campuslabs.com/clink/images/a489769c-d2e9-4d82-a5f5-011da6cf749e27291344-f33d-4b3f-af37-ac4db0514bbf.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/13025696"
     }
   ],
   "keyDates": [
-    {
-      "date": "2026-12-10",
-      "label": "Finals end"
-    },
     {
       "date": "2026-12-11",
       "label": "Commencement"
@@ -3873,15 +3855,6 @@
       "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1519779&month=12&year=2026#assignment_9671396"
     },
     {
-      "course": "PHY 2048",
-      "courseTitle": "Physics: Mechanics",
-      "title": "End of semester knowledge assessment - Requires Respondus LockDown Browser + Webcam",
-      "dueAt": "2026-12-07T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1523212&month=12&year=2026#assignment_9685475"
-    },
-    {
       "course": "ENC 1101",
       "courseTitle": "Writing & Composition",
       "title": "ePortfolio Presentations (Post your ePortfolio URLs Here)",
@@ -3988,6 +3961,15 @@
       "points": null,
       "overdue": true,
       "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=12&year=2026#assignment_9672814"
+    },
+    {
+      "course": "MAC 2312",
+      "courseTitle": "Calculus 2",
+      "title": "Non-Credit Review of Trig Identities Values from the Unit Circle and Inverse Trig Functions",
+      "dueAt": "2026-12-10T00:00:00-05:00",
+      "points": null,
+      "overdue": true,
+      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=12&year=2026#assignment_9672815"
     }
   ],
   "recentChanges": []
