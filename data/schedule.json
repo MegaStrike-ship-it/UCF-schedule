@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T22:01:18.924198-05:00",
+  "generatedAt": "2026-12-12T20:47:27.192667-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -89,53 +89,42 @@
   "weather": {
     "place": "UCF Orlando",
     "current": {
-      "temp": 52,
-      "feelsLike": 48,
-      "label": "Clear",
+      "temp": 63,
+      "feelsLike": 63,
+      "label": "Mostly clear",
       "icon": "sun",
       "isDay": false
     },
     "days": [
       {
-        "date": "2026-12-11",
-        "label": "Overcast",
+        "date": "2026-12-12",
+        "label": "Partly cloudy",
         "icon": "cloud",
-        "high": 63,
-        "low": 50,
+        "high": 73,
+        "low": 47,
         "precip": 0,
         "uv": 5,
         "sunrise": "07:07",
         "sunset": "17:28"
       },
       {
-        "date": "2026-12-12",
-        "label": "Overcast",
-        "icon": "cloud",
-        "high": 70,
-        "low": 46,
-        "precip": 1,
-        "uv": 5,
-        "sunrise": "07:07",
-        "sunset": "17:28"
-      },
-      {
         "date": "2026-12-13",
-        "label": "Overcast",
-        "icon": "cloud",
+        "label": "Showers",
+        "icon": "rain",
         "high": 77,
-        "low": 60,
-        "precip": 82,
+        "low": 61,
+        "precip": 55,
         "uv": 4,
         "sunrise": "07:08",
         "sunset": "17:29"
       },
       {
         "date": "2026-12-14",
-        "label": "Thunderstorms",
-        "icon": "storm",
-        "high": 81,
-        "low": 71,
-        "precip": 93,
+        "label": "Showers",
+        "icon": "rain",
+        "high": 82,
+        "low": 67,
+        "precip": 87,
         "uv": 3,
         "sunrise": "07:09",
         "sunset": "17:29"
@@ -144,10 +133,10 @@
         "date": "2026-12-15",
         "label": "Thunderstorms",
         "icon": "storm",
-        "high": 72,
-        "low": 55,
-        "precip": 93,
-        "uv": 2,
+        "high": 71,
+        "low": 60,
+        "precip": 92,
+        "uv": 1,
         "sunrise": "07:09",
         "sunset": "17:30"
       },
@@ -155,29 +144,40 @@
         "date": "2026-12-16",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 59,
+        "high": 60,
         "low": 46,
-        "precip": 11,
+        "precip": 17,
         "uv": 4,
         "sunrise": "07:10",
         "sunset": "17:30"
       },
       {
         "date": "2026-12-17",
-        "label": "Overcast",
-        "icon": "cloud",
-        "high": 69,
-        "low": 46,
-        "precip": 3,
+        "label": "Clear",
+        "icon": "sun",
+        "high": 70,
+        "low": 48,
+        "precip": 4,
         "uv": 4,
         "sunrise": "07:11",
         "sunset": "17:30"
+      },
+      {
+        "date": "2026-12-18",
+        "label": "Overcast",
+        "icon": "cloud",
+        "high": 64,
+        "low": 48,
+        "precip": 2,
+        "uv": 4,
+        "sunrise": "07:11",
+        "sunset": "17:31"
       }
     ],
     "air": {
-      "aqi": 31,
-      "label": "Good",
-      "pm25": 9.6
+      "aqi": 51,
+      "label": "Moderate",
+      "pm25": 11.4
     }
   },
   "severe": [],
@@ -321,12 +321,7 @@
       "url": "https://ucf.campuslabs.com/engage/event/13025696"
     }
   ],
-  "keyDates": [
-    {
-      "date": "2026-12-11",
-      "label": "Commencement"
-    }
-  ],
+  "keyDates": [],
   "occurrences": [
     {
       "date": "2026-08-24",
