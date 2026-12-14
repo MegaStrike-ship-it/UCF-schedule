@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T20:47:27.192667-05:00",
+  "generatedAt": "2026-12-13T20:33:02.632403-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -89,75 +89,64 @@
   "weather": {
     "place": "UCF Orlando",
     "current": {
-      "temp": 63,
-      "feelsLike": 63,
-      "label": "Mostly clear",
-      "icon": "sun",
+      "temp": 70,
+      "feelsLike": 72,
+      "label": "Overcast",
+      "icon": "cloud",
       "isDay": false
     },
     "days": [
       {
-        "date": "2026-12-12",
-        "label": "Partly cloudy",
-        "icon": "cloud",
-        "high": 73,
-        "low": 47,
-        "precip": 0,
-        "uv": 5,
-        "sunrise": "07:07",
-        "sunset": "17:28"
-      },
-      {
         "date": "2026-12-13",
-        "label": "Showers",
+        "label": "Light rain",
         "icon": "rain",
         "high": 77,
         "low": 61,
-        "precip": 55,
+        "precip": 42,
         "uv": 4,
         "sunrise": "07:08",
         "sunset": "17:29"
       },
       {
         "date": "2026-12-14",
-        "label": "Showers",
+        "label": "Heavy showers",
         "icon": "rain",
-        "high": 82,
-        "low": 67,
-        "precip": 87,
-        "uv": 3,
+        "high": 78,
+        "low": 66,
+        "precip": 59,
+        "uv": 4,
         "sunrise": "07:09",
         "sunset": "17:29"
       },
       {
         "date": "2026-12-15",
-        "label": "Thunderstorms",
-        "icon": "storm",
-        "high": 71,
-        "low": 60,
-        "precip": 92,
+        "label": "Rain",
+        "icon": "rain",
+        "high": 66,
+        "low": 55,
+        "precip": 84,
         "uv": 1,
         "sunrise": "07:09",
         "sunset": "17:30"
       },
       {
         "date": "2026-12-16",
-        "label": "Overcast",
-        "icon": "cloud",
+        "label": "Drizzle",
+        "icon": "drizzle",
         "high": 60,
-        "low": 46,
-        "precip": 17,
+        "low": 45,
+        "precip": 37,
         "uv": 4,
         "sunrise": "07:10",
         "sunset": "17:30"
       },
       {
         "date": "2026-12-17",
-        "label": "Clear",
-        "icon": "sun",
-        "high": 70,
-        "low": 48,
-        "precip": 4,
+        "label": "Overcast",
+        "icon": "cloud",
+        "high": 71,
+        "low": 49,
+        "precip": 1,
         "uv": 4,
         "sunrise": "07:11",
         "sunset": "17:30"
@@ -166,129 +155,51 @@
         "date": "2026-12-18",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 64,
-        "low": 48,
-        "precip": 2,
+        "high": 66,
+        "low": 52,
+        "precip": 1,
         "uv": 4,
         "sunrise": "07:11",
+        "sunset": "17:31"
+      },
+      {
+        "date": "2026-12-19",
+        "label": "Showers",
+        "icon": "rain",
+        "high": 67,
+        "low": 57,
+        "precip": 22,
+        "uv": 1,
+        "sunrise": "07:12",
         "sunset": "17:31"
       }
     ],
     "air": {
-      "aqi": 51,
+      "aqi": 52,
       "label": "Moderate",
-      "pm25": 11.4
+      "pm25": 13.1
     }
   },
-  "severe": [],
+  "severe": [
+    {
+      "event": "Flood Watch",
+      "severity": "Severe",
+      "urgency": "Future",
+      "headline": "Flood Watch issued December 12 at 11:46PM EST until December 15 at 6:00AM EST by NWS Melbourne FL",
+      "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
+      "expires": "2026-12-15T06:00:00-05:00",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.299e0cb5322fbbb1c5bfbbdb03ef2734ec4aa36e.001.1"
+    }
+  ],
   "football": [
     {
-      "date": "2026-09-03",
-      "time": "19:00",
-      "opponent": "Bethune-Cookman Wildcats",
-      "home": true,
-      "venue": "Acrisure Bounce House",
-      "state": "post",
-      "detail": "Final"
-    },
-    {
-      "date": "2026-09-12",
-      "time": "15:30",
-      "opponent": "Pittsburgh Panthers",
-      "home": false,
-      "venue": "Acrisure Stadium",
-      "state": "post",
-      "detail": "Final"
-    },
-    {
-      "date": "2026-09-19",
-      "time": "19:00",
-      "opponent": "Georgia State Panthers",
-      "home": true,
-      "venue": "Acrisure Bounce House",
-      "state": "post",
-      "detail": "Final"
-    },
-    {
-      "date": "2026-09-26",
-      "time": "15:30",
-      "opponent": "TCU Horned Frogs",
-      "home": true,
-      "venue": "Acrisure Bounce House",
-      "state": "post",
-      "detail": "Final"
-    },
-    {
-      "date": "2026-10-03",
-      "time": "12:00",
-      "opponent": "Houston Cougars",
-      "home": false,
-      "venue": "TDECU Stadium",
-      "state": "post",
-      "detail": "Final"
-    },
-    {
-      "date": "2026-10-10",
-      "time": "12:00",
-      "opponent": "Oklahoma State Cowboys",
-      "home": false,
-      "venue": "Boone Pickens Stadium",
-      "state": "post",
-      "detail": "Final"
-    },
-    {
-      "date": "2026-10-24",
-      "time": "15:30",
-      "opponent": "BYU Cougars",
-      "home": true,
-      "venue": "Acrisure Bounce House",
-      "state": "post",
-      "detail": "Final/2OT"
-    },
-    {
-      "date": "2026-10-30",
+      "date": "2026-12-26",
       "time": "19:30",
-      "opponent": "Baylor Bears",
+      "opponent": "Minnesota Golden Gophers",
       "home": true,
-      "venue": "Acrisure Bounce House",
-      "state": "post",
-      "detail": "Final"
-    },
-    {
-      "date": "2026-11-07",
-      "time": "15:45",
-      "opponent": "Kansas Jayhawks",
-      "home": false,
-      "venue": "David Booth Kansas Memorial Stadium",
-      "state": "post",
-      "detail": "Final"
-    },
-    {
-      "date": "2026-11-14",
-      "time": "17:30",
-      "opponent": "Arizona State Sun Devils",
-      "home": true,
-      "venue": "Acrisure Bounce House",
-      "state": "post",
-      "detail": "Final"
-    },
-    {
-      "date": "2026-11-20",
-      "time": "18:00",
-      "opponent": "Iowa State Cyclones",
-      "home": true,
-      "venue": "Acrisure Bounce House",
-      "state": "post",
-      "detail": "Final"
-    },
-    {
-      "date": "2026-11-28",
-      "time": "14:00",
-      "opponent": "Colorado Buffaloes",
-      "home": false,
-      "venue": "Folsom Field",
-      "state": "post",
-      "detail": "Final"
+      "venue": "Mountain America Stadium",
+      "state": "pre",
+      "detail": "12/26 - 7:30 PM EST"
     }
   ],
   "events": [
@@ -316,7 +227,7 @@
       "start": "17:30",
       "end": "18:30",
       "blurb": "I hope everyone is doing well as we approach the end of the year! With the holidays right around the corner, BSGSA would like to invite everyone to join us for ",
-      "rsvps": 5,
+      "rsvps": 7,
       "image": "https://se-images.campuslabs.com/clink/images/a489769c-d2e9-4d82-a5f5-011da6cf749e27291344-f33d-4b3f-af37-ac4db0514bbf.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/13025696"
     }
@@ -3607,24 +3518,6 @@
   "alerts": [],
   "assignments": [
     {
-      "course": "MAC 2312",
-      "courseTitle": "Calculus 2",
-      "title": "Differentiating and Integrating Power Series Section 6.2",
-      "dueAt": "2026-11-12T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=11&year=2026#assignment_9672805"
-    },
-    {
-      "course": "MAC 2312",
-      "courseTitle": "Calculus 2",
-      "title": "Taylor and Maclaurin Series Section 6.3",
-      "dueAt": "2026-11-12T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=11&year=2026#assignment_9672806"
-    },
-    {
       "course": "ENC 1101",
       "courseTitle": "Writing & Composition",
       "title": "MA3 - Revision Plan",
@@ -3632,15 +3525,6 @@
       "points": null,
       "overdue": true,
       "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1521509&month=11&year=2026#assignment_9773671"
-    },
-    {
-      "course": "EGS 1006C",
-      "courseTitle": "Intro to Engineering",
-      "title": "Attendance Quiz - Week 12 (Nov. 13)",
-      "dueAt": "2026-11-13T09:30:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1519775&month=11&year=2026#assignment_9777521"
     },
     {
       "course": "MAC 2312",
@@ -3965,6 +3849,33 @@
       "points": null,
       "overdue": true,
       "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=12&year=2026#assignment_9672815"
+    },
+    {
+      "course": "ENC 1101",
+      "courseTitle": "Writing & Composition",
+      "title": "Tue, Dec 10th - Class Day 30 - Exam Day",
+      "dueAt": "2026-12-10T00:00:00-05:00",
+      "points": null,
+      "overdue": true,
+      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1521509&month=12&year=2026#assignment_9701099"
+    },
+    {
+      "course": "EGS 1006C",
+      "courseTitle": "Intro to Engineering",
+      "title": "In Practice Excel 365: Application Capstone Project OPTIONAL badging",
+      "dueAt": "2026-12-31T00:00:00-05:00",
+      "points": null,
+      "overdue": false,
+      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1519779&month=12&year=2026#assignment_9602500"
+    },
+    {
+      "course": "EGS 1006C",
+      "courseTitle": "Intro to Engineering",
+      "title": "Excel 365 - Applied Expert Skills - Credential Exam OPTIONAL badging",
+      "dueAt": "2026-12-31T00:00:00-05:00",
+      "points": null,
+      "overdue": false,
+      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1519779&month=12&year=2026#assignment_9602499"
     }
   ],
   "recentChanges": []
