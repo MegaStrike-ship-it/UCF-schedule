@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:33:02.632403-05:00",
+  "generatedAt": "2026-12-15T02:18:38.177360-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -89,53 +89,31 @@
   "weather": {
     "place": "UCF Orlando",
     "current": {
-      "temp": 70,
-      "feelsLike": 72,
-      "label": "Overcast",
-      "icon": "cloud",
+      "temp": 65,
+      "feelsLike": 67,
+      "label": "Rain",
+      "icon": "rain",
       "isDay": false
     },
     "days": [
       {
-        "date": "2026-12-13",
-        "label": "Light rain",
-        "icon": "rain",
-        "high": 77,
-        "low": 61,
-        "precip": 42,
-        "uv": 4,
-        "sunrise": "07:08",
-        "sunset": "17:29"
-      },
-      {
-        "date": "2026-12-14",
-        "label": "Heavy showers",
-        "icon": "rain",
-        "high": 78,
-        "low": 66,
-        "precip": 59,
-        "uv": 4,
-        "sunrise": "07:09",
-        "sunset": "17:29"
-      },
-      {
         "date": "2026-12-15",
-        "label": "Rain",
+        "label": "Heavy rain",
         "icon": "rain",
-        "high": 66,
-        "low": 55,
-        "precip": 84,
-        "uv": 1,
+        "high": 71,
+        "low": 50,
+        "precip": 97,
+        "uv": 0,
         "sunrise": "07:09",
         "sunset": "17:30"
       },
       {
         "date": "2026-12-16",
-        "label": "Drizzle",
-        "icon": "drizzle",
-        "high": 60,
-        "low": 45,
-        "precip": 37,
+        "label": "Overcast",
+        "icon": "cloud",
+        "high": 55,
+        "low": 42,
+        "precip": 7,
         "uv": 4,
         "sunrise": "07:10",
         "sunset": "17:30"
@@ -144,10 +122,10 @@
         "date": "2026-12-17",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 71,
-        "low": 49,
-        "precip": 1,
-        "uv": 4,
+        "high": 66,
+        "low": 50,
+        "precip": 10,
+        "uv": 2,
         "sunrise": "07:11",
         "sunset": "17:30"
       },
@@ -155,29 +133,51 @@
         "date": "2026-12-18",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 66,
+        "high": 69,
         "low": 52,
-        "precip": 1,
+        "precip": 10,
         "uv": 4,
         "sunrise": "07:11",
         "sunset": "17:31"
       },
       {
         "date": "2026-12-19",
-        "label": "Showers",
-        "icon": "rain",
-        "high": 67,
-        "low": 57,
-        "precip": 22,
-        "uv": 1,
+        "label": "Light drizzle",
+        "icon": "drizzle",
+        "high": 71,
+        "low": 56,
+        "precip": 25,
+        "uv": 4,
         "sunrise": "07:12",
         "sunset": "17:31"
+      },
+      {
+        "date": "2026-12-20",
+        "label": "Overcast",
+        "icon": "cloud",
+        "high": 60,
+        "low": 50,
+        "precip": 25,
+        "uv": 4,
+        "sunrise": "07:12",
+        "sunset": "17:32"
+      },
+      {
+        "date": "2026-12-21",
+        "label": "Overcast",
+        "icon": "cloud",
+        "high": 66,
+        "low": 48,
+        "precip": 7,
+        "uv": 3,
+        "sunrise": "07:13",
+        "sunset": "17:32"
       }
     ],
     "air": {
-      "aqi": 52,
-      "label": "Moderate",
-      "pm25": 13.1
+      "aqi": 29,
+      "label": "Good",
+      "pm25": 3.1
     }
   },
   "severe": [
@@ -185,10 +185,10 @@
       "event": "Flood Watch",
       "severity": "Severe",
       "urgency": "Future",
-      "headline": "Flood Watch issued December 12 at 11:46PM EST until December 15 at 6:00AM EST by NWS Melbourne FL",
+      "headline": "Flood Watch issued December 14 at 1:46AM EST until December 15 at 7:00PM EST by NWS Melbourne FL",
       "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
-      "expires": "2026-12-15T06:00:00-05:00",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.299e0cb5322fbbb1c5bfbbdb03ef2734ec4aa36e.001.1"
+      "expires": "2026-12-15T19:00:00-05:00",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ec6741ddcaa9c75482fcdd62a6856dd0d7797432.003.1"
     }
   ],
   "football": [
@@ -204,20 +204,6 @@
   ],
   "events": [
     {
-      "id": "12578742",
-      "name": "Meditation Monday",
-      "org": "Bhakti Yoga Club ",
-      "theme": "Spirituality",
-      "location": "ISKCON Orlando",
-      "date": "2026-12-14",
-      "start": "19:00",
-      "end": "20:00",
-      "blurb": "Join us for Meditation Monday , a chance to slow down, step away from the busyness of college life, and reconnect with yourself in good company. Each week, we e",
-      "rsvps": 0,
-      "image": "https://se-images.campuslabs.com/clink/images/2a348e23-5afa-4435-9881-3cf5d2e0fcf9d119ad82-7c19-4653-b960-ea17a6d6b131.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/12578742"
-    },
-    {
       "id": "13025696",
       "name": "Holiday Movie Night",
       "org": "Biomedical Sciences Graduate Student Association",
@@ -227,7 +213,7 @@
       "start": "17:30",
       "end": "18:30",
       "blurb": "I hope everyone is doing well as we approach the end of the year! With the holidays right around the corner, BSGSA would like to invite everyone to join us for ",
-      "rsvps": 7,
+      "rsvps": 11,
       "image": "https://se-images.campuslabs.com/clink/images/a489769c-d2e9-4d82-a5f5-011da6cf749e27291344-f33d-4b3f-af37-ac4db0514bbf.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/13025696"
     }
@@ -3518,15 +3504,6 @@
   "alerts": [],
   "assignments": [
     {
-      "course": "ENC 1101",
-      "courseTitle": "Writing & Composition",
-      "title": "MA3 - Revision Plan",
-      "dueAt": "2026-11-13T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1521509&month=11&year=2026#assignment_9773671"
-    },
-    {
       "course": "MAC 2312",
       "courseTitle": "Calculus 2",
       "title": "Taylor s Theorem with Remainder Section 6.3",
@@ -3853,7 +3830,7 @@
     {
       "course": "ENC 1101",
       "courseTitle": "Writing & Composition",
-      "title": "Tue, Dec 10th - Class Day 30 - Exam Day",
+      "title": "Tue, Dec 8th - Class Day 30 - Exam Day",
       "dueAt": "2026-12-10T00:00:00-05:00",
       "points": null,
       "overdue": true,
