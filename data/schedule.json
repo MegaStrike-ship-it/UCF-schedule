@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T23:38:44.696014-05:00",
+  "generatedAt": "2026-12-16T14:46:05.824578-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -89,31 +89,20 @@
   "weather": {
     "place": "UCF Orlando",
     "current": {
-      "temp": 55,
-      "feelsLike": 52,
-      "label": "Overcast",
-      "icon": "cloud",
-      "isDay": false
+      "temp": 56,
+      "feelsLike": 50,
+      "label": "Mostly clear",
+      "icon": "sun",
+      "isDay": true
     },
     "days": [
-      {
-        "date": "2026-12-15",
-        "label": "Heavy rain",
-        "icon": "rain",
-        "high": 69,
-        "low": 55,
-        "precip": 99,
-        "uv": 1,
-        "sunrise": "07:09",
-        "sunset": "17:30"
-      },
       {
         "date": "2026-12-16",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 55,
+        "high": 57,
         "low": 42,
-        "precip": 33,
+        "precip": 30,
         "uv": 4,
         "sunrise": "07:10",
         "sunset": "17:30"
@@ -122,31 +111,31 @@
         "date": "2026-12-17",
         "label": "Light drizzle",
         "icon": "drizzle",
-        "high": 62,
-        "low": 47,
-        "precip": 12,
-        "uv": 3,
+        "high": 58,
+        "low": 46,
+        "precip": 5,
+        "uv": 1,
         "sunrise": "07:11",
         "sunset": "17:30"
       },
       {
         "date": "2026-12-18",
-        "label": "Overcast",
-        "icon": "cloud",
-        "high": 69,
-        "low": 52,
-        "precip": 3,
+        "label": "Drizzle",
+        "icon": "drizzle",
+        "high": 68,
+        "low": 54,
+        "precip": 13,
         "uv": 4,
         "sunrise": "07:11",
         "sunset": "17:31"
       },
       {
         "date": "2026-12-19",
-        "label": "Light drizzle",
+        "label": "Drizzle",
         "icon": "drizzle",
-        "high": 71,
-        "low": 54,
-        "precip": 7,
+        "high": 67,
+        "low": 52,
+        "precip": 33,
         "uv": 4,
         "sunrise": "07:12",
         "sunset": "17:31"
@@ -155,9 +144,9 @@
         "date": "2026-12-20",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 64,
+        "high": 65,
         "low": 48,
-        "precip": 3,
+        "precip": 0,
         "uv": 4,
         "sunrise": "07:12",
         "sunset": "17:32"
@@ -166,18 +155,29 @@
         "date": "2026-12-21",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 68,
-        "low": 54,
-        "precip": 10,
-        "uv": 3,
+        "high": 73,
+        "low": 53,
+        "precip": 7,
+        "uv": 4,
         "sunrise": "07:13",
         "sunset": "17:32"
+      },
+      {
+        "date": "2026-12-22",
+        "label": "Showers",
+        "icon": "rain",
+        "high": 68,
+        "low": 64,
+        "precip": 10,
+        "uv": 0,
+        "sunrise": "07:13",
+        "sunset": "17:33"
       }
     ],
     "air": {
-      "aqi": 25,
+      "aqi": 30,
       "label": "Good",
-      "pm25": 3.8
+      "pm25": 5.7
     }
   },
   "severe": [],
@@ -203,7 +203,7 @@
       "start": "17:30",
       "end": "18:30",
       "blurb": "I hope everyone is doing well as we approach the end of the year! With the holidays right around the corner, BSGSA would like to invite everyone to join us for ",
-      "rsvps": 11,
+      "rsvps": 13,
       "image": "https://se-images.campuslabs.com/clink/images/a489769c-d2e9-4d82-a5f5-011da6cf749e27291344-f33d-4b3f-af37-ac4db0514bbf.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/13025696"
     }
@@ -3493,33 +3493,6 @@
   ],
   "alerts": [],
   "assignments": [
-    {
-      "course": "MAC 2312",
-      "courseTitle": "Calculus 2",
-      "title": "Taylor s Theorem with Remainder Section 6.3",
-      "dueAt": "2026-11-15T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=11&year=2026#assignment_9672807"
-    },
-    {
-      "course": "EGS 1006C",
-      "courseTitle": "Intro to Engineering",
-      "title": "Lab 12 Entry Attendance",
-      "dueAt": "2026-11-16T09:10:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1519779&month=11&year=2026#assignment_9709013"
-    },
-    {
-      "course": "EGS 1006C",
-      "courseTitle": "Intro to Engineering",
-      "title": "Lab 12 Exit Attendance",
-      "dueAt": "2026-11-16T10:25:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1519779&month=11&year=2026#assignment_9709014"
-    },
     {
       "course": "MAC 2312",
       "courseTitle": "Calculus 2",
