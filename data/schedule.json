@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T02:18:38.177360-05:00",
+  "generatedAt": "2026-12-15T23:38:44.696014-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -89,10 +89,10 @@
   "weather": {
     "place": "UCF Orlando",
     "current": {
-      "temp": 65,
-      "feelsLike": 67,
-      "label": "Rain",
-      "icon": "rain",
+      "temp": 55,
+      "feelsLike": 52,
+      "label": "Overcast",
+      "icon": "cloud",
       "isDay": false
     },
     "days": [
@@ -100,10 +100,10 @@
         "date": "2026-12-15",
         "label": "Heavy rain",
         "icon": "rain",
-        "high": 71,
-        "low": 50,
-        "precip": 97,
-        "uv": 0,
+        "high": 69,
+        "low": 55,
+        "precip": 99,
+        "uv": 1,
         "sunrise": "07:09",
         "sunset": "17:30"
       },
@@ -113,19 +113,19 @@
         "icon": "cloud",
         "high": 55,
         "low": 42,
-        "precip": 7,
+        "precip": 33,
         "uv": 4,
         "sunrise": "07:10",
         "sunset": "17:30"
       },
       {
         "date": "2026-12-17",
-        "label": "Overcast",
-        "icon": "cloud",
-        "high": 66,
-        "low": 50,
-        "precip": 10,
-        "uv": 2,
+        "label": "Light drizzle",
+        "icon": "drizzle",
+        "high": 62,
+        "low": 47,
+        "precip": 12,
+        "uv": 3,
         "sunrise": "07:11",
         "sunset": "17:30"
       },
@@ -135,7 +135,7 @@
         "icon": "cloud",
         "high": 69,
         "low": 52,
-        "precip": 10,
+        "precip": 3,
         "uv": 4,
         "sunrise": "07:11",
         "sunset": "17:31"
@@ -145,8 +145,8 @@
         "label": "Light drizzle",
         "icon": "drizzle",
         "high": 71,
-        "low": 56,
-        "precip": 25,
+        "low": 54,
+        "precip": 7,
         "uv": 4,
         "sunrise": "07:12",
         "sunset": "17:31"
@@ -155,9 +155,9 @@
         "date": "2026-12-20",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 60,
-        "low": 50,
-        "precip": 25,
+        "high": 64,
+        "low": 48,
+        "precip": 3,
         "uv": 4,
         "sunrise": "07:12",
         "sunset": "17:32"
@@ -166,31 +166,21 @@
         "date": "2026-12-21",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 66,
-        "low": 48,
-        "precip": 7,
+        "high": 68,
+        "low": 54,
+        "precip": 10,
         "uv": 3,
         "sunrise": "07:13",
         "sunset": "17:32"
       }
     ],
     "air": {
-      "aqi": 29,
+      "aqi": 25,
       "label": "Good",
-      "pm25": 3.1
+      "pm25": 3.8
     }
   },
-  "severe": [
-    {
-      "event": "Flood Watch",
-      "severity": "Severe",
-      "urgency": "Future",
-      "headline": "Flood Watch issued December 14 at 1:46AM EST until December 15 at 7:00PM EST by NWS Melbourne FL",
-      "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
-      "expires": "2026-12-15T19:00:00-05:00",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ec6741ddcaa9c75482fcdd62a6856dd0d7797432.003.1"
-    }
-  ],
+  "severe": [],
   "football": [
     {
       "date": "2026-12-26",
@@ -3511,24 +3501,6 @@
       "points": null,
       "overdue": true,
       "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=11&year=2026#assignment_9672807"
-    },
-    {
-      "course": "IDH 1920H",
-      "courseTitle": "Honors Symposium",
-      "title": "Team Grade: Week 12",
-      "dueAt": "2026-11-15T17:01:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1514288&month=11&year=2026#assignment_9597085"
-    },
-    {
-      "course": "IDH 1920H",
-      "courseTitle": "Honors Symposium",
-      "title": "Week 13: Final Reflective Essay",
-      "dueAt": "2026-11-15T17:01:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1514288&month=11&year=2026#assignment_9597089"
     },
     {
       "course": "EGS 1006C",
