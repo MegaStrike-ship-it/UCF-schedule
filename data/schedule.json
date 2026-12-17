@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T14:46:05.824578-05:00",
+  "generatedAt": "2026-12-16T20:16:30.539070-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -89,18 +89,18 @@
   "weather": {
     "place": "UCF Orlando",
     "current": {
-      "temp": 56,
-      "feelsLike": 50,
-      "label": "Mostly clear",
+      "temp": 50,
+      "feelsLike": 46,
+      "label": "Clear",
       "icon": "sun",
-      "isDay": true
+      "isDay": false
     },
     "days": [
       {
         "date": "2026-12-16",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 57,
+        "high": 58,
         "low": 42,
         "precip": 30,
         "uv": 4,
@@ -109,12 +109,12 @@
       },
       {
         "date": "2026-12-17",
-        "label": "Light drizzle",
+        "label": "Drizzle",
         "icon": "drizzle",
-        "high": 58,
-        "low": 46,
-        "precip": 5,
-        "uv": 1,
+        "high": 60,
+        "low": 48,
+        "precip": 32,
+        "uv": 3,
         "sunrise": "07:11",
         "sunset": "17:30"
       },
@@ -122,20 +122,20 @@
         "date": "2026-12-18",
         "label": "Drizzle",
         "icon": "drizzle",
-        "high": 68,
-        "low": 54,
-        "precip": 13,
+        "high": 70,
+        "low": 52,
+        "precip": 11,
         "uv": 4,
         "sunrise": "07:11",
         "sunset": "17:31"
       },
       {
         "date": "2026-12-19",
-        "label": "Drizzle",
+        "label": "Light drizzle",
         "icon": "drizzle",
-        "high": 67,
-        "low": 52,
-        "precip": 33,
+        "high": 65,
+        "low": 51,
+        "precip": 17,
         "uv": 4,
         "sunrise": "07:12",
         "sunset": "17:31"
@@ -144,9 +144,9 @@
         "date": "2026-12-20",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 65,
+        "high": 64,
         "low": 48,
-        "precip": 0,
+        "precip": 1,
         "uv": 4,
         "sunrise": "07:12",
         "sunset": "17:32"
@@ -155,9 +155,9 @@
         "date": "2026-12-21",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 73,
-        "low": 53,
-        "precip": 7,
+        "high": 72,
+        "low": 52,
+        "precip": 8,
         "uv": 4,
         "sunrise": "07:13",
         "sunset": "17:32"
@@ -166,18 +166,18 @@
         "date": "2026-12-22",
         "label": "Showers",
         "icon": "rain",
-        "high": 68,
-        "low": 64,
-        "precip": 10,
-        "uv": 0,
+        "high": 77,
+        "low": 65,
+        "precip": 22,
+        "uv": 3,
         "sunrise": "07:13",
         "sunset": "17:33"
       }
     ],
     "air": {
-      "aqi": 30,
+      "aqi": 42,
       "label": "Good",
-      "pm25": 5.7
+      "pm25": 10.7
     }
   },
   "severe": [],
@@ -192,22 +192,7 @@
       "detail": "12/26 - 7:30 PM EST"
     }
   ],
-  "events": [
-    {
-      "id": "13025696",
-      "name": "Holiday Movie Night",
-      "org": "Biomedical Sciences Graduate Student Association",
-      "theme": "Social",
-      "location": "BBS 103",
-      "date": "2026-12-16",
-      "start": "17:30",
-      "end": "18:30",
-      "blurb": "I hope everyone is doing well as we approach the end of the year! With the holidays right around the corner, BSGSA would like to invite everyone to join us for ",
-      "rsvps": 13,
-      "image": "https://se-images.campuslabs.com/clink/images/a489769c-d2e9-4d82-a5f5-011da6cf749e27291344-f33d-4b3f-af37-ac4db0514bbf.png?preset=small-sq",
-      "url": "https://ucf.campuslabs.com/engage/event/13025696"
-    }
-  ],
+  "events": [],
   "keyDates": [],
   "occurrences": [
     {
