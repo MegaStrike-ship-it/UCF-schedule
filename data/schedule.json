@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T19:15:57.992157-05:00",
+  "generatedAt": "2026-12-18T11:02:56.742765-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -14,7 +14,7 @@
   "canvas": {
     "connected": true,
     "baseUrl": "https://webcourses.ucf.edu",
-    "coursesMatched": 4,
+    "coursesMatched": 0,
     "errors": [
       "courses -> HTTP 401"
     ],
@@ -89,32 +89,21 @@
   "weather": {
     "place": "UCF Orlando",
     "current": {
-      "temp": 60,
-      "feelsLike": 58,
-      "label": "Overcast",
-      "icon": "cloud",
-      "isDay": false
+      "temp": 62,
+      "feelsLike": 59,
+      "label": "Clear",
+      "icon": "sun",
+      "isDay": true
     },
     "days": [
-      {
-        "date": "2026-12-17",
-        "label": "Overcast",
-        "icon": "cloud",
-        "high": 65,
-        "low": 48,
-        "precip": 6,
-        "uv": 1,
-        "sunrise": "07:11",
-        "sunset": "17:30"
-      },
       {
         "date": "2026-12-18",
         "label": "Light drizzle",
         "icon": "drizzle",
         "high": 66,
-        "low": 54,
-        "precip": 3,
-        "uv": 4,
+        "low": 53,
+        "precip": 9,
+        "uv": 3,
         "sunrise": "07:11",
         "sunset": "17:31"
       },
@@ -122,9 +111,9 @@
         "date": "2026-12-19",
         "label": "Light drizzle",
         "icon": "drizzle",
-        "high": 66,
-        "low": 50,
-        "precip": 19,
+        "high": 61,
+        "low": 45,
+        "precip": 8,
         "uv": 4,
         "sunrise": "07:12",
         "sunset": "17:31"
@@ -133,21 +122,21 @@
         "date": "2026-12-20",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 68,
-        "low": 50,
+        "high": 70,
+        "low": 42,
         "precip": 0,
-        "uv": 4,
+        "uv": 5,
         "sunrise": "07:12",
         "sunset": "17:32"
       },
       {
         "date": "2026-12-21",
-        "label": "Overcast",
-        "icon": "cloud",
-        "high": 68,
-        "low": 58,
+        "label": "Light drizzle",
+        "icon": "drizzle",
+        "high": 71,
+        "low": 59,
         "precip": 7,
-        "uv": 1,
+        "uv": 3,
         "sunrise": "07:13",
         "sunset": "17:32"
       },
@@ -155,29 +144,40 @@
         "date": "2026-12-22",
         "label": "Showers",
         "icon": "rain",
-        "high": 73,
+        "high": 68,
         "low": 64,
-        "precip": 17,
-        "uv": 3,
+        "precip": 19,
+        "uv": 1,
         "sunrise": "07:13",
         "sunset": "17:33"
       },
       {
         "date": "2026-12-23",
-        "label": "Heavy drizzle",
-        "icon": "drizzle",
-        "high": 83,
-        "low": 65,
-        "precip": 36,
+        "label": "Showers",
+        "icon": "rain",
+        "high": 82,
+        "low": 66,
+        "precip": 30,
         "uv": 4,
         "sunrise": "07:14",
         "sunset": "17:33"
+      },
+      {
+        "date": "2026-12-24",
+        "label": "Light drizzle",
+        "icon": "drizzle",
+        "high": 84,
+        "low": 70,
+        "precip": 58,
+        "uv": 4,
+        "sunrise": "07:14",
+        "sunset": "17:34"
       }
     ],
     "air": {
       "aqi": 47,
       "label": "Good",
-      "pm25": 10.2
+      "pm25": 7.8
     }
   },
   "severe": [],
@@ -3477,313 +3477,6 @@
     }
   ],
   "alerts": [],
-  "assignments": [
-    {
-      "course": "MAC 2312",
-      "courseTitle": "Calculus 2",
-      "title": "Review for Exam 3",
-      "dueAt": "2026-11-18T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=11&year=2026#assignment_9672808"
-    },
-    {
-      "course": "ENC 1101",
-      "courseTitle": "Writing & Composition",
-      "title": "Discussion Post #12: Reflective Writing Researchers",
-      "dueAt": "2026-11-18T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1521509&month=11&year=2026#assignment_9701044"
-    },
-    {
-      "course": "MAC 2312",
-      "courseTitle": "Calculus 2",
-      "title": "Exam 3 Topics Review Survey",
-      "dueAt": "2026-11-18T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=11&year=2026#assignment_9776222"
-    },
-    {
-      "course": "MAC 2312",
-      "courseTitle": "Calculus 2",
-      "title": "Graphs of Parametric Equations and Eliminating the Parameter Section 7.1",
-      "dueAt": "2026-11-20T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=11&year=2026#assignment_9672809"
-    },
-    {
-      "course": "ENC 1101",
-      "courseTitle": "Writing & Composition",
-      "title": "Major Assignment #3: Textual Analysis of a Cultural Practice - Draft #2/Instructor Draft for 11/30",
-      "dueAt": "2026-11-20T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1521509&month=11&year=2026#assignment_9772432"
-    },
-    {
-      "course": "EGS 1006C",
-      "courseTitle": "Intro to Engineering",
-      "title": "Attendance Quiz - Week 13 (11.20.26)",
-      "dueAt": "2026-11-20T09:30:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1519775&month=11&year=2026#assignment_9795285"
-    },
-    {
-      "course": "EGS 1006C",
-      "courseTitle": "Intro to Engineering",
-      "title": "Forage Simulation Quiz",
-      "dueAt": "2026-11-22T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1519775&month=11&year=2026#assignment_9727865"
-    },
-    {
-      "course": "IDH 1920H",
-      "courseTitle": "Honors Symposium",
-      "title": "Week 14: Last 4 Co-Curriculars Due! (Activity Period: 10/5-11/22)",
-      "dueAt": "2026-11-22T17:01:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1514288&month=11&year=2026#assignment_9597090"
-    },
-    {
-      "course": "ENC 1101",
-      "courseTitle": "Writing & Composition",
-      "title": "Discussion Post #11: Writing Across Contexts - Moved to Thanksgiving Week.",
-      "dueAt": "2026-11-25T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1521509&month=11&year=2026#assignment_9701045"
-    },
-    {
-      "course": "MAC 2312",
-      "courseTitle": "Calculus 2",
-      "title": "Calculus of Parametric Curves Section 7.2",
-      "dueAt": "2026-11-30T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=11&year=2026#assignment_9672810"
-    },
-    {
-      "course": "ENC 1101",
-      "courseTitle": "Writing & Composition",
-      "title": "Major Assignment #3: Remediation of a Major Assignment",
-      "dueAt": "2026-11-30T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1521509&month=11&year=2026#assignment_9701081"
-    },
-    {
-      "course": "EGS 1006C",
-      "courseTitle": "Intro to Engineering",
-      "title": "CHALLENGE ATTENDANCE",
-      "dueAt": "2026-11-30T10:05:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1519779&month=11&year=2026#assignment_9671366"
-    },
-    {
-      "course": "MAC 2312",
-      "courseTitle": "Calculus 2",
-      "title": "Polar Coordinates and Graphs Section 7.3",
-      "dueAt": "2026-12-01T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=12&year=2026#assignment_9672811"
-    },
-    {
-      "course": "ENC 1101",
-      "courseTitle": "Writing & Composition",
-      "title": "Final ePortfolio Check-In",
-      "dueAt": "2026-12-02T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1521509&month=12&year=2026#assignment_9701063"
-    },
-    {
-      "course": "MAC 2312",
-      "courseTitle": "Calculus 2",
-      "title": "Area within Polar Curves Section 7.4",
-      "dueAt": "2026-12-03T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=12&year=2026#assignment_9672812"
-    },
-    {
-      "course": "ENC 1101",
-      "courseTitle": "Writing & Composition",
-      "title": "Extra Credit: Visit The Writing Center For A Session",
-      "dueAt": "2026-12-04T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1521509&month=12&year=2026#assignment_9701061"
-    },
-    {
-      "course": "EGS 1006C",
-      "courseTitle": "Intro to Engineering",
-      "title": "Robot Challenge Peer Eval Assignment",
-      "dueAt": "2026-12-06T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1519779&month=12&year=2026#assignment_9671394"
-    },
-    {
-      "course": "EGS 1006C",
-      "courseTitle": "Intro to Engineering",
-      "title": "Robot Challenge Reflections Assignment",
-      "dueAt": "2026-12-06T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1519779&month=12&year=2026#assignment_9671396"
-    },
-    {
-      "course": "ENC 1101",
-      "courseTitle": "Writing & Composition",
-      "title": "ePortfolio Presentations (Post your ePortfolio URLs Here)",
-      "dueAt": "2026-12-09T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1521509&month=12&year=2026#assignment_9701057"
-    },
-    {
-      "course": "ENC 1101",
-      "courseTitle": "Writing & Composition",
-      "title": "Major Assignment #4: ePortfolio",
-      "dueAt": "2026-12-09T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1521509&month=12&year=2026#assignment_9701082"
-    },
-    {
-      "course": "EGS 1006C",
-      "courseTitle": "Intro to Engineering",
-      "title": "EGN 1006C LECTURE: Syllabus Quiz (Academic Engagement Activity for Financial Aid)",
-      "dueAt": "2026-12-10T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1519775&month=12&year=2026#assignment_9699601"
-    },
-    {
-      "course": "MAC 2312",
-      "courseTitle": "Calculus 2",
-      "title": "Non-Credit Practice of Applications of Integration",
-      "dueAt": "2026-12-10T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=12&year=2026#assignment_9672816"
-    },
-    {
-      "course": "MAC 2312",
-      "courseTitle": "Calculus 2",
-      "title": "Non-Credit Practice of Improper Integrals Arc Length and Parametric Equations",
-      "dueAt": "2026-12-10T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=12&year=2026#assignment_9672818"
-    },
-    {
-      "course": "MAC 2312",
-      "courseTitle": "Calculus 2",
-      "title": "Non-Credit Practice of Polar Coordinates Polar Curves and Finding Areas within Polar Curves",
-      "dueAt": "2026-12-10T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=12&year=2026#assignment_9672819"
-    },
-    {
-      "course": "MAC 2312",
-      "courseTitle": "Calculus 2",
-      "title": "Non-Credit Practice of Power Series Taylor and Maclaurin Series and Polynomials",
-      "dueAt": "2026-12-10T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=12&year=2026#assignment_9672822"
-    },
-    {
-      "course": "MAC 2312",
-      "courseTitle": "Calculus 2",
-      "title": "Non-Credit Practice of Sequences Introduction to Series Integral Test and Test for Divergence",
-      "dueAt": "2026-12-10T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=12&year=2026#assignment_9672820"
-    },
-    {
-      "course": "MAC 2312",
-      "courseTitle": "Calculus 2",
-      "title": "Non-Credit Practice of Series Tests",
-      "dueAt": "2026-12-10T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=12&year=2026#assignment_9672821"
-    },
-    {
-      "course": "MAC 2312",
-      "courseTitle": "Calculus 2",
-      "title": "Non-Credit Practice of Techniques of Integration",
-      "dueAt": "2026-12-10T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=12&year=2026#assignment_9672817"
-    },
-    {
-      "course": "MAC 2312",
-      "courseTitle": "Calculus 2",
-      "title": "Non-Credit Review of Differentiation",
-      "dueAt": "2026-12-10T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=12&year=2026#assignment_9672813"
-    },
-    {
-      "course": "MAC 2312",
-      "courseTitle": "Calculus 2",
-      "title": "Non-Credit Review of Graphs of Functions",
-      "dueAt": "2026-12-10T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=12&year=2026#assignment_9672814"
-    },
-    {
-      "course": "MAC 2312",
-      "courseTitle": "Calculus 2",
-      "title": "Non-Credit Review of Trig Identities Values from the Unit Circle and Inverse Trig Functions",
-      "dueAt": "2026-12-10T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1522946&month=12&year=2026#assignment_9672815"
-    },
-    {
-      "course": "ENC 1101",
-      "courseTitle": "Writing & Composition",
-      "title": "Tue, Dec 8th - Class Day 30 - Exam Day",
-      "dueAt": "2026-12-10T00:00:00-05:00",
-      "points": null,
-      "overdue": true,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1521509&month=12&year=2026#assignment_9701099"
-    },
-    {
-      "course": "EGS 1006C",
-      "courseTitle": "Intro to Engineering",
-      "title": "In Practice Excel 365: Application Capstone Project OPTIONAL badging",
-      "dueAt": "2026-12-31T00:00:00-05:00",
-      "points": null,
-      "overdue": false,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1519779&month=12&year=2026#assignment_9602500"
-    },
-    {
-      "course": "EGS 1006C",
-      "courseTitle": "Intro to Engineering",
-      "title": "Excel 365 - Applied Expert Skills - Credential Exam OPTIONAL badging",
-      "dueAt": "2026-12-31T00:00:00-05:00",
-      "points": null,
-      "overdue": false,
-      "url": "https://webcourses.ucf.edu/calendar?include_contexts=course_1519779&month=12&year=2026#assignment_9602499"
-    }
-  ],
+  "assignments": [],
   "recentChanges": []
 }
