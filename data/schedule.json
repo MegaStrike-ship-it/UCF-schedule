@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T14:29:44.015276-05:00",
+  "generatedAt": "2026-12-19T17:45:50.187191-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -89,11 +89,11 @@
   "weather": {
     "place": "UCF Orlando",
     "current": {
-      "temp": 62,
-      "feelsLike": 55,
-      "label": "Overcast",
-      "icon": "cloud",
-      "isDay": true
+      "temp": 55,
+      "feelsLike": 52,
+      "label": "Mostly clear",
+      "icon": "sun",
+      "isDay": false
     },
     "days": [
       {
@@ -101,7 +101,7 @@
         "label": "Overcast",
         "icon": "cloud",
         "high": 63,
-        "low": 48,
+        "low": 47,
         "precip": 14,
         "uv": 4,
         "sunrise": "07:12",
@@ -111,7 +111,7 @@
         "date": "2026-12-20",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 63,
+        "high": 64,
         "low": 46,
         "precip": 0,
         "uv": 4,
@@ -123,8 +123,8 @@
         "label": "Overcast",
         "icon": "cloud",
         "high": 66,
-        "low": 51,
-        "precip": 6,
+        "low": 52,
+        "precip": 9,
         "uv": 2,
         "sunrise": "07:13",
         "sunset": "17:32"
@@ -135,7 +135,7 @@
         "icon": "drizzle",
         "high": 72,
         "low": 63,
-        "precip": 22,
+        "precip": 25,
         "uv": 3,
         "sunrise": "07:13",
         "sunset": "17:33"
@@ -146,7 +146,7 @@
         "icon": "rain",
         "high": 80,
         "low": 67,
-        "precip": 41,
+        "precip": 44,
         "uv": 4,
         "sunrise": "07:14",
         "sunset": "17:33"
@@ -157,7 +157,7 @@
         "icon": "drizzle",
         "high": 83,
         "low": 62,
-        "precip": 66,
+        "precip": 69,
         "uv": 4,
         "sunrise": "07:14",
         "sunset": "17:34"
@@ -168,16 +168,16 @@
         "icon": "drizzle",
         "high": 62,
         "low": 53,
-        "precip": 63,
+        "precip": 66,
         "uv": 4,
         "sunrise": "07:15",
         "sunset": "17:34"
       }
     ],
     "air": {
-      "aqi": 45,
+      "aqi": 42,
       "label": "Good",
-      "pm25": 4.6
+      "pm25": 5.0
     }
   },
   "severe": [],
