@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T10:21:08.727216-05:00",
+  "generatedAt": "2026-12-19T14:29:44.015276-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -89,8 +89,8 @@
   "weather": {
     "place": "UCF Orlando",
     "current": {
-      "temp": 63,
-      "feelsLike": 59,
+      "temp": 62,
+      "feelsLike": 55,
       "label": "Overcast",
       "icon": "cloud",
       "isDay": true
@@ -120,32 +120,32 @@
       },
       {
         "date": "2026-12-21",
-        "label": "Light drizzle",
-        "icon": "drizzle",
-        "high": 71,
+        "label": "Overcast",
+        "icon": "cloud",
+        "high": 66,
         "low": 51,
         "precip": 6,
-        "uv": 3,
+        "uv": 2,
         "sunrise": "07:13",
         "sunset": "17:32"
       },
       {
         "date": "2026-12-22",
-        "label": "Showers",
-        "icon": "rain",
-        "high": 69,
-        "low": 64,
+        "label": "Drizzle",
+        "icon": "drizzle",
+        "high": 72,
+        "low": 63,
         "precip": 22,
-        "uv": 2,
+        "uv": 3,
         "sunrise": "07:13",
         "sunset": "17:33"
       },
       {
         "date": "2026-12-23",
-        "label": "Heavy drizzle",
-        "icon": "drizzle",
+        "label": "Showers",
+        "icon": "rain",
         "high": 80,
-        "low": 65,
+        "low": 67,
         "precip": 41,
         "uv": 4,
         "sunrise": "07:14",
@@ -153,10 +153,10 @@
       },
       {
         "date": "2026-12-24",
-        "label": "Thunderstorms",
-        "icon": "storm",
-        "high": 82,
-        "low": 65,
+        "label": "Drizzle",
+        "icon": "drizzle",
+        "high": 83,
+        "low": 62,
         "precip": 66,
         "uv": 4,
         "sunrise": "07:14",
@@ -164,12 +164,12 @@
       },
       {
         "date": "2026-12-25",
-        "label": "Heavy drizzle",
+        "label": "Drizzle",
         "icon": "drizzle",
-        "high": 65,
-        "low": 51,
+        "high": 62,
+        "low": 53,
         "precip": 63,
-        "uv": 3,
+        "uv": 4,
         "sunrise": "07:15",
         "sunset": "17:34"
       }
@@ -177,7 +177,7 @@
     "air": {
       "aqi": 45,
       "label": "Good",
-      "pm25": 8.7
+      "pm25": 4.6
     }
   },
   "severe": [],
