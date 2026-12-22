@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T12:22:57.899424-05:00",
+  "generatedAt": "2026-12-22T17:44:01.011736-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -89,21 +89,21 @@
   "weather": {
     "place": "UCF Orlando",
     "current": {
-      "temp": 74,
-      "feelsLike": 77,
-      "label": "Clear",
-      "icon": "sun",
+      "temp": 70,
+      "feelsLike": 73,
+      "label": "Overcast",
+      "icon": "cloud",
       "isDay": true
     },
     "days": [
       {
         "date": "2026-12-22",
-        "label": "Overcast",
-        "icon": "cloud",
-        "high": 74,
+        "label": "Light drizzle",
+        "icon": "drizzle",
+        "high": 76,
         "low": 61,
-        "precip": 13,
-        "uv": 3,
+        "precip": 9,
+        "uv": 4,
         "sunrise": "07:13",
         "sunset": "17:33"
       },
@@ -111,9 +111,9 @@
         "date": "2026-12-23",
         "label": "Light drizzle",
         "icon": "drizzle",
-        "high": 79,
-        "low": 66,
-        "precip": 34,
+        "high": 78,
+        "low": 68,
+        "precip": 32,
         "uv": 4,
         "sunrise": "07:14",
         "sunset": "17:33"
@@ -122,20 +122,20 @@
         "date": "2026-12-24",
         "label": "Thunderstorms",
         "icon": "storm",
-        "high": 79,
-        "low": 52,
-        "precip": 88,
-        "uv": 3,
+        "high": 82,
+        "low": 53,
+        "precip": 92,
+        "uv": 4,
         "sunrise": "07:14",
         "sunset": "17:34"
       },
       {
         "date": "2026-12-25",
-        "label": "Heavy drizzle",
+        "label": "Light drizzle",
         "icon": "drizzle",
         "high": 54,
-        "low": 41,
-        "precip": 88,
+        "low": 42,
+        "precip": 87,
         "uv": 4,
         "sunrise": "07:15",
         "sunset": "17:34"
@@ -144,40 +144,40 @@
         "date": "2026-12-26",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 67,
-        "low": 47,
-        "precip": 4,
-        "uv": 2,
+        "high": 70,
+        "low": 49,
+        "precip": 6,
+        "uv": 4,
         "sunrise": "07:15",
         "sunset": "17:35"
       },
       {
         "date": "2026-12-27",
-        "label": "Overcast",
+        "label": "Partly cloudy",
         "icon": "cloud",
-        "high": 76,
-        "low": 57,
-        "precip": 15,
+        "high": 75,
+        "low": 58,
+        "precip": 11,
         "uv": 4,
         "sunrise": "07:15",
         "sunset": "17:35"
       },
       {
         "date": "2026-12-28",
-        "label": "Light drizzle",
-        "icon": "drizzle",
-        "high": 78,
-        "low": 60,
-        "precip": 4,
-        "uv": 3,
+        "label": "Clear",
+        "icon": "sun",
+        "high": 73,
+        "low": 55,
+        "precip": 3,
+        "uv": 4,
         "sunrise": "07:16",
         "sunset": "17:36"
       }
     ],
     "air": {
-      "aqi": 58,
+      "aqi": 54,
       "label": "Moderate",
-      "pm25": 9.0
+      "pm25": 7.0
     }
   },
   "severe": [],
