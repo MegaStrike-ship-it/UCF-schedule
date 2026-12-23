@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:00:06.808070-05:00",
+  "generatedAt": "2026-12-23T16:53:03.055826-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -89,8 +89,8 @@
   "weather": {
     "place": "UCF Orlando",
     "current": {
-      "temp": 78,
-      "feelsLike": 81,
+      "temp": 77,
+      "feelsLike": 82,
       "label": "Partly cloudy",
       "icon": "cloud",
       "isDay": true
@@ -100,31 +100,31 @@
         "date": "2026-12-23",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 80,
+        "high": 81,
         "low": 67,
-        "precip": 45,
-        "uv": 3,
+        "precip": 31,
+        "uv": 4,
         "sunrise": "07:14",
         "sunset": "17:33"
       },
       {
         "date": "2026-12-24",
-        "label": "Rain",
+        "label": "Light rain",
         "icon": "rain",
-        "high": 79,
+        "high": 78,
         "low": 50,
-        "precip": 82,
+        "precip": 86,
         "uv": 4,
         "sunrise": "07:14",
         "sunset": "17:34"
       },
       {
         "date": "2026-12-25",
-        "label": "Light drizzle",
-        "icon": "drizzle",
-        "high": 53,
-        "low": 43,
-        "precip": 80,
+        "label": "Overcast",
+        "icon": "cloud",
+        "high": 54,
+        "low": 41,
+        "precip": 61,
         "uv": 4,
         "sunrise": "07:15",
         "sunset": "17:34"
@@ -135,49 +135,49 @@
         "icon": "cloud",
         "high": 71,
         "low": 48,
-        "precip": 6,
+        "precip": 1,
         "uv": 5,
         "sunrise": "07:15",
         "sunset": "17:35"
       },
       {
         "date": "2026-12-27",
-        "label": "Showers",
-        "icon": "rain",
-        "high": 76,
+        "label": "Overcast",
+        "icon": "cloud",
+        "high": 77,
         "low": 56,
-        "precip": 32,
+        "precip": 12,
         "uv": 5,
         "sunrise": "07:15",
         "sunset": "17:35"
       },
       {
         "date": "2026-12-28",
-        "label": "Partly cloudy",
-        "icon": "cloud",
-        "high": 66,
+        "label": "Clear",
+        "icon": "sun",
+        "high": 68,
         "low": 49,
-        "precip": 5,
+        "precip": 3,
         "uv": 4,
         "sunrise": "07:16",
         "sunset": "17:36"
       },
       {
         "date": "2026-12-29",
-        "label": "Clear",
-        "icon": "sun",
-        "high": 66,
+        "label": "Overcast",
+        "icon": "cloud",
+        "high": 64,
         "low": 50,
-        "precip": 1,
+        "precip": 5,
         "uv": 4,
         "sunrise": "07:16",
         "sunset": "17:37"
       }
     ],
     "air": {
-      "aqi": 34,
+      "aqi": 36,
       "label": "Good",
-      "pm25": 5.4
+      "pm25": 5.1
     }
   },
   "severe": [],
@@ -206,6 +206,34 @@
       "rsvps": 6,
       "image": "https://se-images.campuslabs.com/clink/images/90e0a31f-ce4f-495a-a7fc-ca5cdec6e7a1ad8c7950-35f1-40ca-b295-f93e0637f898.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/13031694"
+    },
+    {
+      "id": "12879771",
+      "name": "Bi-Monthly General Meeting",
+      "org": "Student Veterans of America @ UCF",
+      "theme": "GroupBusiness",
+      "location": "Military and Veteran Success Center",
+      "date": "2027-01-13",
+      "start": "16:00",
+      "end": "17:00",
+      "blurb": "Join the UCF Student Veterans Association (SVA) for our general membership meeting! As we continue to grow our organization and build a strong foundation, we in",
+      "rsvps": 3,
+      "image": "https://se-images.campuslabs.com/clink/images/08dd9c68-32dd-4a5c-b9ba-385fbcecf6f359fd5e95-739c-4a3a-ab98-95a70367db94.png?preset=small-sq",
+      "url": "https://ucf.campuslabs.com/engage/event/12879771"
+    },
+    {
+      "id": "13008459",
+      "name": "Trivia & Transfers: Come Connect w/Your Transfer Engagement Team",
+      "org": "Transfer Engagement",
+      "theme": "Social",
+      "location": "OSI Collaboration Space SU Rm 208",
+      "date": "2027-01-13",
+      "start": "16:00",
+      "end": "18:00",
+      "blurb": "Meet up with your OSI Transfer Engagement Team for an afternoon of Trivia and fun!",
+      "rsvps": 7,
+      "image": "https://se-images.campuslabs.com/clink/images/8bc064b6-6f53-4f31-936b-a303cdc5ab70f0a853c6-4256-4814-9709-93d07a8175bb.png?preset=small-sq",
+      "url": "https://ucf.campuslabs.com/engage/event/13008459"
     }
   ],
   "keyDates": [],
