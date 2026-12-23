@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T22:04:05.598810-05:00",
+  "generatedAt": "2026-12-23T12:00:06.808070-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -89,42 +89,31 @@
   "weather": {
     "place": "UCF Orlando",
     "current": {
-      "temp": 68,
-      "feelsLike": 71,
-      "label": "Overcast",
+      "temp": 78,
+      "feelsLike": 81,
+      "label": "Partly cloudy",
       "icon": "cloud",
-      "isDay": false
+      "isDay": true
     },
     "days": [
       {
-        "date": "2026-12-22",
-        "label": "Light drizzle",
-        "icon": "drizzle",
-        "high": 76,
-        "low": 61,
-        "precip": 15,
-        "uv": 4,
-        "sunrise": "07:13",
-        "sunset": "17:33"
-      },
-      {
         "date": "2026-12-23",
-        "label": "Light drizzle",
-        "icon": "drizzle",
-        "high": 79,
-        "low": 68,
-        "precip": 35,
-        "uv": 4,
+        "label": "Overcast",
+        "icon": "cloud",
+        "high": 80,
+        "low": 67,
+        "precip": 45,
+        "uv": 3,
         "sunrise": "07:14",
         "sunset": "17:33"
       },
       {
         "date": "2026-12-24",
-        "label": "Showers",
+        "label": "Rain",
         "icon": "rain",
-        "high": 76,
-        "low": 53,
-        "precip": 87,
+        "high": 79,
+        "low": 50,
+        "precip": 82,
         "uv": 4,
         "sunrise": "07:14",
         "sunset": "17:34"
@@ -133,9 +122,9 @@
         "date": "2026-12-25",
         "label": "Light drizzle",
         "icon": "drizzle",
-        "high": 54,
-        "low": 42,
-        "precip": 87,
+        "high": 53,
+        "low": 43,
+        "precip": 80,
         "uv": 4,
         "sunrise": "07:15",
         "sunset": "17:34"
@@ -144,40 +133,51 @@
         "date": "2026-12-26",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 70,
-        "low": 49,
+        "high": 71,
+        "low": 48,
         "precip": 6,
-        "uv": 4,
+        "uv": 5,
         "sunrise": "07:15",
         "sunset": "17:35"
       },
       {
         "date": "2026-12-27",
-        "label": "Overcast",
-        "icon": "cloud",
-        "high": 70,
-        "low": 60,
-        "precip": 10,
-        "uv": 3,
+        "label": "Showers",
+        "icon": "rain",
+        "high": 76,
+        "low": 56,
+        "precip": 32,
+        "uv": 5,
         "sunrise": "07:15",
         "sunset": "17:35"
       },
       {
         "date": "2026-12-28",
-        "label": "Mostly clear",
-        "icon": "sun",
-        "high": 65,
-        "low": 52,
-        "precip": 2,
+        "label": "Partly cloudy",
+        "icon": "cloud",
+        "high": 66,
+        "low": 49,
+        "precip": 5,
         "uv": 4,
         "sunrise": "07:16",
         "sunset": "17:36"
+      },
+      {
+        "date": "2026-12-29",
+        "label": "Clear",
+        "icon": "sun",
+        "high": 66,
+        "low": 50,
+        "precip": 1,
+        "uv": 4,
+        "sunrise": "07:16",
+        "sunset": "17:37"
       }
     ],
     "air": {
-      "aqi": 47,
+      "aqi": 34,
       "label": "Good",
-      "pm25": 5.8
+      "pm25": 5.4
     }
   },
   "severe": [],
@@ -192,7 +192,22 @@
       "detail": "12/26 - 7:30 PM EST"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "id": "13031694",
+      "name": "ABP & VUCF Spring Open House ",
+      "org": "Volunteer UCF Alternative Break Program",
+      "theme": "ThoughtfulLearning",
+      "location": "Office of Student Involvement SU 208",
+      "date": "2027-01-13",
+      "start": "11:30",
+      "end": "14:30",
+      "blurb": "Join us during our open house event to learn about the Alternative Break Program and Volunteer UCF! During our open house, students will learn about exciting vo",
+      "rsvps": 6,
+      "image": "https://se-images.campuslabs.com/clink/images/90e0a31f-ce4f-495a-a7fc-ca5cdec6e7a1ad8c7950-35f1-40ca-b295-f93e0637f898.png?preset=small-sq",
+      "url": "https://ucf.campuslabs.com/engage/event/13031694"
+    }
+  ],
   "keyDates": [],
   "occurrences": [
     {
