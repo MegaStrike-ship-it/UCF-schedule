@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T16:53:03.055826-05:00",
+  "generatedAt": "2026-12-23T21:14:05.000150-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -89,32 +89,32 @@
   "weather": {
     "place": "UCF Orlando",
     "current": {
-      "temp": 77,
-      "feelsLike": 82,
+      "temp": 75,
+      "feelsLike": 80,
       "label": "Partly cloudy",
       "icon": "cloud",
-      "isDay": true
+      "isDay": false
     },
     "days": [
       {
         "date": "2026-12-23",
-        "label": "Overcast",
-        "icon": "cloud",
+        "label": "Light drizzle",
+        "icon": "drizzle",
         "high": 81,
         "low": 67,
-        "precip": 31,
+        "precip": 24,
         "uv": 4,
         "sunrise": "07:14",
         "sunset": "17:33"
       },
       {
         "date": "2026-12-24",
-        "label": "Light rain",
+        "label": "Heavy showers",
         "icon": "rain",
         "high": 78,
         "low": 50,
-        "precip": 86,
-        "uv": 4,
+        "precip": 84,
+        "uv": 5,
         "sunrise": "07:14",
         "sunset": "17:34"
       },
@@ -122,9 +122,9 @@
         "date": "2026-12-25",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 54,
+        "high": 51,
         "low": 41,
-        "precip": 61,
+        "precip": 56,
         "uv": 4,
         "sunrise": "07:15",
         "sunset": "17:34"
@@ -133,8 +133,8 @@
         "date": "2026-12-26",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 71,
-        "low": 48,
+        "high": 70,
+        "low": 46,
         "precip": 1,
         "uv": 5,
         "sunrise": "07:15",
@@ -144,8 +144,8 @@
         "date": "2026-12-27",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 77,
-        "low": 56,
+        "high": 76,
+        "low": 51,
         "precip": 12,
         "uv": 5,
         "sunrise": "07:15",
@@ -155,19 +155,19 @@
         "date": "2026-12-28",
         "label": "Clear",
         "icon": "sun",
-        "high": 68,
-        "low": 49,
+        "high": 66,
+        "low": 45,
         "precip": 3,
-        "uv": 4,
+        "uv": 5,
         "sunrise": "07:16",
         "sunset": "17:36"
       },
       {
         "date": "2026-12-29",
-        "label": "Overcast",
-        "icon": "cloud",
-        "high": 64,
-        "low": 50,
+        "label": "Mostly clear",
+        "icon": "sun",
+        "high": 65,
+        "low": 48,
         "precip": 5,
         "uv": 4,
         "sunrise": "07:16",
@@ -175,9 +175,9 @@
       }
     ],
     "air": {
-      "aqi": 36,
+      "aqi": 32,
       "label": "Good",
-      "pm25": 5.1
+      "pm25": 4.6
     }
   },
   "severe": [],
