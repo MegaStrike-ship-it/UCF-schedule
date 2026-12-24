@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T12:00:27.872271-05:00",
+  "generatedAt": "2026-12-24T17:28:48.074621-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -89,9 +89,9 @@
   "weather": {
     "place": "UCF Orlando",
     "current": {
-      "temp": 79,
-      "feelsLike": 86,
-      "label": "Overcast",
+      "temp": 74,
+      "feelsLike": 78,
+      "label": "Partly cloudy",
       "icon": "cloud",
       "isDay": true
     },
@@ -101,19 +101,19 @@
         "label": "Heavy showers",
         "icon": "rain",
         "high": 80,
-        "low": 52,
-        "precip": 97,
-        "uv": 5,
+        "low": 54,
+        "precip": 79,
+        "uv": 4,
         "sunrise": "07:14",
         "sunset": "17:34"
       },
       {
         "date": "2026-12-25",
-        "label": "Rain",
-        "icon": "rain",
-        "high": 52,
-        "low": 39,
-        "precip": 65,
+        "label": "Overcast",
+        "icon": "cloud",
+        "high": 54,
+        "low": 40,
+        "precip": 54,
         "uv": 3,
         "sunrise": "07:15",
         "sunset": "17:34"
@@ -123,7 +123,7 @@
         "label": "Overcast",
         "icon": "cloud",
         "high": 70,
-        "low": 39,
+        "low": 38,
         "precip": 0,
         "uv": 5,
         "sunrise": "07:15",
@@ -134,30 +134,30 @@
         "label": "Overcast",
         "icon": "cloud",
         "high": 72,
-        "low": 55,
-        "precip": 11,
+        "low": 56,
+        "precip": 3,
         "uv": 5,
         "sunrise": "07:15",
         "sunset": "17:35"
       },
       {
         "date": "2026-12-28",
-        "label": "Mostly clear",
+        "label": "Clear",
         "icon": "sun",
-        "high": 69,
-        "low": 48,
-        "precip": 3,
+        "high": 68,
+        "low": 50,
+        "precip": 1,
         "uv": 5,
         "sunrise": "07:16",
         "sunset": "17:36"
       },
       {
         "date": "2026-12-29",
-        "label": "Light drizzle",
-        "icon": "drizzle",
-        "high": 66,
-        "low": 52,
-        "precip": 4,
+        "label": "Overcast",
+        "icon": "cloud",
+        "high": 70,
+        "low": 57,
+        "precip": 2,
         "uv": 4,
         "sunrise": "07:16",
         "sunset": "17:37"
@@ -166,8 +166,8 @@
         "date": "2026-12-30",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 60,
-        "low": 47,
+        "high": 66,
+        "low": 53,
         "precip": 2,
         "uv": 4,
         "sunrise": "07:16",
@@ -175,9 +175,9 @@
       }
     ],
     "air": {
-      "aqi": 27,
+      "aqi": 29,
       "label": "Good",
-      "pm25": 5.8
+      "pm25": 4.2
     }
   },
   "severe": [],
@@ -203,7 +203,7 @@
       "start": "11:30",
       "end": "14:30",
       "blurb": "Join us during our open house event to learn about the Alternative Break Program and Volunteer UCF! During our open house, students will learn about exciting vo",
-      "rsvps": 6,
+      "rsvps": 9,
       "image": "https://se-images.campuslabs.com/clink/images/90e0a31f-ce4f-495a-a7fc-ca5cdec6e7a1ad8c7950-35f1-40ca-b295-f93e0637f898.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/13031694"
     },
