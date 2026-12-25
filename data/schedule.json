@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T12:03:03.734887-05:00",
+  "generatedAt": "2026-12-25T17:28:24.600487-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -90,7 +90,7 @@
     "place": "UCF Orlando",
     "current": {
       "temp": 46,
-      "feelsLike": 38,
+      "feelsLike": 40,
       "label": "Overcast",
       "icon": "cloud",
       "isDay": true
@@ -109,11 +109,11 @@
       },
       {
         "date": "2026-12-26",
-        "label": "Light drizzle",
-        "icon": "drizzle",
+        "label": "Overcast",
+        "icon": "cloud",
         "high": 60,
         "low": 39,
-        "precip": 0,
+        "precip": 1,
         "uv": 5,
         "sunrise": "07:15",
         "sunset": "17:35"
@@ -122,10 +122,10 @@
         "date": "2026-12-27",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 74,
-        "low": 54,
-        "precip": 2,
-        "uv": 5,
+        "high": 71,
+        "low": 55,
+        "precip": 7,
+        "uv": 3,
         "sunrise": "07:15",
         "sunset": "17:35"
       },
@@ -134,18 +134,18 @@
         "label": "Clear",
         "icon": "sun",
         "high": 66,
-        "low": 49,
-        "precip": 0,
+        "low": 48,
+        "precip": 1,
         "uv": 5,
         "sunrise": "07:16",
         "sunset": "17:36"
       },
       {
         "date": "2026-12-29",
-        "label": "Overcast",
-        "icon": "cloud",
-        "high": 63,
-        "low": 48,
+        "label": "Clear",
+        "icon": "sun",
+        "high": 64,
+        "low": 49,
         "precip": 1,
         "uv": 5,
         "sunrise": "07:16",
@@ -155,9 +155,9 @@
         "date": "2026-12-30",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 63,
-        "low": 42,
-        "precip": 2,
+        "high": 61,
+        "low": 44,
+        "precip": 1,
         "uv": 4,
         "sunrise": "07:16",
         "sunset": "17:37"
@@ -168,19 +168,29 @@
         "icon": "cloud",
         "high": 70,
         "low": 49,
-        "precip": 5,
+        "precip": 7,
         "uv": 4,
         "sunrise": "07:17",
         "sunset": "17:38"
       }
     ],
     "air": {
-      "aqi": 29,
+      "aqi": 30,
       "label": "Good",
-      "pm25": 3.1
+      "pm25": 2.0
     }
   },
-  "severe": [],
+  "severe": [
+    {
+      "event": "Frost Advisory",
+      "severity": "Minor",
+      "urgency": "Expected",
+      "headline": "Frost Advisory issued December 25 at 2:13PM EST until December 26 at 8:00AM EST by NWS Melbourne FL",
+      "instruction": "Take steps now to protect tender plants from the cold.",
+      "expires": "2026-12-26T08:00:00-05:00",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0b34c117bcc278a2d96593959b129adcd58c6a6d.001.1"
+    }
+  ],
   "football": [
     {
       "date": "2026-12-26",
@@ -248,6 +258,20 @@
       "rsvps": 3,
       "image": "https://se-images.campuslabs.com/clink/images/e0441388-8921-4479-a3be-e109041fd870f23b596a-0a3d-41b3-b0c2-83de1811767c.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/12976974"
+    },
+    {
+      "id": "13036588",
+      "name": "Make your own vision board",
+      "org": "Rosen Apartments",
+      "theme": "Social",
+      "location": "905 Rosen Community Center",
+      "date": "2027-01-15",
+      "start": "16:00",
+      "end": "17:00",
+      "blurb": "The purpose of this event is to encourage residents to reflect on their aspirations, establish meaningful goals for the new year, and visualize their personal, ",
+      "rsvps": 0,
+      "image": "https://se-images.campuslabs.com/clink/images/abb86075-76fc-42d3-98e0-9df9fc84198ca3548e05-547e-4670-aa7c-836ff863be32.pdf?preset=small-sq",
+      "url": "https://ucf.campuslabs.com/engage/event/13036588"
     }
   ],
   "keyDates": [],
