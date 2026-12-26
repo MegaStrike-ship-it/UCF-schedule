@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:45:00.664961-05:00",
+  "generatedAt": "2026-12-26T11:00:26.543283-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -89,63 +89,52 @@
   "weather": {
     "place": "UCF Orlando",
     "current": {
-      "temp": 42,
-      "feelsLike": 36,
+      "temp": 53,
+      "feelsLike": 50,
       "label": "Overcast",
       "icon": "cloud",
-      "isDay": false
+      "isDay": true
     },
     "days": [
-      {
-        "date": "2026-12-25",
-        "label": "Light rain",
-        "icon": "rain",
-        "high": 51,
-        "low": 41,
-        "precip": 37,
-        "uv": 3,
-        "sunrise": "07:15",
-        "sunset": "17:34"
-      },
       {
         "date": "2026-12-26",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 61,
-        "low": 39,
-        "precip": 1,
+        "high": 63,
+        "low": 40,
+        "precip": 2,
         "uv": 5,
         "sunrise": "07:15",
         "sunset": "17:35"
       },
       {
         "date": "2026-12-27",
-        "label": "Overcast",
-        "icon": "cloud",
-        "high": 68,
-        "low": 54,
-        "precip": 7,
+        "label": "Light rain",
+        "icon": "rain",
+        "high": 71,
+        "low": 55,
+        "precip": 11,
         "uv": 4,
         "sunrise": "07:15",
         "sunset": "17:35"
       },
       {
         "date": "2026-12-28",
-        "label": "Clear",
-        "icon": "sun",
-        "high": 64,
-        "low": 48,
-        "precip": 1,
+        "label": "Overcast",
+        "icon": "cloud",
+        "high": 65,
+        "low": 50,
+        "precip": 11,
         "uv": 5,
         "sunrise": "07:16",
         "sunset": "17:36"
       },
       {
         "date": "2026-12-29",
-        "label": "Mostly clear",
+        "label": "Clear",
         "icon": "sun",
         "high": 64,
-        "low": 47,
+        "low": 48,
         "precip": 1,
         "uv": 5,
         "sunrise": "07:16",
@@ -155,8 +144,8 @@
         "date": "2026-12-30",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 60,
-        "low": 42,
+        "high": 62,
+        "low": 44,
         "precip": 1,
         "uv": 5,
         "sunrise": "07:16",
@@ -164,33 +153,34 @@
       },
       {
         "date": "2026-12-31",
-        "label": "Overcast",
-        "icon": "cloud",
+        "label": "Clear",
+        "icon": "sun",
         "high": 69,
-        "low": 48,
-        "precip": 7,
+        "low": 46,
+        "precip": 8,
         "uv": 4,
         "sunrise": "07:17",
         "sunset": "17:38"
+      },
+      {
+        "date": "2027-01-01",
+        "label": "Mostly clear",
+        "icon": "sun",
+        "high": 71,
+        "low": 52,
+        "precip": 4,
+        "uv": 4,
+        "sunrise": "07:17",
+        "sunset": "17:39"
       }
     ],
     "air": {
-      "aqi": 30,
+      "aqi": 35,
       "label": "Good",
-      "pm25": 5.6
+      "pm25": 8.2
     }
   },
-  "severe": [
-    {
-      "event": "Frost Advisory",
-      "severity": "Minor",
-      "urgency": "Expected",
-      "headline": "Frost Advisory issued December 25 at 8:59PM EST until December 26 at 8:00AM EST by NWS Melbourne FL",
-      "instruction": "Take steps now to protect tender plants from the cold.",
-      "expires": "2026-12-26T08:00:00-05:00",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f4d5e88f2cebe350d7a2f1cb2863aec86d1113f2.001.1"
-    }
-  ],
+  "severe": [],
   "football": [
     {
       "date": "2026-12-26",
