@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T19:21:40.814472-05:00",
+  "generatedAt": "2026-12-27T11:47:12.837084-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -89,31 +89,20 @@
   "weather": {
     "place": "UCF Orlando",
     "current": {
-      "temp": 61,
-      "feelsLike": 62,
-      "label": "Overcast",
-      "icon": "cloud",
-      "isDay": false
+      "temp": 65,
+      "feelsLike": 69,
+      "label": "Clear",
+      "icon": "sun",
+      "isDay": true
     },
     "days": [
-      {
-        "date": "2026-12-26",
-        "label": "Overcast",
-        "icon": "cloud",
-        "high": 68,
-        "low": 40,
-        "precip": 1,
-        "uv": 5,
-        "sunrise": "07:15",
-        "sunset": "17:35"
-      },
       {
         "date": "2026-12-27",
         "label": "Rain",
         "icon": "rain",
-        "high": 70,
-        "low": 54,
-        "precip": 34,
+        "high": 72,
+        "low": 56,
+        "precip": 36,
         "uv": 5,
         "sunrise": "07:15",
         "sunset": "17:35"
@@ -122,8 +111,8 @@
         "date": "2026-12-28",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 64,
-        "low": 49,
+        "high": 59,
+        "low": 48,
         "precip": 0,
         "uv": 5,
         "sunrise": "07:16",
@@ -131,10 +120,10 @@
       },
       {
         "date": "2026-12-29",
-        "label": "Clear",
-        "icon": "sun",
-        "high": 64,
-        "low": 48,
+        "label": "Overcast",
+        "icon": "cloud",
+        "high": 63,
+        "low": 47,
         "precip": 0,
         "uv": 5,
         "sunrise": "07:16",
@@ -144,10 +133,10 @@
         "date": "2026-12-30",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 61,
+        "high": 63,
         "low": 44,
-        "precip": 1,
-        "uv": 5,
+        "precip": 0,
+        "uv": 4,
         "sunrise": "07:16",
         "sunset": "17:37"
       },
@@ -155,29 +144,40 @@
         "date": "2026-12-31",
         "label": "Clear",
         "icon": "sun",
-        "high": 67,
-        "low": 46,
-        "precip": 7,
+        "high": 70,
+        "low": 48,
+        "precip": 8,
         "uv": 5,
         "sunrise": "07:17",
         "sunset": "17:38"
       },
       {
         "date": "2027-01-01",
+        "label": "Overcast",
+        "icon": "cloud",
+        "high": 72,
+        "low": 53,
+        "precip": 3,
+        "uv": 4,
+        "sunrise": "07:17",
+        "sunset": "17:39"
+      },
+      {
+        "date": "2027-01-02",
         "label": "Mostly clear",
         "icon": "sun",
-        "high": 70,
-        "low": 49,
-        "precip": 3,
+        "high": 73,
+        "low": 54,
+        "precip": 1,
         "uv": 4,
         "sunrise": "07:17",
         "sunset": "17:39"
       }
     ],
     "air": {
-      "aqi": 48,
-      "label": "Good",
-      "pm25": 10.5
+      "aqi": 51,
+      "label": "Moderate",
+      "pm25": 14.2
     }
   },
   "severe": [],
@@ -188,8 +188,8 @@
       "opponent": "Minnesota Golden Gophers",
       "home": true,
       "venue": "Mountain America Stadium",
-      "state": "pre",
-      "detail": "12/26 - 7:30 PM EST"
+      "state": "post",
+      "detail": "Final"
     }
   ],
   "events": [
