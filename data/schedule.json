@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T20:56:20.103079-05:00",
+  "generatedAt": "2026-12-28T15:36:35.010499-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -89,30 +89,19 @@
   "weather": {
     "place": "UCF Orlando",
     "current": {
-      "temp": 63,
-      "feelsLike": 64,
-      "label": "Overcast",
-      "icon": "cloud",
-      "isDay": false
+      "temp": 56,
+      "feelsLike": 52,
+      "label": "Mostly clear",
+      "icon": "sun",
+      "isDay": true
     },
     "days": [
-      {
-        "date": "2026-12-27",
-        "label": "Drizzle",
-        "icon": "drizzle",
-        "high": 72,
-        "low": 56,
-        "precip": 20,
-        "uv": 5,
-        "sunrise": "07:15",
-        "sunset": "17:35"
-      },
       {
         "date": "2026-12-28",
         "label": "Overcast",
         "icon": "cloud",
         "high": 60,
-        "low": 48,
+        "low": 46,
         "precip": 0,
         "uv": 5,
         "sunrise": "07:16",
@@ -122,8 +111,8 @@
         "date": "2026-12-29",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 58,
-        "low": 47,
+        "high": 55,
+        "low": 42,
         "precip": 0,
         "uv": 5,
         "sunrise": "07:16",
@@ -133,9 +122,9 @@
         "date": "2026-12-30",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 58,
-        "low": 44,
-        "precip": 1,
+        "high": 62,
+        "low": 39,
+        "precip": 0,
         "uv": 4,
         "sunrise": "07:16",
         "sunset": "17:37"
@@ -144,40 +133,51 @@
         "date": "2026-12-31",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 64,
-        "low": 44,
-        "precip": 3,
+        "high": 65,
+        "low": 46,
+        "precip": 0,
         "uv": 5,
         "sunrise": "07:17",
         "sunset": "17:38"
       },
       {
         "date": "2027-01-01",
-        "label": "Partly cloudy",
+        "label": "Overcast",
         "icon": "cloud",
         "high": 68,
-        "low": 49,
-        "precip": 2,
-        "uv": 5,
+        "low": 50,
+        "precip": 0,
+        "uv": 4,
         "sunrise": "07:17",
         "sunset": "17:39"
       },
       {
         "date": "2027-01-02",
-        "label": "Overcast",
-        "icon": "cloud",
-        "high": 71,
+        "label": "Clear",
+        "icon": "sun",
+        "high": 68,
         "low": 50,
         "precip": 1,
         "uv": 4,
         "sunrise": "07:17",
         "sunset": "17:39"
+      },
+      {
+        "date": "2027-01-03",
+        "label": "Overcast",
+        "icon": "cloud",
+        "high": 70,
+        "low": 51,
+        "precip": 1,
+        "uv": 4,
+        "sunrise": "07:17",
+        "sunset": "17:40"
       }
     ],
     "air": {
-      "aqi": 52,
-      "label": "Moderate",
-      "pm25": 8.1
+      "aqi": 32,
+      "label": "Good",
+      "pm25": 4.2
     }
   },
   "severe": [],
@@ -262,6 +262,62 @@
       "rsvps": 0,
       "image": "https://se-images.campuslabs.com/clink/images/abb86075-76fc-42d3-98e0-9df9fc84198ca3548e05-547e-4670-aa7c-836ff863be32.pdf?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/13036588"
+    },
+    {
+      "id": "13035081",
+      "name": "MLK Day of Service: Million Meal Pack",
+      "org": "Volunteer UCF",
+      "theme": "CommunityService",
+      "location": "Orange County Convention Center, West Concourse",
+      "date": "2027-01-18",
+      "start": "08:30",
+      "end": "13:00",
+      "blurb": "Million Meal Pack is a hunger-relief event that brings volunteers together to pack nutritious meals for families across Central Florida. Join us on MLK Day of S",
+      "rsvps": 2,
+      "image": "https://se-images.campuslabs.com/clink/images/aa8ad113-7a5f-4f3e-9d21-d7d9f887d5b67bbdadd4-657e-4368-93da-5b65e67ec139.png?preset=small-sq",
+      "url": "https://ucf.campuslabs.com/engage/event/13035081"
+    },
+    {
+      "id": "13030668",
+      "name": "MLK Day of Service: Ronald McDonald House",
+      "org": "Volunteer UCF",
+      "theme": "CommunityService",
+      "location": "Ronald McDonald House",
+      "date": "2027-01-18",
+      "start": "09:00",
+      "end": "12:00",
+      "blurb": "Volunteers will learn about the mission of Ronald McDonald House Charities of Central Florida and benefit our families by completing various baking and housekee",
+      "rsvps": 2,
+      "image": "https://se-images.campuslabs.com/clink/images/f9e451e8-6004-4f59-b318-6cbd25353a5acbd0ed61-2692-4086-8e64-fb6dbf7c908d.png?preset=small-sq",
+      "url": "https://ucf.campuslabs.com/engage/event/13030668"
+    },
+    {
+      "id": "13030671",
+      "name": "MLK Day of Service: Audubon Center for Birds of Prey",
+      "org": "Volunteer UCF",
+      "theme": "CommunityService",
+      "location": "Student Union",
+      "date": "2027-01-18",
+      "start": "09:00",
+      "end": "12:00",
+      "blurb": "Volunteers will learn about the mission of the Audubon Center for Birds of Prey and help the birds at the center by creating enrichment toys with tissue paper. ",
+      "rsvps": 1,
+      "image": "https://se-images.campuslabs.com/clink/images/f6add676-ea64-4b54-8d25-b2cd6c77ba69b325cd79-6b0a-46b2-b0f0-d96ece4fb1b0.png?preset=small-sq",
+      "url": "https://ucf.campuslabs.com/engage/event/13030671"
+    },
+    {
+      "id": "13030656",
+      "name": "MLK Day of Service: SALT Outreach",
+      "org": "Volunteer UCF",
+      "theme": "CommunityService",
+      "location": "SALT Outreach",
+      "date": "2027-01-18",
+      "start": "09:30",
+      "end": "12:30",
+      "blurb": "Volunteering with SALT Outreach lets you make a direct impact on the lives of people experiencing homelessness. By offering your time and skills, you help us pr",
+      "rsvps": 0,
+      "image": "https://se-images.campuslabs.com/clink/images/47c958e1-b4e0-4aa1-9dd5-06fa470244318a50363c-2cf0-42f2-a3d5-e3ab168fe800.png?preset=small-sq",
+      "url": "https://ucf.campuslabs.com/engage/event/13030656"
     }
   ],
   "keyDates": [],
