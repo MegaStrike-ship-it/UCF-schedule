@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T22:28:11.922648-05:00",
+  "generatedAt": "2026-12-29T12:42:30.888591-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -89,30 +89,19 @@
   "weather": {
     "place": "UCF Orlando",
     "current": {
-      "temp": 48,
-      "feelsLike": 46,
-      "label": "Clear",
+      "temp": 58,
+      "feelsLike": 54,
+      "label": "Mostly clear",
       "icon": "sun",
-      "isDay": false
+      "isDay": true
     },
     "days": [
-      {
-        "date": "2026-12-28",
-        "label": "Overcast",
-        "icon": "cloud",
-        "high": 60,
-        "low": 47,
-        "precip": 0,
-        "uv": 5,
-        "sunrise": "07:16",
-        "sunset": "17:36"
-      },
       {
         "date": "2026-12-29",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 58,
-        "low": 42,
+        "high": 59,
+        "low": 43,
         "precip": 0,
         "uv": 5,
         "sunrise": "07:16",
@@ -122,7 +111,7 @@
         "date": "2026-12-30",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 54,
+        "high": 53,
         "low": 40,
         "precip": 0,
         "uv": 4,
@@ -133,8 +122,8 @@
         "date": "2026-12-31",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 65,
-        "low": 46,
+        "high": 68,
+        "low": 43,
         "precip": 0,
         "uv": 4,
         "sunrise": "07:17",
@@ -142,42 +131,53 @@
       },
       {
         "date": "2027-01-01",
-        "label": "Overcast",
-        "icon": "cloud",
-        "high": 67,
+        "label": "Clear",
+        "icon": "sun",
+        "high": 68,
         "low": 50,
-        "precip": 0,
+        "precip": 1,
         "uv": 5,
         "sunrise": "07:17",
         "sunset": "17:39"
       },
       {
         "date": "2027-01-02",
-        "label": "Mostly clear",
+        "label": "Clear",
         "icon": "sun",
-        "high": 71,
-        "low": 51,
-        "precip": 0,
+        "high": 68,
+        "low": 50,
+        "precip": 1,
         "uv": 5,
         "sunrise": "07:17",
         "sunset": "17:39"
       },
       {
         "date": "2027-01-03",
-        "label": "Overcast",
-        "icon": "cloud",
+        "label": "Clear",
+        "icon": "sun",
         "high": 71,
-        "low": 52,
-        "precip": 1,
+        "low": 51,
+        "precip": 2,
         "uv": 4,
         "sunrise": "07:17",
         "sunset": "17:40"
+      },
+      {
+        "date": "2027-01-04",
+        "label": "Overcast",
+        "icon": "cloud",
+        "high": 65,
+        "low": 57,
+        "precip": 12,
+        "uv": 1,
+        "sunrise": "07:18",
+        "sunset": "17:41"
       }
     ],
     "air": {
-      "aqi": 31,
+      "aqi": 49,
       "label": "Good",
-      "pm25": 26.0
+      "pm25": 4.7
     }
   },
   "severe": [],
@@ -332,6 +332,34 @@
       "rsvps": 0,
       "image": "https://se-images.campuslabs.com/clink/images/bd35f856-00c4-4cfa-a137-4bc2f64273417ecbcd9c-35cc-4493-92fd-24222740c760.pdf?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/13036845"
+    },
+    {
+      "id": "13045335",
+      "name": "UCF Pre-SOMA: Blaze Pizza Partial Proceeds Social",
+      "org": "Pre-Student Osteopathic Medical Association",
+      "theme": "Social",
+      "location": "Blaze Pizza",
+      "date": "2027-01-18",
+      "start": "20:00",
+      "end": "23:00",
+      "blurb": "Join UCF Pre-SOMA at Blaze Pizza on Alafaya for our semester kickoff partial proceeds event! Although purchases made between the hours of 7:00 PM - 11:00 PM are",
+      "rsvps": 0,
+      "image": "https://se-images.campuslabs.com/clink/images/0b3761c9-51ed-470d-acb5-f1abd575213458433c04-2629-4d47-9957-02da1460ddc0.png?preset=small-sq",
+      "url": "https://ucf.campuslabs.com/engage/event/13045335"
+    },
+    {
+      "id": "13045336",
+      "name": "UCF Pre-SOMA: Tabling @ Student Union",
+      "org": "Pre-Student Osteopathic Medical Association",
+      "theme": "Social",
+      "location": "UCF Student Union Patio",
+      "date": "2027-01-19",
+      "start": "09:00",
+      "end": "13:00",
+      "blurb": "UCF Pre-SOMA will be tabling at UCF's Student Union Patio. Come by and visit us to learn more about Pre-SOMA! Members get 1 point for stopping by, or 3 points f",
+      "rsvps": 0,
+      "image": "https://se-images.campuslabs.com/clink/images/d4fddc41-2249-4e8f-a634-a32187cb52bb7a33731c-2c08-4fd9-93fa-63382f41d13f.png?preset=small-sq",
+      "url": "https://ucf.campuslabs.com/engage/event/13045336"
     }
   ],
   "keyDates": [],
