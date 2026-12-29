@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:42:30.888591-05:00",
+  "generatedAt": "2026-12-29T18:04:41.308879-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -89,18 +89,18 @@
   "weather": {
     "place": "UCF Orlando",
     "current": {
-      "temp": 58,
-      "feelsLike": 54,
-      "label": "Mostly clear",
+      "temp": 54,
+      "feelsLike": 52,
+      "label": "Clear",
       "icon": "sun",
-      "isDay": true
+      "isDay": false
     },
     "days": [
       {
         "date": "2026-12-29",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 59,
+        "high": 62,
         "low": 43,
         "precip": 0,
         "uv": 5,
@@ -111,8 +111,8 @@
         "date": "2026-12-30",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 53,
-        "low": 40,
+        "high": 54,
+        "low": 42,
         "precip": 0,
         "uv": 4,
         "sunrise": "07:16",
@@ -135,7 +135,7 @@
         "icon": "sun",
         "high": 68,
         "low": 50,
-        "precip": 1,
+        "precip": 0,
         "uv": 5,
         "sunrise": "07:17",
         "sunset": "17:39"
@@ -146,7 +146,7 @@
         "icon": "sun",
         "high": 68,
         "low": 50,
-        "precip": 1,
+        "precip": 0,
         "uv": 5,
         "sunrise": "07:17",
         "sunset": "17:39"
@@ -157,7 +157,7 @@
         "icon": "sun",
         "high": 71,
         "low": 51,
-        "precip": 2,
+        "precip": 1,
         "uv": 4,
         "sunrise": "07:17",
         "sunset": "17:40"
@@ -168,16 +168,16 @@
         "icon": "cloud",
         "high": 65,
         "low": 57,
-        "precip": 12,
+        "precip": 9,
         "uv": 1,
         "sunrise": "07:18",
         "sunset": "17:41"
       }
     ],
     "air": {
-      "aqi": 49,
+      "aqi": 44,
       "label": "Good",
-      "pm25": 4.7
+      "pm25": 4.3
     }
   },
   "severe": [],
@@ -360,6 +360,20 @@
       "rsvps": 0,
       "image": "https://se-images.campuslabs.com/clink/images/d4fddc41-2249-4e8f-a634-a32187cb52bb7a33731c-2c08-4fd9-93fa-63382f41d13f.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/13045336"
+    },
+    {
+      "id": "12986116",
+      "name": "Resolution Knight",
+      "org": "Apollo Community",
+      "theme": "Social",
+      "location": "Apollo Community-Polk Lounge",
+      "date": "2027-01-19",
+      "start": "17:00",
+      "end": "18:00",
+      "blurb": "We will have butcher paper on the wall of the lounge. Any student who comes in can write a resolution they made for themselves on the wall. After they do so, th",
+      "rsvps": 0,
+      "image": "https://se-images.campuslabs.com/clink/images/42974b3f-e716-4350-b215-12fae410dfeb39875e41-79ff-482b-96b3-be231c0dfe55.png?preset=small-sq",
+      "url": "https://ucf.campuslabs.com/engage/event/12986116"
     }
   ],
   "keyDates": [],
