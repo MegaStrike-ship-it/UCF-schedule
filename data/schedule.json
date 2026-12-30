@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T16:47:56.720724-05:00",
+  "generatedAt": "2026-12-30T18:15:40.889990-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -89,18 +89,18 @@
   "weather": {
     "place": "UCF Orlando",
     "current": {
-      "temp": 54,
-      "feelsLike": 50,
+      "temp": 50,
+      "feelsLike": 46,
       "label": "Clear",
       "icon": "sun",
-      "isDay": true
+      "isDay": false
     },
     "days": [
       {
         "date": "2026-12-30",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 56,
+        "high": 57,
         "low": 43,
         "precip": 0,
         "uv": 4,
@@ -112,7 +112,7 @@
         "label": "Overcast",
         "icon": "cloud",
         "high": 60,
-        "low": 43,
+        "low": 42,
         "precip": 0,
         "uv": 4,
         "sunrise": "07:17",
@@ -177,7 +177,7 @@
     "air": {
       "aqi": 32,
       "label": "Good",
-      "pm25": 10.4
+      "pm25": 11.3
     }
   },
   "severe": [],
