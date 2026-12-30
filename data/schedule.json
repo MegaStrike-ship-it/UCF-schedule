@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T18:04:41.308879-05:00",
+  "generatedAt": "2026-12-30T16:47:56.720724-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -90,29 +90,18 @@
     "place": "UCF Orlando",
     "current": {
       "temp": 54,
-      "feelsLike": 52,
+      "feelsLike": 50,
       "label": "Clear",
       "icon": "sun",
-      "isDay": false
+      "isDay": true
     },
     "days": [
-      {
-        "date": "2026-12-29",
-        "label": "Overcast",
-        "icon": "cloud",
-        "high": 62,
-        "low": 43,
-        "precip": 0,
-        "uv": 5,
-        "sunrise": "07:16",
-        "sunset": "17:37"
-      },
       {
         "date": "2026-12-30",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 54,
-        "low": 42,
+        "high": 56,
+        "low": 43,
         "precip": 0,
         "uv": 4,
         "sunrise": "07:16",
@@ -122,7 +111,7 @@
         "date": "2026-12-31",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 68,
+        "high": 60,
         "low": 43,
         "precip": 0,
         "uv": 4,
@@ -131,10 +120,10 @@
       },
       {
         "date": "2027-01-01",
-        "label": "Clear",
+        "label": "Mostly clear",
         "icon": "sun",
-        "high": 68,
-        "low": 50,
+        "high": 67,
+        "low": 44,
         "precip": 0,
         "uv": 5,
         "sunrise": "07:17",
@@ -145,7 +134,7 @@
         "label": "Clear",
         "icon": "sun",
         "high": 68,
-        "low": 50,
+        "low": 47,
         "precip": 0,
         "uv": 5,
         "sunrise": "07:17",
@@ -156,9 +145,9 @@
         "label": "Clear",
         "icon": "sun",
         "high": 71,
-        "low": 51,
-        "precip": 1,
-        "uv": 4,
+        "low": 50,
+        "precip": 2,
+        "uv": 5,
         "sunrise": "07:17",
         "sunset": "17:40"
       },
@@ -166,18 +155,29 @@
         "date": "2027-01-04",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 65,
+        "high": 68,
         "low": 57,
-        "precip": 9,
-        "uv": 1,
+        "precip": 6,
+        "uv": 2,
         "sunrise": "07:18",
         "sunset": "17:41"
+      },
+      {
+        "date": "2027-01-05",
+        "label": "Overcast",
+        "icon": "cloud",
+        "high": 70,
+        "low": 63,
+        "precip": 26,
+        "uv": 2,
+        "sunrise": "07:18",
+        "sunset": "17:42"
       }
     ],
     "air": {
-      "aqi": 44,
+      "aqi": 32,
       "label": "Good",
-      "pm25": 4.3
+      "pm25": 10.4
     }
   },
   "severe": [],
@@ -273,7 +273,7 @@
       "start": "08:30",
       "end": "13:00",
       "blurb": "Million Meal Pack is a hunger-relief event that brings volunteers together to pack nutritious meals for families across Central Florida. Join us on MLK Day of S",
-      "rsvps": 2,
+      "rsvps": 3,
       "image": "https://se-images.campuslabs.com/clink/images/aa8ad113-7a5f-4f3e-9d21-d7d9f887d5b67bbdadd4-657e-4368-93da-5b65e67ec139.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/13035081"
     },
@@ -371,9 +371,23 @@
       "start": "17:00",
       "end": "18:00",
       "blurb": "We will have butcher paper on the wall of the lounge. Any student who comes in can write a resolution they made for themselves on the wall. After they do so, th",
-      "rsvps": 0,
+      "rsvps": 1,
       "image": "https://se-images.campuslabs.com/clink/images/42974b3f-e716-4350-b215-12fae410dfeb39875e41-79ff-482b-96b3-be231c0dfe55.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/12986116"
+    },
+    {
+      "id": "13045338",
+      "name": "Fundraiser: Pre-SOMA in Bloom",
+      "org": "Pre-Student Osteopathic Medical Association",
+      "theme": "Fundraising",
+      "location": "UCF Reflecting Pond",
+      "date": "2027-01-20",
+      "start": "10:00",
+      "end": "13:00",
+      "blurb": "Come meet UCF Pre-SOMA at the Reflecting Pond making bouquets of flowers to celebrate the start of the new year and spring! \ud83d\udc90 We will have ribbon and paper avai",
+      "rsvps": 0,
+      "image": "https://se-images.campuslabs.com/clink/images/5bee1eca-4983-4c8a-9bf6-4b1567c1c8956c5f9ac7-5c20-4eaf-8ddc-ef8ad9293d41.png?preset=small-sq",
+      "url": "https://ucf.campuslabs.com/engage/event/13045338"
     }
   ],
   "keyDates": [],
