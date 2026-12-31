@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:41:46.187878-05:00",
+  "generatedAt": "2026-12-31T18:09:05.431885-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -89,18 +89,18 @@
   "weather": {
     "place": "UCF Orlando",
     "current": {
-      "temp": 61,
-      "feelsLike": 58,
+      "temp": 56,
+      "feelsLike": 53,
       "label": "Clear",
       "icon": "sun",
-      "isDay": true
+      "isDay": false
     },
     "days": [
       {
         "date": "2026-12-31",
         "label": "Partly cloudy",
         "icon": "cloud",
-        "high": 63,
+        "high": 64,
         "low": 45,
         "precip": 0,
         "uv": 4,
@@ -111,7 +111,7 @@
         "date": "2027-01-01",
         "label": "Mostly clear",
         "icon": "sun",
-        "high": 62,
+        "high": 64,
         "low": 46,
         "precip": 0,
         "uv": 5,
@@ -123,7 +123,7 @@
         "label": "Clear",
         "icon": "sun",
         "high": 66,
-        "low": 43,
+        "low": 42,
         "precip": 0,
         "uv": 5,
         "sunrise": "07:17",
@@ -135,7 +135,7 @@
         "icon": "drizzle",
         "high": 70,
         "low": 50,
-        "precip": 3,
+        "precip": 8,
         "uv": 4,
         "sunrise": "07:17",
         "sunset": "17:40"
@@ -157,7 +157,7 @@
         "icon": "cloud",
         "high": 69,
         "low": 58,
-        "precip": 28,
+        "precip": 21,
         "uv": 3,
         "sunrise": "07:18",
         "sunset": "17:42"
@@ -168,16 +168,16 @@
         "icon": "drizzle",
         "high": 72,
         "low": 57,
-        "precip": 35,
+        "precip": 31,
         "uv": 3,
         "sunrise": "07:18",
         "sunset": "17:42"
       }
     ],
     "air": {
-      "aqi": 46,
+      "aqi": 43,
       "label": "Good",
-      "pm25": 8.6
+      "pm25": 8.3
     }
   },
   "severe": [],
@@ -402,6 +402,20 @@
       "rsvps": 2,
       "image": "https://se-images.campuslabs.com/clink/images/c6c7042a-222c-4236-969a-97526b46649e65e9feeb-9820-47b2-82c2-adc12ddc1cc2.png?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/13003771"
+    },
+    {
+      "id": "12988587",
+      "name": "Knight by Knight: Take a Stand ",
+      "org": "Student Government Executive Branch",
+      "theme": "ThoughtfulLearning",
+      "location": "Live Oak Ballroom ",
+      "date": "2027-01-21",
+      "start": "17:00",
+      "end": "19:00",
+      "blurb": "Join UCF Student Government for an interactive event inspired by Jubilee Media&rsquo;s Spectrum series! This event brings students together to explore different",
+      "rsvps": 1,
+      "image": "https://se-images.campuslabs.com/clink/images/87ad7347-d507-497d-a52b-3806ac5025139a27ecec-fac1-4a3d-b669-ab15659f2f91.pdf?preset=small-sq",
+      "url": "https://ucf.campuslabs.com/engage/event/12988587"
     }
   ],
   "keyDates": [],
