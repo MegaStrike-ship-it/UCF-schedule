@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T12:55:44.160302-05:00",
+  "generatedAt": "2027-01-01T18:16:51.012842-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -89,18 +89,18 @@
   "weather": {
     "place": "UCF Orlando",
     "current": {
-      "temp": 65,
-      "feelsLike": 63,
+      "temp": 57,
+      "feelsLike": 55,
       "label": "Clear",
       "icon": "sun",
-      "isDay": true
+      "isDay": false
     },
     "days": [
       {
         "date": "2027-01-01",
         "label": "Clear",
         "icon": "sun",
-        "high": 65,
+        "high": 67,
         "low": 46,
         "precip": 0,
         "uv": 5,
@@ -109,7 +109,7 @@
       },
       {
         "date": "2027-01-02",
-        "label": "Clear",
+        "label": "Mostly clear",
         "icon": "sun",
         "high": 62,
         "low": 44,
@@ -123,8 +123,8 @@
         "label": "Light drizzle",
         "icon": "drizzle",
         "high": 70,
-        "low": 47,
-        "precip": 2,
+        "low": 45,
+        "precip": 4,
         "uv": 5,
         "sunrise": "07:17",
         "sunset": "17:40"
@@ -146,7 +146,7 @@
         "icon": "drizzle",
         "high": 72,
         "low": 57,
-        "precip": 7,
+        "precip": 9,
         "uv": 4,
         "sunrise": "07:18",
         "sunset": "17:42"
@@ -157,7 +157,7 @@
         "icon": "drizzle",
         "high": 73,
         "low": 57,
-        "precip": 23,
+        "precip": 22,
         "uv": 4,
         "sunrise": "07:18",
         "sunset": "17:42"
@@ -168,16 +168,16 @@
         "icon": "drizzle",
         "high": 74,
         "low": 60,
-        "precip": 10,
+        "precip": 14,
         "uv": 3,
         "sunrise": "07:18",
         "sunset": "17:43"
       }
     ],
     "air": {
-      "aqi": 37,
+      "aqi": 41,
       "label": "Good",
-      "pm25": 8.8
+      "pm25": 11.5
     }
   },
   "severe": [],
