@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T18:09:05.431885-05:00",
+  "generatedAt": "2027-01-01T12:55:44.160302-05:00",
   "term": {
     "name": "Fall 2026",
     "start": "2026-08-24",
@@ -89,29 +89,18 @@
   "weather": {
     "place": "UCF Orlando",
     "current": {
-      "temp": 56,
-      "feelsLike": 53,
+      "temp": 65,
+      "feelsLike": 63,
       "label": "Clear",
       "icon": "sun",
-      "isDay": false
+      "isDay": true
     },
     "days": [
       {
-        "date": "2026-12-31",
-        "label": "Partly cloudy",
-        "icon": "cloud",
-        "high": 64,
-        "low": 45,
-        "precip": 0,
-        "uv": 4,
-        "sunrise": "07:17",
-        "sunset": "17:38"
-      },
-      {
         "date": "2027-01-01",
-        "label": "Mostly clear",
+        "label": "Clear",
         "icon": "sun",
-        "high": 64,
+        "high": 65,
         "low": 46,
         "precip": 0,
         "uv": 5,
@@ -122,8 +111,8 @@
         "date": "2027-01-02",
         "label": "Clear",
         "icon": "sun",
-        "high": 66,
-        "low": 42,
+        "high": 62,
+        "low": 44,
         "precip": 0,
         "uv": 5,
         "sunrise": "07:17",
@@ -134,9 +123,9 @@
         "label": "Light drizzle",
         "icon": "drizzle",
         "high": 70,
-        "low": 50,
-        "precip": 8,
-        "uv": 4,
+        "low": 47,
+        "precip": 2,
+        "uv": 5,
         "sunrise": "07:17",
         "sunset": "17:40"
       },
@@ -144,21 +133,21 @@
         "date": "2027-01-04",
         "label": "Overcast",
         "icon": "cloud",
-        "high": 71,
-        "low": 57,
-        "precip": 14,
-        "uv": 4,
+        "high": 69,
+        "low": 54,
+        "precip": 2,
+        "uv": 5,
         "sunrise": "07:18",
         "sunset": "17:41"
       },
       {
         "date": "2027-01-05",
-        "label": "Overcast",
-        "icon": "cloud",
-        "high": 69,
-        "low": 58,
-        "precip": 21,
-        "uv": 3,
+        "label": "Light drizzle",
+        "icon": "drizzle",
+        "high": 72,
+        "low": 57,
+        "precip": 7,
+        "uv": 4,
         "sunrise": "07:18",
         "sunset": "17:42"
       },
@@ -166,18 +155,29 @@
         "date": "2027-01-06",
         "label": "Light drizzle",
         "icon": "drizzle",
-        "high": 72,
+        "high": 73,
         "low": 57,
-        "precip": 31,
-        "uv": 3,
+        "precip": 23,
+        "uv": 4,
         "sunrise": "07:18",
         "sunset": "17:42"
+      },
+      {
+        "date": "2027-01-07",
+        "label": "Light drizzle",
+        "icon": "drizzle",
+        "high": 74,
+        "low": 60,
+        "precip": 10,
+        "uv": 3,
+        "sunrise": "07:18",
+        "sunset": "17:43"
       }
     ],
     "air": {
-      "aqi": 43,
+      "aqi": 37,
       "label": "Good",
-      "pm25": 8.3
+      "pm25": 8.8
     }
   },
   "severe": [],
@@ -416,6 +416,20 @@
       "rsvps": 1,
       "image": "https://se-images.campuslabs.com/clink/images/87ad7347-d507-497d-a52b-3806ac5025139a27ecec-fac1-4a3d-b669-ab15659f2f91.pdf?preset=small-sq",
       "url": "https://ucf.campuslabs.com/engage/event/12988587"
+    },
+    {
+      "id": "13045191",
+      "name": "Spring GBM #1",
+      "org": "Institute of Electrical and Electronics Engineers Computer Society at the University of Central Florida",
+      "theme": "GroupBusiness",
+      "location": "Student Union, Egmont Key, Room 224",
+      "date": "2027-01-21",
+      "start": "18:30",
+      "end": "20:30",
+      "blurb": "Our first GBM of the spring semester. Hear our spring plans for workshops, projects and TechX, learn about the workshop and OPS committees, and sign up for a sp",
+      "rsvps": 0,
+      "image": null,
+      "url": "https://ucf.campuslabs.com/engage/event/13045191"
     }
   ],
   "keyDates": [],
